@@ -22,11 +22,15 @@ class IconPath {
   static const String search = '${asset}search.svg';
   static const String settings = '${asset}settings.svg';
   static const String user = '${asset}user.svg';
+  // Main tab icons
+  static const String parkingAreaSquare = '${asset}parking_area_square.svg';
+  static const String agreement = '${asset}agreement.svg';
+  static const String activity = '${asset}activity.svg';
   // Screen state icons
   static const String alertCircle = '${asset}alert_circle.svg';
   static const String inbox = '${asset}inbox.svg';
   static const String hotspotOffline = '${asset}hotspot_offline.svg';
-  // Profile icons
+  // Settings icons
   static const String account = '${asset}account.svg';
   static const String arrowRight = '${asset}arrow_right.svg';
   static const String contracts = '${asset}contracts.svg';
@@ -37,13 +41,6 @@ class IconPath {
   static const String moneyAdd = '${asset}money_add.svg';
   static const String moon = '${asset}moon.svg';
   static const String sun = '${asset}sun.svg';
-  // Post icons
-  static const String bookmark = '${asset}bookmark.svg';
-  static const String comment = '${asset}comment.svg';
-  static const String heart = '${asset}heart.svg';
-  static const String heartFilled = '${asset}heart_filled.svg';
-  static const String moreHorizontal = '${asset}more_horizontal.svg';
-  static const String share = '${asset}share.svg';
   // Brand icons (multi-color, don't tint)
   static const String facebook = '${asset}facebook.svg';
   static const String google = '${asset}google.svg';

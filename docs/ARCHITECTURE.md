@@ -147,24 +147,24 @@ lib/
    - Never write `_buildXxx()` helper methods that return widgets. Inline the widget in the tree, or make it a separate widget class when it is large or reused.
    - Don't use `StatefulWidget`. The one exception is purely visual animation inside a reusable core widget, such as the spinning `CustomLoader`.
 6. **Widget Placement**:
-   - Used by one feature only → `features/<feature>/widgets/`, named `<Feature>Xxx` (e.g. `HomePostCard`).
+   - Used by one feature only → `features/<feature>/widgets/`, named `<Feature>Xxx` (e.g. `GarageVehicleCard`).
    - Shared across several features → `core/widgets/`, named `Custom*` and exported from `widgets.dart`.
    - Shared only by the tabs of the main shell → `features/main/widgets/` (e.g. `MainAppBar`).
 7. **Static vs Dynamic Content**: When static UI sits above a dynamic list, don't add it as item `0` and offset every index. Use `CustomScrollView` with a `SliverToBoxAdapter` for the static part and a `SliverList` for the items.
 
 ### 3.3. Data Screens (Fetching from an API)
 
-Every screen that **loads data to show** (a feed, a list, a detail page, a profile read from the server) uses the same system, so loading, empty, error, offline and content look and behave the same everywhere. The home feed (`features/home/`) is the reference implementation.
+Every screen that **loads data to show** (a feed, a list, a detail page, a profile read from the server) uses the same system, so loading, empty, error, offline and content look and behave the same everywhere. The step-by-step `order` example below is the reference.
 
-Screens that only **send** data (a login form, a "create post" button) don't need it: keep a `RxBool isSubmitting` in the controller and use `CustomButton(isLoading: ...)`.
+Screens that only **send** data (a login form, an "add vehicle" form) don't need it: keep a `RxBool isSubmitting` in the controller and use `CustomButton(isLoading: ...)`.
 
 #### How it fits together
 
 ```text
-HomeController with ViewStateMixin            CustomStateView (in HomeScreen)
-──────────────────────────────────            ───────────────────────────────
+OrderController with ViewStateMixin           CustomStateView (in OrderScreen)
+───────────────────────────────────           ────────────────────────────────
 onInit ─▶ fetchData()                         switch (controller.state):
-            runLoad(repository.getPosts)        loading  → CustomSkeleton(loadingChild)
+            runLoad(repository.getOrders)       loading  → CustomSkeleton(loadingChild)
             showResult(...) ──▶ state  ───────▶ empty    → CustomScreenState (inbox, no button)
                                                 error    → CustomScreenState (alert + Try again)
                                                 offline  → CustomScreenState (hotspot-offline + Try again)
@@ -228,8 +228,8 @@ onInit ─▶ fetchData()                         switch (controller.state):
      ),
    ),
    ```
-4. **Content widget** (`features/order/widgets/order_list.dart`): a `GetView<OrderController>` with its own `RefreshIndicator(onRefresh: controller.fetchData)` around an `Obx` list, like `HomeFeed`.
-5. **Skeleton** (optional, `features/order/widgets/order_skeleton.dart`): copy the real item's layout and put a `CustomSkeletonBox` where each text, image and avatar goes, with the same paddings, so nothing jumps when the data arrives (see `HomePostSkeleton`). `CustomSkeletonBox` scales its raw `AppDimensions` tokens itself, so pass `AppDimensions.space12`, not `getHeight(...)`. Without a `loadingChild`, generic cards are shown.
+4. **Content widget** (`features/order/widgets/order_list.dart`): a `GetView<OrderController>` with its own `RefreshIndicator(onRefresh: controller.fetchData)` around an `Obx` list.
+5. **Skeleton** (optional, `features/order/widgets/order_skeleton.dart`): copy the real item's layout and put a `CustomSkeletonBox` where each text, image and avatar goes, with the same paddings, so nothing jumps when the data arrives. `CustomSkeletonBox` scales its raw `AppDimensions` tokens itself, so pass `AppDimensions.space12`, not `getHeight(...)`. Without a `loadingChild`, generic cards are shown.
 6. **Strings**: only the screen-specific ones (`orderLoading`, `orderEmptyTitle`, `orderEmptyMessage`), in all three locales. Error and offline texts are shared (`stateErrorTitle`, `stateOfflineTitle`, …).
 
 #### Checking every state (dev scenario switcher)
@@ -376,7 +376,7 @@ Always prefer existing core widgets in `lib/core/widgets/` before building custo
 - **Auth Calls**: When calling login/register endpoints that should not trigger token refresh on `401`, pass `isAuthCall: true` to `NetworkCaller.postRequest(...)`.
 - **Token Refresh**: An expired token is refreshed only when one exists; without a token the request goes out unauthenticated. Only a refresh refusal (`400`, `401` or `403`) clears the session and opens login (once, even for parallel requests). Network errors, timeouts and `5xx` keep the session and return `noInternet`, `timeout` or a server error. The backend must answer a missing or invalid token with `401`, not `403`. The expiry comes from `expires_in`, else the JWT `exp` claim; when both are missing it stays unknown and only a `401` triggers a refresh. Known expiries refresh 30 seconds early (`StorageService.expiryBuffer`).
 - **Error Messages**: For a `4xx`/`5xx` response, the body's `message` is shown to the user: a string as-is, a list (e.g. NestJS validation errors) one per line. Without a usable `message`, `AppError.fromStatusCode` picks a translated default. The `errorCode` (`BAD_REQUEST`, `UNAUTHORIZED`, …) always follows the status code, so UI logic can branch on it.
-- **Logout**: A manual logout lives in a controller (`ProfileController.logout`): call the backend's logout endpoint through a repository if there is one, then `StorageService.clearAuth()` and `Get.offAllNamed(AppRoutes.login)`. Only auth data is cleared; theme, language and the onboarding flag stay. Guard the button with an `RxBool` + `CustomButton(isLoading:)` against double taps.
+- **Logout**: A manual logout lives in a controller (`SettingsController.logout`): call the backend's logout endpoint through a repository if there is one, then `StorageService.clearAuth()` and `Get.offAllNamed(AppRoutes.login)`. Only auth data is cleared; theme, language and the onboarding flag stay. Guard the button with an `RxBool` + `CustomButton(isLoading:)` against double taps.
 - **Offline Detection**: A request fails with `AppError.noInternet` when the device has no network (checked with `connectivity_plus` before sending) **and** when it is on a network that can't reach the server (`http.ClientException`, e.g. Wi-Fi without internet). Data screens show this as the offline state (3.3).
 - **Logging**: Never use `print()` or `debugPrint()`. Always use `AppLogger.logInfo`, `AppLogger.logDebug`, `AppLogger.logWarning`, or `AppLogger.logError`.
 

@@ -71,6 +71,8 @@ class AppDimensions {
   static const double inputHeight = 52.0;
   static const double iconButtonSize = 50.0;
   static const double iconContainerSize = 40.0;
+  static const double notificationDotSize =
+      7.0; // unread dot on the bell button
   static const double iconContainerSmall =
       36.0; // tinted icon circle in dense rows
   static const double iconChipSize =
