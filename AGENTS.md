@@ -47,7 +47,7 @@ lib/
 6. **View & Widgets**: Screens extend `GetView<FeatureController>` with a `const` constructor and stay logic-free. A feature can be a whole flow (`auth` holds login, register, …); each screen gets its own controller and binding. No `_buildXxx()` methods: inline the widget or extract a `StatelessWidget` (or `GetView` when tightly coupled). No `StatefulWidget`, except purely visual animation inside a reusable core widget (like `CustomLoader`).
 7. **Widget Placement**: Used by one feature → `features/<feature>/widgets/<feature>_<name>.dart` (class `<Feature>Xxx`). Shared by several features → `core/widgets/` (`Custom*`). Shared only by the main tabs → `features/main/widgets/`.
 8. **Static vs Dynamic**: Don't put static UI inside a dynamic list with index offsets; use `CustomScrollView` with a `SliverToBoxAdapter` and a `SliverList`.
-9. **Data Screens (API / fetch)**: Every screen that loads data to show uses this pattern; follow `features/home/` and `docs/ARCHITECTURE.md` §3.3. Screens that only send data (forms) use `RxBool isSubmitting` + `CustomButton(isLoading:)` instead.
+9. **Data Screens (API / fetch)**: Every screen that loads data to show uses this pattern; follow the step-by-step `order` example in `docs/ARCHITECTURE.md` §3.3. Screens that only send data (forms) use `RxBool isSubmitting` + `CustomButton(isLoading:)` instead.
    - **Controller**: `extends GetxController with ViewStateMixin` and overrides `fetchData()`. The mixin calls it on init, so never call it in `onInit` again:
      ```dart
      @override
@@ -65,8 +65,8 @@ lib/
      ```
      When the controller adds data itself (e.g. after creating an item), set `state.value = ViewState.content;`.
    - **Screen**: `Obx(() => CustomStateView(state: controller.state.value, isRetrying: controller.isLoading.value, errorMessage: controller.errorMessage.value, onRetry: controller.fetchData, loadingChild: ..., emptyTitle: ..., emptyMessage: ..., child: const OrderList()))`. Never build your own loading/empty/error/offline UI.
-   - **Content widget**: `features/<feature>/widgets/<feature>_list.dart` with its own `RefreshIndicator(onRefresh: controller.fetchData)` around an `Obx` list (like `HomeFeed`).
-   - **Skeleton**: `features/<feature>/widgets/<feature>_skeleton.dart`, copying the item's layout and paddings with `CustomSkeletonBox` (pass raw `AppDimensions` tokens; it scales them itself), like `HomePostSkeleton`.
+   - **Content widget**: `features/<feature>/widgets/<feature>_list.dart` with its own `RefreshIndicator(onRefresh: controller.fetchData)` around an `Obx` list.
+   - **Skeleton**: `features/<feature>/widgets/<feature>_skeleton.dart`, copying the item's layout and paddings with `CustomSkeletonBox` (pass raw `AppDimensions` tokens; it scales them itself), so nothing jumps when the data arrives.
    - **Strings**: only the screen's own loading label and empty title/message, in all 3 locales. Error/offline texts are shared.
    - **Dev switcher**: `CustomStateView` adds a debug-only ⚙ button (tabs and pushed pages) that forces Live/Loading/Empty/Error/Offline through `DevScenario`. Nothing to wire up; release builds drop it.
 

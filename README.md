@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚗 Fleetly
+# Fleetly
 
 **Manage your vehicles, drivers, trips, rentals and expenses in one place.**
 
@@ -189,10 +189,12 @@ lib/
     └── model/  repository/  widgets/   # when the feature needs them
 ```
 
-Features being added, one folder each: `garage`, `drivers`, `trips`,
-`expenses`, `rentals`, `customers`, `reminders`, `reports`. `splash`,
-`onboarding`, `auth` and `profile` already exist and are being restyled to
-the design.
+`main` is the shell: the header and the five tabs (Home, Garage, Rentals,
+Reports, Settings). `home`, `garage`, `rentals` and `reports` exist as
+placeholder tabs; `drivers`, `trips`, `expenses`, `customers` and `reminders`
+are still to come. `splash`, `onboarding`, `auth` and `settings` (profile,
+theme, language and logout) already exist and are being restyled to the
+design.
 
 The full rules (layering, naming, widget placement, data screens) are in
 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). [`AGENTS.md`](AGENTS.md) holds
@@ -320,7 +322,7 @@ local builds, create `android/key.properties` (git-ignored).
 - [x] Base: theming, three languages with RTL, network layer, screen states
 
 **Next**
-- [ ] App shell: Home, Garage, Rentals, Reports and Settings tabs
+- [x] App shell: header and the Home, Garage, Rentals, Reports and Settings tabs
 - [ ] Garage: vehicle list, details, add / edit / delete, documents
 - [ ] Drivers: list, details, add / edit
 - [ ] Home & reminders, notifications, history

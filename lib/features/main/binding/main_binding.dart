@@ -1,9 +1,9 @@
 import 'package:get/get.dart';
+import 'package:fleetly/features/garage/binding/garage_binding.dart';
 import 'package:fleetly/features/home/binding/home_binding.dart';
-import 'package:fleetly/features/notification/binding/notification_binding.dart';
-import 'package:fleetly/features/profile/binding/profile_binding.dart';
-import 'package:fleetly/features/search/binding/search_binding.dart';
 import 'package:fleetly/features/settings/binding/settings_binding.dart';
+import 'package:fleetly/features/rentals/binding/rentals_binding.dart';
+import 'package:fleetly/features/reports/binding/reports_binding.dart';
 
 import '../controller/main_controller.dart';
 
@@ -16,9 +16,9 @@ class MainBinding extends Bindings {
 
     // The tabs live inside the main screen, so their controllers are registered here too
     HomeBinding().dependencies();
-    SearchBinding().dependencies();
-    NotificationBinding().dependencies();
+    GarageBinding().dependencies();
+    RentalsBinding().dependencies();
+    ReportsBinding().dependencies();
     SettingsBinding().dependencies();
-    ProfileBinding().dependencies();
   }
 }

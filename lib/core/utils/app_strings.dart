@@ -31,51 +31,35 @@ class AppStrings {
   static const String loginNoAccount = 'login_no_account';
   static const String loginSignUp = 'login_sign_up';
 
-  // Main screen tabs
+  // Main screen tabs and header
   static const String navHome = 'nav_home';
-  static const String navSearch = 'nav_search';
-  static const String navNotifications = 'nav_notifications';
+  static const String navGarage = 'nav_garage';
+  static const String navRentals = 'nav_rentals';
+  static const String navReports = 'nav_reports';
   static const String navSettings = 'nav_settings';
-  static const String navProfile = 'nav_profile';
+  static const String navNotifications = 'nav_notifications';
+  static const String mainWelcome = 'main_welcome';
 
   // Coming soon
   static const String comingSoon = 'coming_soon';
   static const String comingSoonMessage = 'coming_soon_message';
 
-  // Home
-  static const String homeLikeCount = 'home_like_count';
-  static const String homeViewComments = 'home_view_comments';
-  static const String homeSave = 'home_save';
-  static const String homeJustNow = 'home_just_now';
-  static const String homeMinutesAgo = 'home_minutes_ago';
-  static const String homeHoursAgo = 'home_hours_ago';
-  static const String homeDaysAgo = 'home_days_ago';
-  static const String homeLike = 'home_like';
-  static const String homeComment = 'home_comment';
-  static const String homeShare = 'home_share';
-  static const String homeCreatePostHint = 'home_create_post_hint';
-  static const String homeCreatePostSubmit = 'home_create_post_submit';
-  static const String homeWelcomeBack = 'home_welcome_back';
-  static const String homeLoading = 'home_loading';
-  static const String homeEmptyTitle = 'home_empty_title';
-  static const String homeEmptyMessage = 'home_empty_message';
-
   // Profile
-  static const String profileAccountSettings = 'profile_account_settings';
-  static const String profileMyAccount = 'profile_my_account';
-  static const String profileChangePassword = 'profile_change_password';
-  static const String profileNotification = 'profile_notification';
-  static const String profilePreferences = 'profile_preferences';
-  static const String profileTheme = 'profile_theme';
-  static const String profileLanguage = 'profile_language';
-  static const String profileCurrentLanguage = 'profile_current_language';
-  static const String profilePayment = 'profile_payment';
-  static const String profileUpgradePremium = 'profile_upgrade_premium';
-  static const String profileSupport = 'profile_support';
-  static const String profileHelpCenter = 'profile_help_center';
-  static const String profileTerms = 'profile_terms';
-  static const String profilePrivacy = 'profile_privacy';
-  static const String profileLogout = 'profile_logout';
+  static const String settingsAccountSettings = 'settings_account_settings';
+  static const String settingsMyAccount = 'settings_my_account';
+  static const String settingsChangePassword = 'settings_change_password';
+  static const String settingsNotification = 'settings_notification';
+  static const String settingsPreferences = 'settings_preferences';
+  static const String settingsTheme = 'settings_theme';
+  static const String settingsLanguage = 'settings_language';
+  static const String settingsCurrentLanguage = 'settings_current_language';
+  static const String settingsPayment = 'settings_payment';
+  static const String settingsUpgradePremium = 'settings_upgrade_premium';
+  static const String settingsSupport = 'settings_support';
+  static const String settingsHelpCenter = 'settings_help_center';
+  static const String settingsTerms = 'settings_terms';
+  static const String settingsPrivacy = 'settings_privacy';
+  static const String settingsLogout = 'settings_logout';
 
   // Language
   static const String languageEnglish = 'language_english';

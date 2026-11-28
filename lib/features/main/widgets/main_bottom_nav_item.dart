@@ -25,7 +25,7 @@ class MainBottomNavItem extends StatelessWidget {
       behavior: HitTestBehavior.opaque,
       onTap: onTap,
       child: Padding(
-        padding: EdgeInsets.only(top: getHeight(AppDimensions.padding16)),
+        padding: EdgeInsets.only(top: getHeight(AppDimensions.padding20)),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
