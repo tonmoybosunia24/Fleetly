@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
-import 'package:template/core/storage/storage_keys.dart';
+import 'package:fleetly/core/storage/storage_keys.dart';
 
 /// Saves and reads app data: preferences in [GetStorage] and auth tokens in [FlutterSecureStorage].
 class StorageService extends GetxService {

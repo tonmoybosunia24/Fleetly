@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A small rounded button with an icon and a label, filled with the theme's primary gradient. Params: [icon]: SVG path from [IconPath]. [text]: the already translated label. [onTap]: called when the button is tapped. [isLoading]: swaps the icon for a spinner and ignores taps while the action runs.
 class CustomPillButton extends StatelessWidget {

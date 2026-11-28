@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// One language row on the language screen, with a radio on the end side. Params: [name]: the language's name in its own language. [subtitle]: the language's translated name. [isSelected]: tints the row and shows a tick in the radio. [onTap]: called when the row is tapped.
 class ProfileLanguageTile extends StatelessWidget {

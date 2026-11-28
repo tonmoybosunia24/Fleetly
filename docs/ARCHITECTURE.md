@@ -103,11 +103,11 @@ lib/
 ## 3. Core Architectural Rules
 
 ### 3.1. Imports & Barrel Files
-- **Core Barrel**: Import `package:template/core/core.dart` to access config, localization, storage, theme, utils, and core widgets in one import.
-- **GetX + ContextExtension Conflict**: Whenever a file imports both `package:get/get.dart` and `package:template/core/core.dart` (and uses `context.textTheme` or `context.theme`), hide GetX's extension to prevent ambiguous extension errors:
+- **Core Barrel**: Import `package:fleetly/core/core.dart` to access config, localization, storage, theme, utils, and core widgets in one import.
+- **GetX + ContextExtension Conflict**: Whenever a file imports both `package:get/get.dart` and `package:fleetly/core/core.dart` (and uses `context.textTheme` or `context.theme`), hide GetX's extension to prevent ambiguous extension errors:
   ```dart
   import 'package:get/get.dart' hide ContextExtensionss;
-  import 'package:template/core/core.dart';
+  import 'package:fleetly/core/core.dart';
   ```
 - **Network Isolation**: `lib/core/network/*` is intentionally **not** exported from `core.dart`. Import network files directly **only** inside `repository/` classes, `app_binding.dart`, or tests. Views and controllers must never call `NetworkCaller` or `ApiEndpoints` directly.
 

@@ -1,6 +1,6 @@
 import 'package:get/get.dart';
-import 'package:template/core/core.dart';
-import 'package:template/routes/app_routes.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/routes/app_routes.dart';
 
 /// Runs the app's startup work behind the splash screen, then opens onboarding, login or the main screen.
 class SplashController extends GetxController {

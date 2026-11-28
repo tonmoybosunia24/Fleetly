@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// Dot indicator for the onboarding pages. The active dot stretches into a pill. Params: [count]: number of pages. [currentIndex]: index of the active page.
 class OnboardingPageIndicator extends StatelessWidget {

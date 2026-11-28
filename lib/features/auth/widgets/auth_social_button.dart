@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A circular social sign-in button (Facebook, Google, ...) used across the auth flow. Params: [icon]: brand SVG from [IconPath], shown in its original colors. [iconSize]: size of the icon inside the button. [onTap]: called when the button is tapped.
 class AuthSocialButton extends StatelessWidget {

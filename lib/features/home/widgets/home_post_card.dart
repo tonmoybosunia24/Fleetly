@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/home/model/home_post.dart';
-import 'package:template/features/home/widgets/home_post_action.dart';
-import 'package:template/features/home/widgets/home_post_author.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/home/model/home_post.dart';
+import 'package:fleetly/features/home/widgets/home_post_action.dart';
+import 'package:fleetly/features/home/widgets/home_post_author.dart';
 
 /// A flat, photo-first feed post: author, square photo, icon actions, like count and caption. Params: [post]: the post to show. [isLiked]: whether the current user liked it. [likeCount]: number of likes to show. [timeAgo]: the already translated post age. [onToggleLike]: called when the heart is tapped. [onPhotoDoubleTap]: called when the photo is double-tapped.
 class HomePostCard extends StatelessWidget {

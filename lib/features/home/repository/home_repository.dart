@@ -1,10 +1,10 @@
 import 'package:get/get.dart';
-import 'package:template/core/core.dart';
-import 'package:template/core/network/api_endpoints.dart';
-import 'package:template/core/network/app_error.dart';
-import 'package:template/core/network/network_caller.dart';
-import 'package:template/core/network/response_data.dart';
-import 'package:template/features/home/model/home_post.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/core/network/api_endpoints.dart';
+import 'package:fleetly/core/network/app_error.dart';
+import 'package:fleetly/core/network/network_caller.dart';
+import 'package:fleetly/core/network/response_data.dart';
+import 'package:fleetly/features/home/model/home_post.dart';
 
 /// Loads the data of the home tab and turns API responses into typed models. Params: [networkCaller]: makes the requests. Defaults to the registered [NetworkCaller].
 class HomeRepository {

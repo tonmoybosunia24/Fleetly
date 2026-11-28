@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:template/core/utils/app_strings.dart';
+import 'package:fleetly/core/utils/app_strings.dart';
 
 /// Validation functions for form fields. Each returns an error message in the current language when the value is invalid, or null when it is valid.
 class AppValidators {

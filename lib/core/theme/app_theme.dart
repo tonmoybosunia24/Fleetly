@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:template/core/theme/app_colors.dart';
-import 'package:template/core/utils/app_dimensions.dart';
+import 'package:fleetly/core/theme/app_colors.dart';
+import 'package:fleetly/core/utils/app_dimensions.dart';
 
 /// Builds the app's light and dark [ThemeData] from one shared builder, using [AppColorScheme.light] and [AppColorScheme.dark].
 class AppTheme {

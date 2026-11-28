@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// Displays a photo from the network, with a plain placeholder while it loads or if it fails. Fills its parent when no size is given. Params: [url]: address of the photo. [width]: image width. [height]: image height. [fit]: how the photo fills its space. Defaults to [BoxFit.cover].
 class CustomNetworkImage extends StatelessWidget {

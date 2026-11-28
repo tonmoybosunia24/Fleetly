@@ -1,9 +1,9 @@
-import 'package:template/core/utils/app_strings.dart';
+import 'package:fleetly/core/utils/app_strings.dart';
 
 /// English (United States) translations, keyed by [AppStrings].
 const Map<String, String> enUS = {
-  AppStrings.appName: 'Flutter Template',
-  AppStrings.splashTitle: 'Flutter Template',
+  AppStrings.appName: 'Fleetly',
+  AppStrings.splashTitle: 'Fleetly',
 
   // Onboarding
   AppStrings.onboardingSkip: 'Skip',

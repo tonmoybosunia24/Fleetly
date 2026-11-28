@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/auth/controller/login_controller.dart';
-import 'package:template/features/auth/widgets/auth_social_button.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/auth/controller/login_controller.dart';
+import 'package:fleetly/features/auth/widgets/auth_social_button.dart';
 
 /// The login screen of the auth flow: email & password fields, remember me, sign in, forgot password, social sign-in and a link to sign up.
 class LoginScreen extends GetView<LoginController> {

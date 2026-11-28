@@ -36,7 +36,7 @@ lib/
 ```
 
 ### Layer Rules
-1. **Imports**: Import `package:template/core/core.dart` everywhere. When importing both `get.dart` and `core.dart`, always write:
+1. **Imports**: Import `package:fleetly/core/core.dart` everywhere. When importing both `get.dart` and `core.dart`, always write:
    ```dart
    import 'package:get/get.dart' hide ContextExtensionss;
    ```

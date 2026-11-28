@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
-import 'package:template/routes/app_routes.dart';
+import 'package:fleetly/routes/app_routes.dart';
 
 /// Manages the login screen state: form fields and their validation, password visibility, the remember-me option and signing in.
 class LoginController extends GetxController {

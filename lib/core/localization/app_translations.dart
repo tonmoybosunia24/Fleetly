@@ -1,7 +1,7 @@
 import 'package:get/get.dart';
-import 'package:template/core/localization/langs/ar_sa.dart';
-import 'package:template/core/localization/langs/bn_bd.dart';
-import 'package:template/core/localization/langs/en_us.dart';
+import 'package:fleetly/core/localization/langs/ar_sa.dart';
+import 'package:fleetly/core/localization/langs/bn_bd.dart';
+import 'package:fleetly/core/localization/langs/en_us.dart';
 
 /// Supplies the translation maps of every supported locale to GetX.
 class AppTranslations extends Translations {

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:template/core/localization/app_translations.dart';
+import 'package:fleetly/core/localization/app_translations.dart';
 
 /// Tests that no language is missing a translation.
 void main() {

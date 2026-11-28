@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/home/controller/home_controller.dart';
-import 'package:template/features/home/widgets/home_post_card.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/home/controller/home_controller.dart';
+import 'package:fleetly/features/home/widgets/home_post_card.dart';
 
 /// The content state of the home tab: the list of posts with pull-to-refresh.
 class HomeFeed extends GetView<HomeController> {

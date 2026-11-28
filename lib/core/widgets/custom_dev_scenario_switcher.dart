@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A round floating button, shown only in debug builds, that opens a card of dev scenarios beside it in a three-column grid. Picking one forces that state on every screen using [ViewStateMixin] and closes the card. [CustomStateView] places it above every data screen.
 class CustomDevScenarioSwitcher extends StatelessWidget {

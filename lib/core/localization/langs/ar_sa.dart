@@ -1,9 +1,9 @@
-import 'package:template/core/utils/app_strings.dart';
+import 'package:fleetly/core/utils/app_strings.dart';
 
 /// Arabic (Saudi Arabia) translations, keyed by [AppStrings].
 const Map<String, String> arSA = {
-  AppStrings.appName: 'قالب فلاتر',
-  AppStrings.splashTitle: 'قالب فلاتر',
+  AppStrings.appName: 'Fleetly',
+  AppStrings.splashTitle: 'Fleetly',
 
   // Onboarding
   AppStrings.onboardingSkip: 'تخطي',

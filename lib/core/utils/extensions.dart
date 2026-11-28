@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/theme/app_colors.dart';
-import 'package:template/core/utils/app_size_class.dart';
+import 'package:fleetly/core/theme/app_colors.dart';
+import 'package:fleetly/core/utils/app_size_class.dart';
 
 /// Helper methods on [String].
 extension StringExtension on String {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A loading indicator that continuously rotates the app's loading SVG icon. Params: [size]: icon size. Defaults to [AppDimensions.icon30]. [color]: icon tint. Defaults to the theme's primary color. [duration]: time for one full rotation. Defaults to 2 seconds.
 class CustomLoader extends StatefulWidget {

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/home/controller/home_controller.dart';
-import 'package:template/features/home/widgets/home_feed.dart';
-import 'package:template/features/home/widgets/home_post_skeleton.dart';
-import 'package:template/features/main/widgets/main_app_bar.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/home/controller/home_controller.dart';
+import 'package:fleetly/features/home/widgets/home_feed.dart';
+import 'package:fleetly/features/home/widgets/home_post_skeleton.dart';
+import 'package:fleetly/features/main/widgets/main_app_bar.dart';
 
 /// The home tab of the main screen. Shows the post feed in one of five states (loading, empty, error, offline or content).
 class HomeScreen extends GetView<HomeController> {

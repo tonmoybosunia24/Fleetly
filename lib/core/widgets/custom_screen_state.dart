@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// Fills a screen that has nothing else to show (empty, error, offline or coming soon) with a centered icon, title, message and an optional pill button. Scrolls when it doesn't fit and supports pull-to-refresh. Params: [icon]: SVG path from [IconPath]. [title]: the already translated heading. [message]: the already translated text under the title. [actionText]: the already translated button label. No button is shown without it. [actionIcon]: SVG path of the button icon. Defaults to [IconPath.refresh]. [onAction]: called when the button is tapped. [isActionLoading]: shows a spinner on the button while the action runs. [onRefresh]: called on pull-to-refresh. Pulling is off when null.
 class CustomScreenState extends StatelessWidget {

@@ -1,9 +1,9 @@
-import 'package:template/core/utils/app_strings.dart';
+import 'package:fleetly/core/utils/app_strings.dart';
 
 /// Bengali (Bangladesh) translations, keyed by [AppStrings].
 const Map<String, String> bnBD = {
-  AppStrings.appName: 'ফ্লাটার টেমপ্লেট',
-  AppStrings.splashTitle: 'ফ্লাটার টেমপ্লেট',
+  AppStrings.appName: 'Fleetly',
+  AppStrings.splashTitle: 'Fleetly',
 
   // Onboarding
   AppStrings.onboardingSkip: 'এড়িয়ে যান',

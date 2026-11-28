@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:template/core/core.dart';
-import 'package:template/features/main/controller/main_controller.dart';
-import 'package:template/features/main/widgets/main_bottom_nav_item.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/main/controller/main_controller.dart';
+import 'package:fleetly/features/main/widgets/main_bottom_nav_item.dart';
 
 /// The bottom navigation bar of the main screen: a row of equal tab slots on the app background, with a top border and a soft upward shadow.
 class MainBottomNav extends GetView<MainController> {

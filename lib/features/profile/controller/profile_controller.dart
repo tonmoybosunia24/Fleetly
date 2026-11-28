@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:get/get.dart';
-import 'package:template/core/core.dart';
-import 'package:template/routes/app_routes.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/routes/app_routes.dart';
 
 /// Holds the state of the profile screen: the user's name, the notification toggle, the theme setting and logging out.
 class ProfileController extends GetxController {

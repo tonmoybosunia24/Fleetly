@@ -5,8 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:template/core/network/network_caller.dart';
-import 'package:template/core/storage/storage_service.dart';
+import 'package:fleetly/core/network/network_caller.dart';
+import 'package:fleetly/core/storage/storage_service.dart';
 
 const String _url = 'https://example.com/items';
 

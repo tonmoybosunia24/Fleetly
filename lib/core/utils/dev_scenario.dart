@@ -1,7 +1,7 @@
 import 'package:get/get.dart';
-import 'package:template/core/utils/app_icons.dart';
-import 'package:template/core/utils/app_strings.dart';
-import 'package:template/core/utils/view_state.dart';
+import 'package:fleetly/core/utils/app_icons.dart';
+import 'package:fleetly/core/utils/app_strings.dart';
+import 'package:fleetly/core/utils/view_state.dart';
 
 /// A screen state that debug builds can force on every controller using [ViewStateMixin], so each state can be checked without changing the backend. Params: [label]: translation key of the name shown in the switcher. [icon]: SVG path from [IconPath] shown beside the name. [forcedState]: the state screens show instead of loading real data, or null to load it.
 enum DevScenario {

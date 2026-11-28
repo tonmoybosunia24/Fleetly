@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// Pumps [child] with the responsive sizing setup that the core widgets need.
 Future<void> _pumpInApp(WidgetTester tester, Widget child) {

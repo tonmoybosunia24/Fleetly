@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/profile/controller/profile_controller.dart';
-import 'package:template/features/profile/widgets/profile_menu_tile.dart';
-import 'package:template/features/profile/widgets/profile_section.dart';
-import 'package:template/features/profile/widgets/profile_switch.dart';
-import 'package:template/routes/app_routes.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/profile/controller/profile_controller.dart';
+import 'package:fleetly/features/profile/widgets/profile_menu_tile.dart';
+import 'package:fleetly/features/profile/widgets/profile_section.dart';
+import 'package:fleetly/features/profile/widgets/profile_switch.dart';
+import 'package:fleetly/routes/app_routes.dart';
 
 /// The profile tab of the main screen: avatar and name, then the account, preferences, payment and support sections, and a logout button.
 class ProfileScreen extends GetView<ProfileController> {

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/main/controller/main_controller.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/main/controller/main_controller.dart';
 
 /// The profile-style app bar shared by the tabs of the main screen: the user's photo, name and greeting, with a notification button.
 class MainAppBar extends GetView<MainController>

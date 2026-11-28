@@ -6,12 +6,12 @@ import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_instance/src/extension_instance.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:http/http.dart' as http;
-import 'package:template/core/network/api_endpoints.dart';
-import 'package:template/core/network/app_error.dart';
-import 'package:template/core/network/response_data.dart';
-import 'package:template/core/storage/storage_service.dart';
-import 'package:template/core/utils/logger.dart';
-import 'package:template/routes/app_routes.dart';
+import 'package:fleetly/core/network/api_endpoints.dart';
+import 'package:fleetly/core/network/app_error.dart';
+import 'package:fleetly/core/network/response_data.dart';
+import 'package:fleetly/core/storage/storage_service.dart';
+import 'package:fleetly/core/utils/logger.dart';
+import 'package:fleetly/routes/app_routes.dart';
 
 /// The result of trying to get a new access token: it worked, the server refused the session, the request timed out, the server couldn't be reached, or the server failed.
 enum _RefreshResult { refreshed, rejected, timedOut, offline, serverError }

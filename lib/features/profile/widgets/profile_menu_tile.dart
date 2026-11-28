@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A single row in a profile section. Params: [icon]: SVG path from [IconPath], shown on the start side. [title]: the already translated label next to the icon. [value]: optional text before the arrow. Ignored when [trailing] is given. [trailing]: replaces the arrow on the end side. [onTap]: makes the whole row tappable.
 class ProfileMenuTile extends StatelessWidget {
