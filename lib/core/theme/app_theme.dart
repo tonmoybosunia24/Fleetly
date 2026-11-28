@@ -117,6 +117,23 @@ class AppTheme {
               fontSize: AppDimensions.font30,
               fontWeight: FontWeight.w500,
             ),
+            displaySmall: GoogleFonts.poppins(
+              color: colors.textPrimary,
+              fontSize: AppDimensions.font30,
+              fontWeight: FontWeight.w600,
+            ),
+            // Bottom sheet and dialog titles (Add A Reminder).
+            headlineLarge: GoogleFonts.poppins(
+              color: colors.textPrimary,
+              fontSize: AppDimensions.font20,
+              fontWeight: FontWeight.w600,
+            ),
+            // Highlighted values inside cards (Driver Salary, 24 days).
+            headlineMedium: GoogleFonts.poppins(
+              color: colors.textPrimary,
+              fontSize: AppDimensions.font18,
+              fontWeight: FontWeight.w600,
+            ),
             headlineSmall: GoogleFonts.poppins(
               color: colors.textPrimary,
               fontSize: AppDimensions.font24,
@@ -148,11 +165,11 @@ class AppTheme {
               fontWeight: FontWeight.w400,
             ),
             bodySmall: GoogleFonts.poppins(
-              color: colors.textHint,
+              color: colors.textMuted,
               fontSize: AppDimensions.font12,
               fontWeight: FontWeight.w400,
             ),
-            labelLarge: GoogleFonts.urbanist(
+            labelLarge: GoogleFonts.poppins(
               color: colors.textPrimary,
               fontSize: AppDimensions.font16,
               fontWeight: FontWeight.w600,
@@ -184,7 +201,7 @@ class AppTheme {
           ),
           elevation: 0,
           shadowColor: AppColors.primaryShadow,
-          textStyle: GoogleFonts.urbanist(
+          textStyle: GoogleFonts.poppins(
             fontSize: AppDimensions.font16,
             fontWeight: FontWeight.w600,
           ),
@@ -277,10 +294,17 @@ class AppTheme {
 
       // Modal bottom sheet theme
       bottomSheetTheme: BottomSheetThemeData(
-        backgroundColor: colors.surfaceVariant,
+        backgroundColor: colors.surface,
+        modalBarrierColor: colors.scrim,
+        showDragHandle: true,
+        dragHandleColor: colors.border,
+        dragHandleSize: const Size(
+          AppDimensions.sheetHandleWidth,
+          AppDimensions.sheetHandleHeight,
+        ),
         shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(
-            top: Radius.circular(AppDimensions.radius30),
+            top: Radius.circular(AppDimensions.radius28),
           ),
         ),
       ),
