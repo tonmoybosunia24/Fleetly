@@ -13,7 +13,7 @@ This document defines the architecture, folder structure, design system, and cod
   - `flutter_secure_storage`: Encrypted storage for `access_token` and `refresh_token`.
 - **Networking**: `http` + `connectivity_plus` wrapped in a custom `NetworkCaller` with automatic token refresh, 401 retry, and unified `ResponseData<T>` / `AppError` handling.
 - **Responsive UI**: `flutter_screenutil` (base design size: `412 x 917`) + custom `AppSizeClass` adaptive layout helpers.
-- **Typography & Assets**: `google_fonts` (`Poppins` and `Urbanist`), `flutter_svg`.
+- **Typography & Assets**: `google_fonts` (`Poppins`, the only font in the design), `flutter_svg`.
 - **Logging**: `logger` wrapped in `AppLogger` (debug-only).
 
 ---
@@ -103,11 +103,11 @@ lib/
 ## 3. Core Architectural Rules
 
 ### 3.1. Imports & Barrel Files
-- **Core Barrel**: Import `package:template/core/core.dart` to access config, localization, storage, theme, utils, and core widgets in one import.
-- **GetX + ContextExtension Conflict**: Whenever a file imports both `package:get/get.dart` and `package:template/core/core.dart` (and uses `context.textTheme` or `context.theme`), hide GetX's extension to prevent ambiguous extension errors:
+- **Core Barrel**: Import `package:fleetly/core/core.dart` to access config, localization, storage, theme, utils, and core widgets in one import.
+- **GetX + ContextExtension Conflict**: Whenever a file imports both `package:get/get.dart` and `package:fleetly/core/core.dart` (and uses `context.textTheme` or `context.theme`), hide GetX's extension to prevent ambiguous extension errors:
   ```dart
   import 'package:get/get.dart' hide ContextExtensionss;
-  import 'package:template/core/core.dart';
+  import 'package:fleetly/core/core.dart';
   ```
 - **Network Isolation**: `lib/core/network/*` is intentionally **not** exported from `core.dart`. Import network files directly **only** inside `repository/` classes, `app_binding.dart`, or tests. Views and controllers must never call `NetworkCaller` or `ApiEndpoints` directly.
 
@@ -250,18 +250,46 @@ onInit ─▶ fetchData()                         switch (controller.state):
   final colors = context.appColors;
   ```
   Available roles on `AppColorScheme`:
-  - Brand: `primary`, `onPrimary`, `primaryVariant`, `secondary`, `secondaryVariant`, `primaryGradient`
-  - Surfaces: `background`, `surface`, `surfaceVariant`, `elevatedSurface`, `appBar`
-  - Lines & Borders: `border`, `outline`, `divider`
-  - Text: `textPrimary`, `textSecondary`, `textMuted`, `textHint`
-  - Status & Overlays: `success`, `warning`, `error`, `info`, `overlay`, `scrim`
+  - Brand: `primary` (`#FA4A0C`), `onPrimary`, `primaryVariant`, `primarySoft`, `secondary`, `secondaryVariant`, `primaryGradient` (summary cards, `#FA4A0D` → `#FB7B3E` left to right)
+  - Surfaces: `background` (`#F5F5F5`), `surface` (`#FFFFFF`), `surfaceVariant`, `elevatedSurface`, `appBar`
+  - Lines & Borders: `border` (`#E0E0E0`), `outline`, `divider`
+  - Text: `textPrimary` (`#090A1C`), `textSecondary` (`#616161`), `textMuted` (`#7E7D7D`), `textHint` (`#9E9E9E`)
+  - Status & Accents: `success` (green), `warning` (yellow), `error` (red), `info` (blue), `indigo`, each with a `*Soft` tint (`successSoft`, …) for the background behind its icon, badge or pill
+  - Overlays: `overlay`, `scrim` (black at 45% in light mode)
+- Shadow constants (allowed raw in widgets): `primaryShadow` (primary buttons), `fabShadow` (floating buttons), `cardShadow` (white cards), `avatarShadow` (avatar ring, social buttons), `badgeShadow` (status badge on a photo), `bottomNavShadow`.
 - If a new color token is needed, add Light and Dark variants to `AppColors` and wire them into `AppColorScheme` (`light`, `dark`, `copyWith`, and `lerp`).
 
 ### 4.2. Typography & Text (`CustomText`)
 - **Always use `CustomText` instead of Flutter's raw `Text` widget.**
-- Pass a theme style from `context.textTheme` (`displayLarge`, `displayMedium`, `headlineSmall`, `titleLarge`, `titleMedium`, `titleSmall`, `bodyLarge`, `bodyMedium`, `bodySmall`, `labelLarge`, `labelMedium`, `labelSmall`).
+- Pass a style that matches the design (all Poppins, size/weight):
+
+  | Style | Size / weight | Used for |
+  |---|---|---|
+  | `textTheme.displayLarge` | 33 / 500 | Auth screen titles (Welcome Back!) |
+  | `textTheme.displayMedium` | 30 / 500 | Splash and onboarding titles |
+  | `textTheme.displaySmall` | 30 / 600 | Money amounts on summary cards |
+  | `textTheme.headlineLarge` | 20 / 600 | Bottom sheet and dialog titles |
+  | `textTheme.headlineMedium` | 18 / 600 | Highlighted values in cards |
+  | `textTheme.headlineSmall` | 24 / 500 | Profile name |
+  | `textTheme.titleLarge` | 20 / 500 | Page titles (My Garage) |
+  | `textTheme.titleMedium` | 16 / 500 | Section headers, form field labels |
+  | `textTheme.titleSmall` | 15 / 600 | Stat values on summary cards |
+  | `textTheme.labelLarge` | 16 / 600 | Button labels, card titles |
+  | `textTheme.labelMedium` | 14 / 500 | Chip labels, list item titles, amounts |
+  | `textTheme.labelSmall` | 11 / 500 | Tiny pills (month, status on a photo) |
+  | `textTheme.bodyLarge` | 16 / 400 | Body text |
+  | `textTheme.bodyMedium` | 14 / 400 | Body text, input text |
+  | `textTheme.bodySmall` | 12 / 400, muted | List subtitles, legends |
+
+- When the design needs a size or weight the closest style doesn't have, start from that style and override it on `CustomText` with `fontSize: AppDimensions.fontXX` and/or `fontWeight:`. Sizes always come from `AppDimensions`, never raw numbers:
+  ```dart
+  // 13 / 400 muted meta row (plate number, driver, km)
+  CustomText(text: vehicle.plate, style: textTheme.bodySmall, fontSize: AppDimensions.font13)
+  // 12 / 500 status badge
+  CustomText(text: label, style: textTheme.labelSmall, fontSize: AppDimensions.font12, color: colors.error)
+  ```
 - `CustomText` automatically scales its font size via `getSp(...)`.
-- Never pass `fontSize` or `fontWeight` to `CustomText`; choose the theme style that fits instead. Passing `color:` is allowed, but only with a semantic color from `context.appColors` (e.g. `colors.onPrimary` on a button, `colors.error` for an error message).
+- Passing `color:` is allowed, but only with a semantic color from `context.appColors` (e.g. `colors.onPrimary` on a button, `colors.error` for an error message).
 
 ### 4.3. Dimensions & Responsive Sizing (`AppDimensions` + `AppSizeClass`)
 - **No magic numbers**: Every padding, margin, radius, icon size, font size, border width, component height, and spacing value must come from `AppDimensions` (`lib/core/utils/app_dimensions.dart`). Add new constants to `AppDimensions` if a required token does not exist.
@@ -352,6 +380,28 @@ Always prefer existing core widgets in `lib/core/widgets/` before building custo
 - **Offline Detection**: A request fails with `AppError.noInternet` when the device has no network (checked with `connectivity_plus` before sending) **and** when it is on a network that can't reach the server (`http.ClientException`, e.g. Wi-Fi without internet). Data screens show this as the offline state (3.3).
 - **Logging**: Never use `print()` or `debugPrint()`. Always use `AppLogger.logInfo`, `AppLogger.logDebug`, `AppLogger.logWarning`, or `AppLogger.logError`.
 
+### 6.1. Backend Contract
+What `NetworkCaller` expects from the server. If the backend differs, adjust `lib/core/network/network_caller.dart`.
+
+- **Headers** on every request except `isAuthCall: true` calls:
+  ```http
+  Authorization: Bearer <access_token>
+  Accept: application/json
+  Content-Type: application/json
+  ```
+- **Success (`2xx`)**: either shape works. An empty body (e.g. `204`) is a success with `data == null`; a non-JSON body comes back as a `String`.
+  ```jsonc
+  { "status": "success", "data": { "id": 1 } }  // envelope: `data` becomes ResponseData.data
+  { "id": 1 }                                    // plain JSON: the whole body becomes ResponseData.data
+  ```
+- **Errors (`4xx` / `5xx`)**: `{ "message": "Email is already registered" }`. A string is shown as-is, a list one per line; without `message` a translated default for the status code is used.
+- **Token refresh**: `POST {baseUrl}/auth/refresh` with `{ "refresh_token": "<refresh_token>" }`, answered with:
+  ```json
+  { "data": { "access_token": "...", "refresh_token": "...", "expires_in": 3600 } }
+  ```
+  `expires_in` is in seconds (number or numeric text). `200` saves the tokens and retries the request once; `400` / `401` / `403` clears the session and opens login; `5xx`, a timeout or no network keeps the session and fails the request.
+- **Login**: call `ApiEndpoints.loginEndpoint` with `isAuthCall: true` from an `AuthRepository`, then save the result with `StorageService.saveTokens(accessToken:, refreshToken:, expiresIn:)`.
+
 ---
 
 ## 7. Documentation & Code Style
@@ -369,7 +419,7 @@ Always prefer existing core widgets in `lib/core/widgets/` before building custo
 ## 8. Testing Guidelines
 
 - Mirror the `lib/` directory structure inside `test/` (e.g., `test/core/network/network_caller_test.dart`, `test/features/...`).
-- **Architecture & Convention Guard**: `test/core/architecture_test.dart` scans `lib/` to block hardcoded `Color(0x...)` / `Colors.*`, raw `Text(...)` widgets, hardcoded `'assets/...'` strings, `print()` / `debugPrint()` calls, direct `core/network/` imports in views/widgets/controllers, `_buildXxx()` widget methods, sizes hoisted into locals, `fontSize` / `fontWeight` on `CustomText`, feature widgets without the feature prefix, and doc comments that break the one-line `///` rule.
+- **Architecture & Convention Guard**: `test/core/architecture_test.dart` scans `lib/` to block hardcoded `Color(0x...)` / `Colors.*`, raw `Text(...)` widgets, hardcoded `'assets/...'` strings, `print()` / `debugPrint()` calls, direct `core/network/` imports in views/widgets/controllers, `_buildXxx()` widget methods, sizes hoisted into locals, feature widgets without the feature prefix, and doc comments that break the one-line `///` rule.
 - **Translation Completeness Test**: `test/core/localization/app_translations_test.dart` verifies that `en_US`, `bn_BD`, and `ar_SA` have identical key sets and no empty values.
 - **When to Run Tests/Analyze**: **Do NOT run `flutter test` or `flutter analyze` in the terminal after every command** (it slows down iteration). Instead, self-review your code against the checklist below while writing it, and only run `flutter test` / `flutter analyze` when the user explicitly asks or after completing a major milestone.
 - **Unit Tests**: Inject fake/mock dependencies (such as a fake `StorageService` or `http.testing` `MockClient`) into `NetworkCaller` or repositories instead of touching platform channels.

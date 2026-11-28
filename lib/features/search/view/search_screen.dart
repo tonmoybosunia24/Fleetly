@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/main/controller/main_controller.dart';
-import 'package:template/features/main/widgets/main_app_bar.dart';
-import 'package:template/features/search/controller/search_controller.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/main/controller/main_controller.dart';
+import 'package:fleetly/features/main/widgets/main_app_bar.dart';
+import 'package:fleetly/features/search/controller/search_controller.dart';
 
 /// The search tab of the main screen. Shows placeholder content until the real design is added.
 class SearchScreen extends GetView<AppSearchController> {

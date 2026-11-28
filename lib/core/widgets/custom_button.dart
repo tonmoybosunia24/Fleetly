@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A full-width primary button with a loading state and an optional icon. Params: [text]: the already translated label. [onPressed]: called when the button is tapped. [isLoading]: shows a spinner and disables the button. Defaults to false. [color]: background color. Defaults to the theme's primary color. [textColor]: color of the label, icon and spinner. Defaults to the theme's onPrimary color. [icon]: optional icon shown before the label. [borderRadius]: corner radius. Defaults to [AppDimensions.radius100].
 class CustomButton extends StatelessWidget {

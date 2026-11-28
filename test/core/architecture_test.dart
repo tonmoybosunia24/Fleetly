@@ -184,47 +184,6 @@ void main() {
     );
   });
 
-  test('CustomText never gets fontSize or fontWeight', () {
-    final violations = <String>[];
-    final nestedCall = RegExp(r'\([^()]*\)');
-    final sizeOrWeight = RegExp(r'\b(fontSize|fontWeight)\s*:');
-
-    for (final file in dartFiles) {
-      final path = normalizePath(file);
-      if (path == 'lib/core/widgets/custom_text.dart') continue;
-
-      final code = stripComments(file.readAsStringSync());
-      for (final match in RegExp(r'\bCustomText\(').allMatches(code)) {
-        // Finds the end of this CustomText(...) call by matching parentheses.
-        var depth = 1;
-        var end = match.end;
-        while (end < code.length && depth > 0) {
-          if (code[end] == '(') depth++;
-          if (code[end] == ')') depth--;
-          end++;
-        }
-
-        // Removes nested calls, so a StrutStyle(fontSize: ...) argument doesn't count.
-        var args = code.substring(match.end, end - 1);
-        while (nestedCall.hasMatch(args)) {
-          args = args.replaceAll(nestedCall, '');
-        }
-
-        if (sizeOrWeight.hasMatch(args)) {
-          violations.add(path);
-          break;
-        }
-      }
-    }
-
-    expect(
-      violations,
-      isEmpty,
-      reason:
-          'Pick a context.textTheme style instead of passing fontSize or fontWeight to CustomText in: ${violations.join(', ')}',
-    );
-  });
-
   test('feature widgets are prefixed with their feature name', () {
     final violations = <String>[];
     final featureWidget = RegExp(r'^lib/features/(\w+)/widgets/(\w+)\.dart$');

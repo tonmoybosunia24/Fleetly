@@ -1,6 +1,6 @@
 # Project metadata
-name: template # App package name
-description: "A new Flutter project." # Short project description
+name: fleetly # App package name
+description: "Fleetly: manage your vehicles, drivers and rentals in one place." # Short project description
 publish_to: 'none' # Prevents accidental publishing to pub.dev
 version: 1.0.0+1 # App version (1.0.0 = version name, +1 = build number)
 

@@ -1,8 +1,8 @@
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
-import 'package:template/core/core.dart';
-import 'package:template/features/onboarding/model/onboarding_item.dart';
-import 'package:template/routes/app_routes.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/onboarding/model/onboarding_item.dart';
+import 'package:fleetly/routes/app_routes.dart';
 
 /// Manages the onboarding flow: the list of pages, the current page and remembering when onboarding is finished.
 class OnboardingController extends GetxController {

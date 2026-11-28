@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/splash/controller/splash_controller.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/splash/controller/splash_controller.dart';
 
 /// Shows the app's title and a loading indicator while [SplashController] runs the startup work.
 class SplashScreen extends GetView<SplashController> {

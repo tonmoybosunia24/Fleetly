@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
-import 'package:template/core/utils/dev_scenario.dart';
-import 'package:template/core/utils/view_state.dart';
+import 'package:fleetly/core/utils/dev_scenario.dart';
+import 'package:fleetly/core/utils/view_state.dart';
 
 /// What one fake load returns: whether it worked, whether it had no items, its error and whether that error was no internet.
 typedef _Result = ({bool ok, bool empty, String? error, bool offline});

@@ -3,9 +3,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'package:template/bindings/app_binding.dart';
-import 'package:template/core/core.dart';
-import 'package:template/routes/app_pages.dart';
+import 'package:fleetly/bindings/app_binding.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/routes/app_pages.dart';
 
 /// The root widget of the application. Reads the saved theme and language from [StorageService], then sets up responsive sizing, theming, localization and routing for the whole app.
 class MyApp extends StatelessWidget {

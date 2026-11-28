@@ -31,11 +31,11 @@ class AppColors {
   static const Color backgroundLight = Color(0xFFF5F5F5);
   static const Color backgroundDark = Color(0xFF0F1117);
 
-  // The light and dark theme's surface colors (cards, sheets, bottom bar).
+  // The light and dark theme's surface colors (cards, sheets, inputs on cards).
   static const Color surfaceLight = Color(0xFFFFFFFF);
   static const Color surfaceDark = Color(0xFF1A1D2B);
 
-  // The light and dark theme's surface variant colors.
+  // The light and dark theme's surface variant colors (grey boxes inside white cards and sheets).
   static const Color surfaceVariantLight = Color(0xFFF5F5F5);
   static const Color surfaceVariantDark = Color(0xFF252838);
 
@@ -51,12 +51,12 @@ class AppColors {
   static const Color borderLight = Color(0xFFE0E0E0);
   static const Color borderDark = Color(0xFF363946);
 
-  // The light and dark theme's outline colors.
+  // The light and dark theme's outline colors (skeletons, image placeholders).
   static const Color outlineLight = Color(0xFFE2E2E2);
   static const Color outlineDark = Color(0xFF323955);
 
-  // The light and dark theme's divider colors.
-  static const Color dividerLight = Color(0xFFDADADA);
+  // The light and dark theme's divider colors. Same as the border, for the lines inside cards.
+  static const Color dividerLight = Color(0xFFE0E0E0);
   static const Color dividerDark = Color(0xFF2A2E45);
 
   // The light and dark theme's primary text colors.
@@ -67,7 +67,7 @@ class AppColors {
   static const Color textSecondaryLight = Color(0xFF616161);
   static const Color textSecondaryDark = Color(0xFFA0A4B8);
 
-  // The light and dark theme's muted text colors.
+  // The light and dark theme's muted text colors (meta rows, subtitles).
   static const Color textMutedLight = Color(0xFF7E7D7D);
   static const Color textMutedDark = Color(0xFF8A8E9E);
 
@@ -77,73 +77,89 @@ class AppColors {
 
   // The light and dark theme's success status colors.
   static const Color successLight = Color(0xFF34C759);
-  static const Color successDark = Color(0xFF34C759);
+  static const Color successDark = Color(0xFF30D158);
 
   // The light and dark theme's warning status colors.
   static const Color warningLight = Color(0xFFFFCC00);
-  static const Color warningDark = Color(0xFFFFD60A);
+  static const Color warningDark = Color(0xFFFFD600);
 
   // The light and dark theme's error status colors.
   static const Color errorLight = Color(0xFFFF383C);
-  static const Color errorDark = Color(0xFFFF453A);
+  static const Color errorDark = Color(0xFFFF4245);
 
   // The light and dark theme's info status colors.
-  static const Color infoLight = Color(0xFF0277BD);
-  static const Color infoDark = Color(0xFF29B6F6);
+  static const Color infoLight = Color(0xFF0088FF);
+  static const Color infoDark = Color(0xFF0091FF);
 
-  // The light theme's soft status background colors.
-  static const Color successSoftLight = Color(
-    0x3334C759,
-  ); // rgba(52, 199, 89, 0.2)
-  static const Color warningSoftLight = Color(
-    0x33FFCC00,
-  ); // rgba(255, 204, 0, 0.2)
-  static const Color errorSoftLight = Color(
-    0x33FF383C,
-  ); // rgba(255, 56, 60, 0.2)
-  static const Color primarySoftLight = Color(
-    0x1AFA4A0C,
-  ); // rgba(250, 74, 12, 0.1)
+  // The light and dark theme's indigo accent colors (categories such as maintenance or others).
+  static const Color indigoLight = Color(0xFF6155F5);
+  static const Color indigoDark = Color(0xFF6D7CFF);
+
+  // The soft backgrounds behind a colored icon, badge or pill: the accent at 20% (primary at 10%).
+  static const Color primarySoftLight = Color(0x1AFA4A0C);
+  static const Color primarySoftDark = Color(0x26FF6D3A);
+  static const Color successSoftLight = Color(0x3334C759);
+  static const Color successSoftDark = Color(0x3330D158);
+  static const Color warningSoftLight = Color(0x33FFCC00);
+  static const Color warningSoftDark = Color(0x33FFD600);
+  static const Color errorSoftLight = Color(0x33FF383C);
+  static const Color errorSoftDark = Color(0x33FF4245);
+  static const Color infoSoftLight = Color(0x330088FF);
+  static const Color infoSoftDark = Color(0x330091FF);
+  static const Color indigoSoftLight = Color(0x336155F5);
+  static const Color indigoSoftDark = Color(0x336D7CFF);
 
   // The light and dark theme's overlay colors.
   static const Color overlayLight = Color(0x1AFA4A0C); // primary 10%
   static const Color overlayDark = Color(0x1AFF6D3A); // primary 10%
 
   // The light and dark theme's scrim colors for modals and barriers.
-  static const Color scrimLight = Color(0xB3000000); // rgba(0, 0, 0, 0.7)
-  static const Color scrimDark = Color(0xCC000000);
+  static const Color scrimLight = Color(0x73000000);
+  static const Color scrimDark = Color(0xA6000000);
 
-  // The shadow colors for buttons, cards, and bottom navigation.
+  // The shadow colors for buttons, cards, badges and bottom navigation.
   static const Color primaryShadow = Color(
     0x1AFA4A0C,
-  ); // 0px 4px 4px rgba(250, 74, 12, 0.1)
-  static const Color cardShadow = Color(0x1A100E0E); // rgba(16, 14, 14, 0.1)
+  ); // 0px 4px 2px rgba(250, 74, 12, 0.1): primary buttons
+  static const Color fabShadow = Color(
+    0x59FA4A0C,
+  ); // 0px 6px 16px rgba(250, 74, 12, 0.35): floating action buttons
+  static const Color cardShadow = Color(
+    0x1A100E0E,
+  ); // 0px 0px 2.15px rgba(16, 14, 14, 0.1): white cards
   static const Color cardShadowDark = Color(0x73000000); // rgba(0, 0, 0, 0.45)
+  static const Color avatarShadow = Color(
+    0x26000000,
+  ); // 0px 2px 4px rgba(0, 0, 0, 0.15): avatar ring, social buttons
+  static const Color badgeShadow = Color(
+    0x1F000000,
+  ); // 0px 2px 3px rgba(0, 0, 0, 0.12): status badge on a photo
   static const Color bottomNavShadow = Color(
     0x0F989292,
-  ); // rgba(152, 146, 146, 0.06)
+  ); // 0px -4px 23.5px rgba(152, 146, 146, 0.06)
 
-  // The light theme's primary linear gradient.
+  // The primary linear gradient of summary cards, left to right.
   static const LinearGradient primaryGradientLight = LinearGradient(
-    colors: [Color(0xFFFA4A0C), Color(0xFFFF6D3A)],
-    begin: Alignment.topLeft,
-    end: Alignment.bottomRight,
+    colors: [Color(0xFFFA4A0D), Color(0xFFFB7B3E)],
+    begin: Alignment.centerLeft,
+    end: Alignment.centerRight,
   );
 
-  // The dark theme's primary linear gradient.
+  // The dark theme's primary linear gradient, left to right.
   static const LinearGradient primaryGradientDark = LinearGradient(
-    colors: [Color(0xFFFF6D3A), Color(0xFFFA4A0C)],
-    begin: Alignment.topLeft,
-    end: Alignment.bottomRight,
+    colors: [Color(0xFFFA4A0C), Color(0xFFFF7B45)],
+    begin: Alignment.centerLeft,
+    end: Alignment.centerRight,
   );
 }
 
-/// The semantic colors of a theme, available through `context.appColors` or `Theme.of(context).extension<AppColorScheme>()`. Use [AppColorScheme.light] or [AppColorScheme.dark]. Each field is one named color role of the theme.
+/// The semantic colors of a theme, available through `context.appColors` or `Theme.of(context).extension<AppColorScheme>()`. Use [AppColorScheme.light] or [AppColorScheme.dark]. Each field is one named color role of the theme; each `*Soft` field is the 10-20% tint of its accent used behind icons, badges and pills.
 @immutable
 class AppColorScheme extends ThemeExtension<AppColorScheme> {
   final Color primary;
   final Color onPrimary;
   final Color primaryVariant;
+  final Color primarySoft;
   final Color secondary;
   final Color secondaryVariant;
   final Color background;
@@ -159,9 +175,15 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
   final Color textMuted;
   final Color textHint;
   final Color success;
+  final Color successSoft;
   final Color warning;
+  final Color warningSoft;
   final Color error;
+  final Color errorSoft;
   final Color info;
+  final Color infoSoft;
+  final Color indigo;
+  final Color indigoSoft;
   final Color overlay;
   final Color scrim;
   final LinearGradient primaryGradient;
@@ -171,6 +193,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     required this.primary,
     required this.onPrimary,
     required this.primaryVariant,
+    required this.primarySoft,
     required this.secondary,
     required this.secondaryVariant,
     required this.background,
@@ -186,9 +209,15 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     required this.textMuted,
     required this.textHint,
     required this.success,
+    required this.successSoft,
     required this.warning,
+    required this.warningSoft,
     required this.error,
+    required this.errorSoft,
     required this.info,
+    required this.infoSoft,
+    required this.indigo,
+    required this.indigoSoft,
     required this.overlay,
     required this.scrim,
     required this.primaryGradient,
@@ -199,6 +228,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     primary: AppColors.primaryLight,
     onPrimary: AppColors.onPrimaryLight,
     primaryVariant: AppColors.primaryVariantLight,
+    primarySoft: AppColors.primarySoftLight,
     secondary: AppColors.secondaryLight,
     secondaryVariant: AppColors.secondaryVariantLight,
     background: AppColors.backgroundLight,
@@ -214,9 +244,15 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     textMuted: AppColors.textMutedLight,
     textHint: AppColors.textHintLight,
     success: AppColors.successLight,
+    successSoft: AppColors.successSoftLight,
     warning: AppColors.warningLight,
+    warningSoft: AppColors.warningSoftLight,
     error: AppColors.errorLight,
+    errorSoft: AppColors.errorSoftLight,
     info: AppColors.infoLight,
+    infoSoft: AppColors.infoSoftLight,
+    indigo: AppColors.indigoLight,
+    indigoSoft: AppColors.indigoSoftLight,
     overlay: AppColors.overlayLight,
     scrim: AppColors.scrimLight,
     primaryGradient: AppColors.primaryGradientLight,
@@ -227,6 +263,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     primary: AppColors.primaryDark,
     onPrimary: AppColors.onPrimaryDark,
     primaryVariant: AppColors.primaryVariantDark,
+    primarySoft: AppColors.primarySoftDark,
     secondary: AppColors.secondaryDark,
     secondaryVariant: AppColors.secondaryVariantDark,
     background: AppColors.backgroundDark,
@@ -242,9 +279,15 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     textMuted: AppColors.textMutedDark,
     textHint: AppColors.textHintDark,
     success: AppColors.successDark,
+    successSoft: AppColors.successSoftDark,
     warning: AppColors.warningDark,
+    warningSoft: AppColors.warningSoftDark,
     error: AppColors.errorDark,
+    errorSoft: AppColors.errorSoftDark,
     info: AppColors.infoDark,
+    infoSoft: AppColors.infoSoftDark,
+    indigo: AppColors.indigoDark,
+    indigoSoft: AppColors.indigoSoftDark,
     overlay: AppColors.overlayDark,
     scrim: AppColors.scrimDark,
     primaryGradient: AppColors.primaryGradientDark,
@@ -256,6 +299,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     Color? primary,
     Color? onPrimary,
     Color? primaryVariant,
+    Color? primarySoft,
     Color? secondary,
     Color? secondaryVariant,
     Color? background,
@@ -271,9 +315,15 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     Color? textMuted,
     Color? textHint,
     Color? success,
+    Color? successSoft,
     Color? warning,
+    Color? warningSoft,
     Color? error,
+    Color? errorSoft,
     Color? info,
+    Color? infoSoft,
+    Color? indigo,
+    Color? indigoSoft,
     Color? overlay,
     Color? scrim,
     LinearGradient? primaryGradient,
@@ -282,6 +332,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
       primary: primary ?? this.primary,
       onPrimary: onPrimary ?? this.onPrimary,
       primaryVariant: primaryVariant ?? this.primaryVariant,
+      primarySoft: primarySoft ?? this.primarySoft,
       secondary: secondary ?? this.secondary,
       secondaryVariant: secondaryVariant ?? this.secondaryVariant,
       background: background ?? this.background,
@@ -297,9 +348,15 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
       textMuted: textMuted ?? this.textMuted,
       textHint: textHint ?? this.textHint,
       success: success ?? this.success,
+      successSoft: successSoft ?? this.successSoft,
       warning: warning ?? this.warning,
+      warningSoft: warningSoft ?? this.warningSoft,
       error: error ?? this.error,
+      errorSoft: errorSoft ?? this.errorSoft,
       info: info ?? this.info,
+      infoSoft: infoSoft ?? this.infoSoft,
+      indigo: indigo ?? this.indigo,
+      indigoSoft: indigoSoft ?? this.indigoSoft,
       overlay: overlay ?? this.overlay,
       scrim: scrim ?? this.scrim,
       primaryGradient: primaryGradient ?? this.primaryGradient,
@@ -314,6 +371,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
       primary: Color.lerp(primary, other.primary, t)!,
       onPrimary: Color.lerp(onPrimary, other.onPrimary, t)!,
       primaryVariant: Color.lerp(primaryVariant, other.primaryVariant, t)!,
+      primarySoft: Color.lerp(primarySoft, other.primarySoft, t)!,
       secondary: Color.lerp(secondary, other.secondary, t)!,
       secondaryVariant: Color.lerp(
         secondaryVariant,
@@ -333,9 +391,15 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
       textMuted: Color.lerp(textMuted, other.textMuted, t)!,
       textHint: Color.lerp(textHint, other.textHint, t)!,
       success: Color.lerp(success, other.success, t)!,
+      successSoft: Color.lerp(successSoft, other.successSoft, t)!,
       warning: Color.lerp(warning, other.warning, t)!,
+      warningSoft: Color.lerp(warningSoft, other.warningSoft, t)!,
       error: Color.lerp(error, other.error, t)!,
+      errorSoft: Color.lerp(errorSoft, other.errorSoft, t)!,
       info: Color.lerp(info, other.info, t)!,
+      infoSoft: Color.lerp(infoSoft, other.infoSoft, t)!,
+      indigo: Color.lerp(indigo, other.indigo, t)!,
+      indigoSoft: Color.lerp(indigoSoft, other.indigoSoft, t)!,
       overlay: Color.lerp(overlay, other.overlay, t)!,
       scrim: Color.lerp(scrim, other.scrim, t)!,
       primaryGradient: t < 0.5 ? primaryGradient : other.primaryGradient,

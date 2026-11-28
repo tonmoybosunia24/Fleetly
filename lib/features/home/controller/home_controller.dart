@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/home/model/home_post.dart';
-import 'package:template/features/home/repository/home_repository.dart';
-import 'package:template/features/main/controller/main_controller.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/home/model/home_post.dart';
+import 'package:fleetly/features/home/repository/home_repository.dart';
+import 'package:fleetly/features/main/controller/main_controller.dart';
 
 /// Holds the state and logic of the home tab: loads the post feed and manages the screen state.
 class HomeController extends GetxController with ViewStateMixin {

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/profile/controller/language_controller.dart';
-import 'package:template/features/profile/widgets/profile_language_section.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/profile/controller/language_controller.dart';
+import 'package:fleetly/features/profile/widgets/profile_language_section.dart';
 
 /// The screen for picking the app language. The choice is only applied when Save is tapped.
 class LanguageScreen extends GetView<LanguageController> {

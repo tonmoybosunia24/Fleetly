@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// The state a data screen shows: loading, empty, error, offline or content.
 enum ViewState { loading, empty, error, offline, content }

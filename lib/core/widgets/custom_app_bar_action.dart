@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A round icon button for [CustomAppBar], used for the back arrow and the end-side actions. Params: [icon]: SVG path from [IconPath]. [onTap]: called when the button is tapped. [tooltip]: the already translated label for accessibility. [flipInRtl]: mirrors directional icons in right-to-left languages. Defaults to false.
 class CustomAppBarAction extends StatelessWidget {

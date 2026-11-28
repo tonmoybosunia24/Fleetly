@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:template/core/storage/storage_service.dart';
+import 'package:fleetly/core/storage/storage_service.dart';
 
 /// Changes the app's theme and language at runtime and saves the choice through [StorageService].
 class SettingsUtil {

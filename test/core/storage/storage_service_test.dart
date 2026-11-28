@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:template/core/storage/storage_service.dart';
+import 'package:fleetly/core/storage/storage_service.dart';
 
 final DateTime _now = DateTime.utc(2026, 1, 1);
 final int _nowMs = _now.millisecondsSinceEpoch;

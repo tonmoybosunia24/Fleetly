@@ -1,17 +1,17 @@
 import 'package:get/route_manager.dart';
-import 'package:template/features/auth/binding/login_binding.dart';
-import 'package:template/features/auth/view/login_screen.dart';
-import 'package:template/features/main/binding/main_binding.dart';
-import 'package:template/features/main/view/main_screen.dart';
-import 'package:template/features/onboarding/binding/onboarding_binding.dart';
-import 'package:template/features/onboarding/view/onboarding_screen.dart';
-import 'package:template/features/profile/binding/language_binding.dart';
-import 'package:template/features/profile/view/language_screen.dart';
-import 'package:template/features/splash/binding/splash_binding.dart';
-import 'package:template/features/splash/view/splash_screen.dart';
-import 'package:template/routes/app_routes.dart';
+import 'package:fleetly/features/auth/binding/login_binding.dart';
+import 'package:fleetly/features/auth/view/login_screen.dart';
+import 'package:fleetly/features/main/binding/main_binding.dart';
+import 'package:fleetly/features/main/view/main_screen.dart';
+import 'package:fleetly/features/onboarding/binding/onboarding_binding.dart';
+import 'package:fleetly/features/onboarding/view/onboarding_screen.dart';
+import 'package:fleetly/features/profile/binding/language_binding.dart';
+import 'package:fleetly/features/profile/view/language_screen.dart';
+import 'package:fleetly/features/splash/binding/splash_binding.dart';
+import 'package:fleetly/features/splash/view/splash_screen.dart';
+import 'package:fleetly/routes/app_routes.dart';
 
-export 'package:template/routes/app_routes.dart';
+export 'package:fleetly/routes/app_routes.dart';
 
 /// The app's pages, each linked to its route and binding.
 class AppPages {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// The app's text widget: applies a text style and scales its font size for the screen. Params: [text]: the string to display. [style]: base text style. Defaults to the theme's bodyLarge. [fontSize]: overrides the size of [style]. [fontWeight]: overrides the weight of [style]. [color]: overrides the color of [style]. [textAlign]: horizontal alignment of the text. [maxLines]: maximum number of lines. [overflow]: how text that doesn't fit is handled. [strutStyle]: forces fixed line metrics.
 class CustomText extends StatelessWidget {

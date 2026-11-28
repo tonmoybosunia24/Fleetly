@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:template/features/home/repository/home_repository.dart';
+import 'package:fleetly/features/home/repository/home_repository.dart';
 
 import '../controller/home_controller.dart';
 

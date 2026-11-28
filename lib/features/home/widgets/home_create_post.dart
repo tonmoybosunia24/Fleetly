@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A flat box at the top of the feed for writing a new post's title. Params: [controller]: holds the entered title. [canSubmit]: whether there is a title to send. [isSubmitting]: shows a spinner on the post button. [errorText]: the already translated reason the last attempt failed. [onSubmit]: called when the post button is tapped.
 class HomeCreatePost extends StatelessWidget {

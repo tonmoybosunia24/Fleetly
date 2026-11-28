@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A centered placeholder for a feature that isn't ready yet: an icon, a title, a subtitle and a small home button, drawn by [CustomScreenState]. Params: [icon]: SVG path from [IconPath] for the feature. [onHomeTap]: called when the home button is tapped. [title]: the already translated title. Defaults to a coming soon title. [subtitle]: the already translated text under the title. Defaults to a general coming soon message.
 class CustomComingSoon extends StatelessWidget {

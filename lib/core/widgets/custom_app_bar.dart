@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A reusable app bar with a start-aligned title, a soft bottom line and round action buttons. The back arrow only appears when there is a route to go back to, so root screens and main tabs don't show it. Params: [title]: the already translated title. [avatar]: photo shown in a gradient ring before the title, for a profile-style bar. [subtitle]: the already translated small text under the title, shown only with [avatar]. [actions]: widgets on the end side, usually [CustomAppBarAction]. [onBack]: replaces the default back behavior. [showBackButton]: set to false to hide the back arrow. Defaults to true.
 class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {

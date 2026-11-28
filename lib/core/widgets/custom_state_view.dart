@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// Shows a data screen in its current [ViewState]: a skeleton, an empty, error or offline message, or the content, with the dev scenario switcher floating above it in debug builds. Params: [state]: the state to show. [child]: the content. [onRetry]: reloads the data, from the retry button or pull-to-refresh. [isRetrying]: shows a spinner on the retry button. [loadingChild]: a skeleton shaped like the content. Defaults to generic cards. [loadingLabel]: the already translated text screen readers hear while loading. [emptyTitle]: the already translated empty heading. [emptyMessage]: the already translated empty text. [errorMessage]: the already translated error text. Defaults to a generic message.
 class CustomStateView extends StatelessWidget {

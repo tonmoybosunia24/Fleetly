@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// The author row at the top of a post or the create post box: ringed avatar, name and a small label. Params: [avatar]: the author's photo, which fills the ring. [name]: the author's full name. [subtitle]: small text under the name. [trailing]: optional widget on the end side.
 class HomePostAuthor extends StatelessWidget {

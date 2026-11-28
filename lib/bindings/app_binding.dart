@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:template/core/network/network_caller.dart';
+import 'package:fleetly/core/network/network_caller.dart';
 
 /// Registers the app-wide dependencies that must exist before the first screen opens, such as [NetworkCaller].
 class AppBinding extends Bindings {

@@ -1,8 +1,8 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
-import 'package:template/core/localization/app_translations.dart';
-import 'package:template/core/utils/validators.dart';
+import 'package:fleetly/core/localization/app_translations.dart';
+import 'package:fleetly/core/utils/validators.dart';
 
 /// Tests the form field rules in [AppValidators] and that their messages follow the current language.
 void main() {

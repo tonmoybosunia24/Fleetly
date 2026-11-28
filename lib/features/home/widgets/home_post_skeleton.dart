@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// The loading placeholder of one feed post. It copies the layout of HomePostCard (author row, square photo, action row, likes and caption), so the feed doesn't jump when the posts arrive.
 class HomePostSkeleton extends StatelessWidget {

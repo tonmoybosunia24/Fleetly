@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// A titled card on the profile screen. Params: [title]: the already translated heading above the card. [children]: the rows of the card, separated by thin lines.
 class ProfileSection extends StatelessWidget {

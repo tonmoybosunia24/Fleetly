@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:template/core/core.dart';
+import 'package:fleetly/core/core.dart';
 
 /// The small pill-shaped toggle used in the profile rows. Params: [value]: the current state. [onChanged]: called when the switch is tapped.
 class ProfileSwitch extends StatelessWidget {

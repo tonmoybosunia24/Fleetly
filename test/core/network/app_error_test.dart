@@ -1,8 +1,8 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
-import 'package:template/core/localization/app_translations.dart';
-import 'package:template/core/network/app_error.dart';
+import 'package:fleetly/core/localization/app_translations.dart';
+import 'package:fleetly/core/network/app_error.dart';
 
 const Locale _english = Locale('en', 'US');
 const Locale _bengali = Locale('bn', 'BD');

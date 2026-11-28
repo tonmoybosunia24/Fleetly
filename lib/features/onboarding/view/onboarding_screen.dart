@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
-import 'package:template/core/core.dart';
-import 'package:template/features/onboarding/controller/onboarding_controller.dart';
-import 'package:template/features/onboarding/widgets/onboarding_page_content.dart';
-import 'package:template/features/onboarding/widgets/onboarding_page_indicator.dart';
+import 'package:fleetly/core/core.dart';
+import 'package:fleetly/features/onboarding/controller/onboarding_controller.dart';
+import 'package:fleetly/features/onboarding/widgets/onboarding_page_content.dart';
+import 'package:fleetly/features/onboarding/widgets/onboarding_page_indicator.dart';
 
 /// The OnboardingScreen shows a swipeable set of intro pages with a skip action, a page indicator and a next / get started button.
 class OnboardingScreen extends GetView<OnboardingController> {

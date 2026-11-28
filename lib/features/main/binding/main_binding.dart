@@ -1,9 +1,9 @@
 import 'package:get/get.dart';
-import 'package:template/features/home/binding/home_binding.dart';
-import 'package:template/features/notification/binding/notification_binding.dart';
-import 'package:template/features/profile/binding/profile_binding.dart';
-import 'package:template/features/search/binding/search_binding.dart';
-import 'package:template/features/settings/binding/settings_binding.dart';
+import 'package:fleetly/features/home/binding/home_binding.dart';
+import 'package:fleetly/features/notification/binding/notification_binding.dart';
+import 'package:fleetly/features/profile/binding/profile_binding.dart';
+import 'package:fleetly/features/search/binding/search_binding.dart';
+import 'package:fleetly/features/settings/binding/settings_binding.dart';
 
 import '../controller/main_controller.dart';
 
