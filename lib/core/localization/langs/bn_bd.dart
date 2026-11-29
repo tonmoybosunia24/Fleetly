@@ -16,16 +16,23 @@ const Map<String, String> bnBD = {
   AppStrings.onboardingTitle3: 'বিস্তারিত রিপোর্ট পান',
   AppStrings.onboardingDesc3: 'এক ট্যাপে সাপ্তাহিক বা মাসিক রিপোর্ট তৈরি করুন। টাকার আসা-যাওয়া বুঝুন আর গাড়ির ব্যবসা বাড়ান।',
 
+  // Auth (shared by the auth screens)
+  AppStrings.authSignIn: 'সাইন ইন',
+  AppStrings.authSignUp: 'সাইন আপ',
+  AppStrings.authNoAccount: 'অ্যাকাউন্ট নেই?',
+  AppStrings.authOrContinueWith: 'অথবা এভাবে চালিয়ে যান',
+  AppStrings.authContinueWithFacebook: 'Facebook দিয়ে চালিয়ে যান',
+  AppStrings.authContinueWithGoogle: 'Google দিয়ে চালিয়ে যান',
+
+  // Welcome
+  AppStrings.welcomeTitle: 'চলুন শুরু করি',
+
   // Login
   AppStrings.loginTitle: 'আবার স্বাগতম!',
   AppStrings.loginEmailHint: 'আপনার ইমেইল লিখুন',
   AppStrings.loginPasswordHint: 'আপনার পাসওয়ার্ড লিখুন',
   AppStrings.loginRememberMe: 'মনে রাখুন',
-  AppStrings.loginSignIn: 'সাইন ইন',
   AppStrings.loginForgotPassword: 'পাসওয়ার্ড ভুলে গেছেন?',
-  AppStrings.loginOrContinueWith: 'অথবা এভাবে চালিয়ে যান',
-  AppStrings.loginNoAccount: 'অ্যাকাউন্ট নেই?',
-  AppStrings.loginSignUp: 'সাইন আপ',
 
   // Main screen tabs and header
   AppStrings.navHome: 'হোম',

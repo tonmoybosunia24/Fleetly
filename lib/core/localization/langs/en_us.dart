@@ -16,16 +16,23 @@ const Map<String, String> enUS = {
   AppStrings.onboardingTitle3: 'Get Detailed Insights',
   AppStrings.onboardingDesc3: 'Generate smart weekly or monthly reports with a single tap. Understand your cash flow and grow your vehicle business.',
 
+  // Auth (shared by the auth screens)
+  AppStrings.authSignIn: 'Sign In',
+  AppStrings.authSignUp: 'Sign Up',
+  AppStrings.authNoAccount: 'Don’t have an Account?',
+  AppStrings.authOrContinueWith: 'Or Continue With',
+  AppStrings.authContinueWithFacebook: 'Continue With Facebook',
+  AppStrings.authContinueWithGoogle: 'Continue With Google',
+
+  // Welcome
+  AppStrings.welcomeTitle: 'Let’s Get Started',
+
   // Login
   AppStrings.loginTitle: 'Welcome Back!',
   AppStrings.loginEmailHint: 'Enter Your Email',
   AppStrings.loginPasswordHint: 'Enter Your Password',
   AppStrings.loginRememberMe: 'Remember me',
-  AppStrings.loginSignIn: 'Sign In',
   AppStrings.loginForgotPassword: 'Forgot Password?',
-  AppStrings.loginOrContinueWith: 'Or Continue With',
-  AppStrings.loginNoAccount: 'Don’t have an account?',
-  AppStrings.loginSignUp: 'Sign Up',
 
   // Main screen tabs and header
   AppStrings.navHome: 'Home',

@@ -13,6 +13,7 @@ class AppDimensions {
   static const double padding10 = 10.0;
   static const double padding12 = 12.0;
   static const double padding14 = 14.0;
+  static const double padding15 = 15.0;
   static const double padding16 = 16.0;
   static const double padding18 = 18.0;
   static const double padding20 = 20.0;
@@ -114,6 +115,9 @@ class AppDimensions {
   static const double onboardingArtHeight = 500.0;
   static const double onboardingIllustrationWidth = 363.0;
   static const double onboardingIllustrationHeight = 228.0;
+
+  // Welcome screen illustration (square).
+  static const double welcomeIllustrationSize = 300.0;
 
   // Page indicator dots: small round dots, the active one stretched into a pill.
   static const double pageDotSize = 6.0;

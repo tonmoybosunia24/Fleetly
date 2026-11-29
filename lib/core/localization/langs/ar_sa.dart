@@ -16,16 +16,23 @@ const Map<String, String> arSA = {
   AppStrings.onboardingTitle3: 'احصل على تقارير مفصّلة',
   AppStrings.onboardingDesc3: 'أنشئ تقارير أسبوعية أو شهرية بلمسة واحدة. افهم تدفّقك النقدي ونمِّ أعمال مركباتك.',
 
+  // Auth (shared by the auth screens)
+  AppStrings.authSignIn: 'تسجيل الدخول',
+  AppStrings.authSignUp: 'إنشاء حساب',
+  AppStrings.authNoAccount: 'ليس لديك حساب؟',
+  AppStrings.authOrContinueWith: 'أو المتابعة باستخدام',
+  AppStrings.authContinueWithFacebook: 'المتابعة باستخدام فيسبوك',
+  AppStrings.authContinueWithGoogle: 'المتابعة باستخدام جوجل',
+
+  // Welcome
+  AppStrings.welcomeTitle: 'لنبدأ',
+
   // Login
   AppStrings.loginTitle: 'مرحباً بعودتك!',
   AppStrings.loginEmailHint: 'أدخل بريدك الإلكتروني',
   AppStrings.loginPasswordHint: 'أدخل كلمة المرور',
   AppStrings.loginRememberMe: 'تذكرني',
-  AppStrings.loginSignIn: 'تسجيل الدخول',
   AppStrings.loginForgotPassword: 'نسيت كلمة المرور؟',
-  AppStrings.loginOrContinueWith: 'أو المتابعة باستخدام',
-  AppStrings.loginNoAccount: 'ليس لديك حساب؟',
-  AppStrings.loginSignUp: 'إنشاء حساب',
 
   // Main screen tabs and header
   AppStrings.navHome: 'الرئيسية',

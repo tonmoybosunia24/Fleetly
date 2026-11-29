@@ -99,11 +99,11 @@ class OnboardingController extends GetxController {
     );
   }
 
-  // Remembers that onboarding is done and moves to the auth flow. Opens login until the welcome screen exists.
+  // Remembers that onboarding is done and opens the welcome screen, the start of the auth flow.
   Future<void> complete() async {
     await _storage.setOnboarded();
     if (isClosed) return;
-    Get.offAllNamed(AppRoutes.login);
+    Get.offAllNamed(AppRoutes.welcome);
   }
 
   @override

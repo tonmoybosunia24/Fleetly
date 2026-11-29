@@ -3,7 +3,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 import 'package:fleetly/core/core.dart';
 import 'package:fleetly/routes/app_routes.dart';
 
-/// Runs the app's startup work behind the splash screen, shows the app version, then opens onboarding, login or the main screen.
+/// Runs the app's startup work behind the splash screen, shows the app version, then opens onboarding, the welcome screen or the main screen.
 class SplashController extends GetxController {
   final StorageService _storage = Get.find<StorageService>();
   static const Duration _minSplashDuration = Duration(milliseconds: 1500);
@@ -46,10 +46,10 @@ class SplashController extends GetxController {
   Future<String> _resolveNextRoute() async {
     try {
       if (!_storage.hasOnboarded()) return AppRoutes.onboarding;
-      return await _isLoggedIn() ? AppRoutes.main : AppRoutes.login;
+      return await _isLoggedIn() ? AppRoutes.main : AppRoutes.welcome;
     } catch (e, stackTrace) {
       AppLogger.logError('Splash startup failed', e, stackTrace);
-      return AppRoutes.login;
+      return AppRoutes.welcome;
     }
   }
 

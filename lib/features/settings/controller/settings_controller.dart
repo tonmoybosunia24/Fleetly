@@ -35,13 +35,13 @@ class SettingsController extends GetxController {
     );
   }
 
-  // Clears the saved session and opens the login screen. When the backend has a logout endpoint, call it through a repository before clearAuth().
+  // Clears the saved session and opens the welcome screen. When the backend has a logout endpoint, call it through a repository before clearAuth().
   Future<void> logout() async {
     if (isLoggingOut.value) return;
     isLoggingOut.value = true;
     await _storage.clearAuth();
     if (isClosed) return;
-    Get.offAllNamed(AppRoutes.login);
+    Get.offAllNamed(AppRoutes.welcome);
   }
 
   @override

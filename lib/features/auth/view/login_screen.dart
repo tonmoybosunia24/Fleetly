@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
 import 'package:fleetly/core/core.dart';
 import 'package:fleetly/features/auth/controller/login_controller.dart';
+import 'package:fleetly/features/auth/widgets/auth_or_divider.dart';
+import 'package:fleetly/features/auth/widgets/auth_prompt_link.dart';
 import 'package:fleetly/features/auth/widgets/auth_social_button.dart';
 
 /// The login screen of the auth flow: email & password fields, remember me, sign in, forgot password, social sign-in and a link to sign up.
@@ -203,7 +205,7 @@ class LoginScreen extends GetView<LoginController> {
 
                                     // Sign in
                                     CustomButton(
-                                      text: AppStrings.loginSignIn.tr,
+                                      text: AppStrings.authSignIn.tr,
                                       onPressed: controller.signIn,
                                     ),
                                     SizedBox(
@@ -226,29 +228,7 @@ class LoginScreen extends GetView<LoginController> {
                                     ),
 
                                     // Or continue with
-                                    Row(
-                                      children: [
-                                        Expanded(
-                                          child: Divider(color: colors.border),
-                                        ),
-                                        Padding(
-                                          padding: EdgeInsets.symmetric(
-                                            horizontal: getWidth(
-                                              AppDimensions.space8,
-                                            ),
-                                          ),
-                                          child: CustomText(
-                                            text: AppStrings
-                                                .loginOrContinueWith
-                                                .tr,
-                                            style: textTheme.bodyMedium,
-                                          ),
-                                        ),
-                                        Expanded(
-                                          child: Divider(color: colors.border),
-                                        ),
-                                      ],
-                                    ),
+                                    const AuthOrDivider(),
                                     SizedBox(
                                       height: getHeight(AppDimensions.space24),
                                     ),
@@ -280,25 +260,10 @@ class LoginScreen extends GetView<LoginController> {
                                     ),
 
                                     // Sign up
-                                    Wrap(
-                                      alignment: WrapAlignment.center,
-                                      crossAxisAlignment:
-                                          WrapCrossAlignment.center,
-                                      spacing: getWidth(AppDimensions.space4),
-                                      children: [
-                                        CustomText(
-                                          text: AppStrings.loginNoAccount.tr,
-                                          style: textTheme.bodyMedium,
-                                        ),
-                                        GestureDetector(
-                                          onTap: () => {},
-                                          child: CustomText(
-                                            text: AppStrings.loginSignUp.tr,
-                                            style: textTheme.titleMedium,
-                                            color: colors.primary,
-                                          ),
-                                        ),
-                                      ],
+                                    AuthPromptLink(
+                                      message: AppStrings.authNoAccount.tr,
+                                      actionText: AppStrings.authSignUp.tr,
+                                      onTap: () {},
                                     ),
                                     SizedBox(
                                       height: getHeight(AppDimensions.space32),
