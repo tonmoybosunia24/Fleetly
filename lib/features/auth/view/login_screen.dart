@@ -83,7 +83,7 @@ class LoginScreen extends GetView<LoginController> {
             // Forgot password
             Center(
               child: GestureDetector(
-                onTap: () {},
+                onTap: () => Get.toNamed(AppRoutes.forgotPassword),
                 child: CustomText(
                   text: AppStrings.loginForgotPassword.tr,
                   style: textTheme.bodyLarge,

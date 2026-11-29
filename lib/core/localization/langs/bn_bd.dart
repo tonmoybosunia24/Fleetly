@@ -26,6 +26,7 @@ const Map<String, String> bnBD = {
   AppStrings.authEmailHint: 'আপনার ইমেইল লিখুন',
   AppStrings.authPasswordHint: 'আপনার পাসওয়ার্ড লিখুন',
   AppStrings.authHaveAccount: 'আগে থেকেই অ্যাকাউন্ট আছে?',
+  AppStrings.authSubmit: 'জমা দিন',
 
   // Welcome
   AppStrings.welcomeTitle: 'চলুন শুরু করি',
@@ -42,6 +43,28 @@ const Map<String, String> bnBD = {
   AppStrings.registerConfirmPasswordHint: 'পাসওয়ার্ডটি আবার লিখুন',
   AppStrings.registerAgreeTerms: 'আমি শর্তাবলি ও গোপনীয়তা নীতিতে সম্মত',
   AppStrings.registerTermsRequired: 'শর্তাবলি ও গোপনীয়তা নীতিতে সম্মতি দিন',
+
+  // Forgot password
+  AppStrings.forgotPasswordTitle: 'পাসওয়ার্ড ভুলে গেছেন?',
+  AppStrings.forgotPasswordSubtitle:
+      'চিন্তা করবেন না! এমন হতেই পারে। আপনার অ্যাকাউন্টের ইমেইলটি লিখুন।',
+  AppStrings.forgotPasswordSendOtp: 'OTP পাঠান',
+  AppStrings.forgotPasswordRemember: 'পাসওয়ার্ড মনে পড়েছে?',
+
+  // OTP verification
+  AppStrings.otpTitle: 'OTP যাচাই',
+  AppStrings.otpSubtitle: 'আপনার ইমেইলে পাঠানো @length সংখ্যার কোডটি লিখুন',
+  AppStrings.otpCodeRequired: '@length সংখ্যার কোডটি লিখুন',
+  AppStrings.otpNoCode: 'কোড পাননি?',
+  AppStrings.otpResend: 'আবার পাঠান',
+  AppStrings.otpCountdown: '@time সে.',
+
+  // Change password
+  AppStrings.changePasswordTitle: 'নতুন পাসওয়ার্ড তৈরি করুন',
+  AppStrings.changePasswordSubtitle:
+      'নতুন পাসওয়ার্ডটি আগের পাসওয়ার্ডগুলো থেকে আলাদা হতে হবে।',
+  AppStrings.changePasswordNewHint: 'নতুন পাসওয়ার্ড লিখুন',
+  AppStrings.changePasswordConfirmHint: 'নতুন পাসওয়ার্ডটি আবার লিখুন',
 
   // Main screen tabs and header
   AppStrings.navHome: 'হোম',

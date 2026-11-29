@@ -30,6 +30,7 @@ class AppStrings {
   static const String authEmailHint = 'auth_email_hint';
   static const String authPasswordHint = 'auth_password_hint';
   static const String authHaveAccount = 'auth_have_account';
+  static const String authSubmit = 'auth_submit';
 
   // Welcome
   static const String welcomeTitle = 'welcome_title';
@@ -47,6 +48,27 @@ class AppStrings {
       'register_confirm_password_hint';
   static const String registerAgreeTerms = 'register_agree_terms';
   static const String registerTermsRequired = 'register_terms_required';
+
+  // Forgot password
+  static const String forgotPasswordTitle = 'forgot_password_title';
+  static const String forgotPasswordSubtitle = 'forgot_password_subtitle';
+  static const String forgotPasswordSendOtp = 'forgot_password_send_otp';
+  static const String forgotPasswordRemember = 'forgot_password_remember';
+
+  // OTP verification
+  static const String otpTitle = 'otp_title';
+  static const String otpSubtitle = 'otp_subtitle';
+  static const String otpCodeRequired = 'otp_code_required';
+  static const String otpNoCode = 'otp_no_code';
+  static const String otpResend = 'otp_resend';
+  static const String otpCountdown = 'otp_countdown';
+
+  // Change password
+  static const String changePasswordTitle = 'change_password_title';
+  static const String changePasswordSubtitle = 'change_password_subtitle';
+  static const String changePasswordNewHint = 'change_password_new_hint';
+  static const String changePasswordConfirmHint =
+      'change_password_confirm_hint';
 
   // Main screen tabs and header
   static const String navHome = 'nav_home';

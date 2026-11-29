@@ -3,6 +3,12 @@ import 'package:fleetly/features/auth/binding/login_binding.dart';
 import 'package:fleetly/features/auth/view/login_screen.dart';
 import 'package:fleetly/features/auth/binding/register_binding.dart';
 import 'package:fleetly/features/auth/view/register_screen.dart';
+import 'package:fleetly/features/auth/binding/forgot_password_binding.dart';
+import 'package:fleetly/features/auth/view/forgot_password_screen.dart';
+import 'package:fleetly/features/auth/binding/otp_verification_binding.dart';
+import 'package:fleetly/features/auth/view/otp_verification_screen.dart';
+import 'package:fleetly/features/auth/binding/change_password_binding.dart';
+import 'package:fleetly/features/auth/view/change_password_screen.dart';
 import 'package:fleetly/features/auth/binding/welcome_binding.dart';
 import 'package:fleetly/features/auth/view/welcome_screen.dart';
 import 'package:fleetly/features/main/binding/main_binding.dart';
@@ -53,6 +59,23 @@ class AppPages {
       name: AppRoutes.register,
       page: () => const RegisterScreen(),
       binding: RegisterBinding(),
+    ),
+
+    // Auth flow: forgot password, then the emailed code, then a new password
+    GetPage(
+      name: AppRoutes.forgotPassword,
+      page: () => const ForgotPasswordScreen(),
+      binding: ForgotPasswordBinding(),
+    ),
+    GetPage(
+      name: AppRoutes.otpVerification,
+      page: () => const OtpVerificationScreen(),
+      binding: OtpVerificationBinding(),
+    ),
+    GetPage(
+      name: AppRoutes.changePassword,
+      page: () => const ChangePasswordScreen(),
+      binding: ChangePasswordBinding(),
     ),
 
     // Define the route for the main screen

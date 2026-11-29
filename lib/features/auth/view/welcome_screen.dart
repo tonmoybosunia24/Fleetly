@@ -78,6 +78,7 @@ class WelcomeScreen extends GetView<WelcomeController> {
                   // Sign in
                   CustomButton(
                     text: AppStrings.authSignIn.tr,
+                    trailingIcon: IconPath.arrowRight,
                     onPressed: () => Get.toNamed(AppRoutes.login),
                   ),
                   SizedBox(height: getHeight(AppDimensions.space16)),

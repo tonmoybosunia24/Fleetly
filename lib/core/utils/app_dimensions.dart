@@ -119,6 +119,9 @@ class AppDimensions {
   // Welcome screen illustration (square).
   static const double welcomeIllustrationSize = 300.0;
 
+  // One round digit box of the OTP code input.
+  static const double otpBoxSize = 50.0;
+
   // Page indicator dots: small round dots, the active one stretched into a pill.
   static const double pageDotSize = 6.0;
   static const double pageDotActiveWidth = 17.0;

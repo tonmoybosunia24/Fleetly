@@ -26,6 +26,7 @@ const Map<String, String> arSA = {
   AppStrings.authEmailHint: 'أدخل بريدك الإلكتروني',
   AppStrings.authPasswordHint: 'أدخل كلمة المرور',
   AppStrings.authHaveAccount: 'لديك حساب بالفعل؟',
+  AppStrings.authSubmit: 'إرسال',
 
   // Welcome
   AppStrings.welcomeTitle: 'لنبدأ',
@@ -42,6 +43,29 @@ const Map<String, String> arSA = {
   AppStrings.registerConfirmPasswordHint: 'أعد إدخال كلمة المرور',
   AppStrings.registerAgreeTerms: 'أوافق على الشروط وسياسة الخصوصية',
   AppStrings.registerTermsRequired: 'يرجى الموافقة على الشروط وسياسة الخصوصية',
+
+  // Forgot password
+  AppStrings.forgotPasswordTitle: 'نسيت كلمة المرور؟',
+  AppStrings.forgotPasswordSubtitle:
+      'لا تقلق! يحدث ذلك. يرجى إدخال البريد الإلكتروني المرتبط بحسابك.',
+  AppStrings.forgotPasswordSendOtp: 'إرسال الرمز',
+  AppStrings.forgotPasswordRemember: 'تذكرت كلمة المرور؟',
+
+  // OTP verification
+  AppStrings.otpTitle: 'التحقق من الرمز',
+  AppStrings.otpSubtitle:
+      'يرجى إدخال الرمز المكوّن من @length أرقام المرسل إلى بريدك الإلكتروني',
+  AppStrings.otpCodeRequired: 'أدخل الرمز المكوّن من @length أرقام',
+  AppStrings.otpNoCode: 'لم يصلك الرمز؟',
+  AppStrings.otpResend: 'إعادة الإرسال',
+  AppStrings.otpCountdown: '@time ث',
+
+  // Change password
+  AppStrings.changePasswordTitle: 'إنشاء كلمة مرور جديدة',
+  AppStrings.changePasswordSubtitle:
+      'يجب أن تختلف كلمة المرور الجديدة عن كلمات المرور المستخدمة سابقًا.',
+  AppStrings.changePasswordNewHint: 'أدخل كلمة المرور الجديدة',
+  AppStrings.changePasswordConfirmHint: 'أكّد كلمة المرور الجديدة',
 
   // Main screen tabs and header
   AppStrings.navHome: 'الرئيسية',

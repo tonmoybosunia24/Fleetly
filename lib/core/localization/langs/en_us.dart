@@ -26,6 +26,7 @@ const Map<String, String> enUS = {
   AppStrings.authEmailHint: 'Enter Your Email',
   AppStrings.authPasswordHint: 'Enter Your Password',
   AppStrings.authHaveAccount: 'Already have an account?',
+  AppStrings.authSubmit: 'Submit',
 
   // Welcome
   AppStrings.welcomeTitle: 'Let’s Get Started',
@@ -42,6 +43,28 @@ const Map<String, String> enUS = {
   AppStrings.registerConfirmPasswordHint: 'Enter Your Confirm Password',
   AppStrings.registerAgreeTerms: 'I agree to the Terms & Privacy Policy',
   AppStrings.registerTermsRequired: 'Please accept the Terms & Privacy Policy',
+
+  // Forgot password
+  AppStrings.forgotPasswordTitle: 'Forgot Password?',
+  AppStrings.forgotPasswordSubtitle: 'Don’t worry! It happens. Please enter the email associated with your account.',
+  AppStrings.forgotPasswordSendOtp: 'Send OTP',
+  AppStrings.forgotPasswordRemember: 'Remember Password?',
+
+  // OTP verification
+  AppStrings.otpTitle: 'OTP Verification',
+  AppStrings.otpSubtitle:
+      'Please enter the @length-digit code sent to your email',
+  AppStrings.otpCodeRequired: 'Enter the @length-digit code',
+  AppStrings.otpNoCode: 'Didn’t receive the code?',
+  AppStrings.otpResend: 'Resend',
+  AppStrings.otpCountdown: '@times',
+
+  // Change password
+  AppStrings.changePasswordTitle: 'Create New Password',
+  AppStrings.changePasswordSubtitle:
+      'Your new password must be different from previously used passwords.',
+  AppStrings.changePasswordNewHint: 'Enter Your New Password',
+  AppStrings.changePasswordConfirmHint: 'Confirm Your New Password',
 
   // Main screen tabs and header
   AppStrings.navHome: 'Home',
