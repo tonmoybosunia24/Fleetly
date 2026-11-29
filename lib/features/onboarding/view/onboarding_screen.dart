@@ -50,7 +50,7 @@ class OnboardingScreen extends GetView<OnboardingController> {
                     onPressed: controller.next,
                   ),
                 ),
-                SizedBox(height: getHeight(AppDimensions.space48)),
+                SizedBox(height: getHeight(AppDimensions.space24)),
               ],
             ),
           ),
