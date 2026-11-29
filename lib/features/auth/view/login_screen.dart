@@ -75,6 +75,7 @@ class LoginScreen extends GetView<LoginController> {
             // Sign in
             CustomButton(
               text: AppStrings.authSignIn.tr,
+              trailingIcon: IconPath.arrowRight,
               onPressed: controller.signIn,
             ),
             SizedBox(height: getHeight(AppDimensions.space24)),
