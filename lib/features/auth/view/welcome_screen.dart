@@ -86,7 +86,7 @@ class WelcomeScreen extends GetView<WelcomeController> {
                   AuthPromptLink(
                     message: AppStrings.authNoAccount.tr,
                     actionText: AppStrings.authSignUp.tr,
-                    onTap: () {},
+                    onTap: () => Get.toNamed(AppRoutes.register),
                   ),
                 ],
               ),

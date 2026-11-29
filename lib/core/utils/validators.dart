@@ -28,6 +28,17 @@ class AppValidators {
     return null;
   }
 
+  // Validates the repeated password. Returns an error message when it is empty or differs from [password], or null when they match.
+  static String? confirmPasswordValidator(String? value, String password) {
+    if (value == null || value.isEmpty) {
+      return AppStrings.validationConfirmPasswordRequired.tr;
+    }
+    if (value != password) {
+      return AppStrings.validationPasswordMismatch.tr;
+    }
+    return null;
+  }
+
   // Checks that a required field is not blank. [fieldName] is the already translated name shown in the error message.
   static String? defaultValidator(String? value, {String? fieldName}) {
     if (value == null || value.trim().isEmpty) {

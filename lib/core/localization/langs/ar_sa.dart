@@ -23,16 +23,25 @@ const Map<String, String> arSA = {
   AppStrings.authOrContinueWith: 'أو المتابعة باستخدام',
   AppStrings.authContinueWithFacebook: 'المتابعة باستخدام فيسبوك',
   AppStrings.authContinueWithGoogle: 'المتابعة باستخدام جوجل',
+  AppStrings.authEmailHint: 'أدخل بريدك الإلكتروني',
+  AppStrings.authPasswordHint: 'أدخل كلمة المرور',
+  AppStrings.authHaveAccount: 'لديك حساب بالفعل؟',
 
   // Welcome
   AppStrings.welcomeTitle: 'لنبدأ',
 
   // Login
   AppStrings.loginTitle: 'مرحباً بعودتك!',
-  AppStrings.loginEmailHint: 'أدخل بريدك الإلكتروني',
-  AppStrings.loginPasswordHint: 'أدخل كلمة المرور',
   AppStrings.loginRememberMe: 'تذكرني',
   AppStrings.loginForgotPassword: 'نسيت كلمة المرور؟',
+
+  // Register
+  AppStrings.registerTitle: 'إنشاء حساب',
+  AppStrings.registerName: 'الاسم',
+  AppStrings.registerNameHint: 'أدخل اسمك',
+  AppStrings.registerConfirmPasswordHint: 'أعد إدخال كلمة المرور',
+  AppStrings.registerAgreeTerms: 'أوافق على الشروط وسياسة الخصوصية',
+  AppStrings.registerTermsRequired: 'يرجى الموافقة على الشروط وسياسة الخصوصية',
 
   // Main screen tabs and header
   AppStrings.navHome: 'الرئيسية',
@@ -110,4 +119,6 @@ const Map<String, String> arSA = {
   AppStrings.validationPasswordTooShort: 'يجب ألا تقل كلمة المرور عن 6 أحرف',
   AppStrings.validationFieldRequired: '@field مطلوب',
   AppStrings.validationFieldDefault: 'الحقل',
+  AppStrings.validationConfirmPasswordRequired: 'يرجى تأكيد كلمة المرور',
+  AppStrings.validationPasswordMismatch: 'كلمتا المرور غير متطابقتين',
 };

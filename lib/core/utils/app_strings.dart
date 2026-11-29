@@ -27,16 +27,26 @@ class AppStrings {
   static const String authOrContinueWith = 'auth_or_continue_with';
   static const String authContinueWithFacebook = 'auth_continue_with_facebook';
   static const String authContinueWithGoogle = 'auth_continue_with_google';
+  static const String authEmailHint = 'auth_email_hint';
+  static const String authPasswordHint = 'auth_password_hint';
+  static const String authHaveAccount = 'auth_have_account';
 
   // Welcome
   static const String welcomeTitle = 'welcome_title';
 
   // Login
   static const String loginTitle = 'login_title';
-  static const String loginEmailHint = 'login_email_hint';
-  static const String loginPasswordHint = 'login_password_hint';
   static const String loginRememberMe = 'login_remember_me';
   static const String loginForgotPassword = 'login_forgot_password';
+
+  // Register
+  static const String registerTitle = 'register_title';
+  static const String registerName = 'register_name';
+  static const String registerNameHint = 'register_name_hint';
+  static const String registerConfirmPasswordHint =
+      'register_confirm_password_hint';
+  static const String registerAgreeTerms = 'register_agree_terms';
+  static const String registerTermsRequired = 'register_terms_required';
 
   // Main screen tabs and header
   static const String navHome = 'nav_home';
@@ -116,4 +126,8 @@ class AppStrings {
       'validation_password_too_short';
   static const String validationFieldRequired = 'validation_field_required';
   static const String validationFieldDefault = 'validation_field_default';
+  static const String validationConfirmPasswordRequired =
+      'validation_confirm_password_required';
+  static const String validationPasswordMismatch =
+      'validation_password_mismatch';
 }

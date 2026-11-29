@@ -23,16 +23,25 @@ const Map<String, String> bnBD = {
   AppStrings.authOrContinueWith: 'অথবা এভাবে চালিয়ে যান',
   AppStrings.authContinueWithFacebook: 'Facebook দিয়ে চালিয়ে যান',
   AppStrings.authContinueWithGoogle: 'Google দিয়ে চালিয়ে যান',
+  AppStrings.authEmailHint: 'আপনার ইমেইল লিখুন',
+  AppStrings.authPasswordHint: 'আপনার পাসওয়ার্ড লিখুন',
+  AppStrings.authHaveAccount: 'আগে থেকেই অ্যাকাউন্ট আছে?',
 
   // Welcome
   AppStrings.welcomeTitle: 'চলুন শুরু করি',
 
   // Login
   AppStrings.loginTitle: 'আবার স্বাগতম!',
-  AppStrings.loginEmailHint: 'আপনার ইমেইল লিখুন',
-  AppStrings.loginPasswordHint: 'আপনার পাসওয়ার্ড লিখুন',
   AppStrings.loginRememberMe: 'মনে রাখুন',
   AppStrings.loginForgotPassword: 'পাসওয়ার্ড ভুলে গেছেন?',
+
+  // Register
+  AppStrings.registerTitle: 'অ্যাকাউন্ট তৈরি করুন',
+  AppStrings.registerName: 'নাম',
+  AppStrings.registerNameHint: 'আপনার নাম লিখুন',
+  AppStrings.registerConfirmPasswordHint: 'পাসওয়ার্ডটি আবার লিখুন',
+  AppStrings.registerAgreeTerms: 'আমি শর্তাবলি ও গোপনীয়তা নীতিতে সম্মত',
+  AppStrings.registerTermsRequired: 'শর্তাবলি ও গোপনীয়তা নীতিতে সম্মতি দিন',
 
   // Main screen tabs and header
   AppStrings.navHome: 'হোম',
@@ -110,4 +119,6 @@ const Map<String, String> bnBD = {
   AppStrings.validationPasswordTooShort: 'পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে',
   AppStrings.validationFieldRequired: '@field পূরণ করতে হবে',
   AppStrings.validationFieldDefault: 'ঘরটি',
+  AppStrings.validationConfirmPasswordRequired: 'পাসওয়ার্ডটি আবার লিখুন',
+  AppStrings.validationPasswordMismatch: 'পাসওয়ার্ড মিলছে না',
 };

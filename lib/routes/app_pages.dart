@@ -1,6 +1,8 @@
 import 'package:get/route_manager.dart';
 import 'package:fleetly/features/auth/binding/login_binding.dart';
 import 'package:fleetly/features/auth/view/login_screen.dart';
+import 'package:fleetly/features/auth/binding/register_binding.dart';
+import 'package:fleetly/features/auth/view/register_screen.dart';
 import 'package:fleetly/features/auth/binding/welcome_binding.dart';
 import 'package:fleetly/features/auth/view/welcome_screen.dart';
 import 'package:fleetly/features/main/binding/main_binding.dart';
@@ -44,6 +46,13 @@ class AppPages {
       name: AppRoutes.login,
       page: () => const LoginScreen(),
       binding: LoginBinding(),
+    ),
+
+    // Auth flow: register
+    GetPage(
+      name: AppRoutes.register,
+      page: () => const RegisterScreen(),
+      binding: RegisterBinding(),
     ),
 
     // Define the route for the main screen

@@ -329,8 +329,8 @@ local builds, create `android/key.properties` (git-ignored).
 - [ ] Trips and expenses
 - [ ] Rentals, customers, return vehicle, availability calendar
 - [ ] Reports, payments and export
-- [x] Splash, onboarding and welcome screens from the design
-- [ ] Auth flow restyled to the design: login, register, forgot password with OTP
+- [x] Splash, onboarding, welcome and register screens from the design
+- [ ] Auth flow restyled to the design: login, forgot password with OTP
 - [ ] Profile & settings, premium
 - [ ] Native splash screen
 - [ ] Backend and real data

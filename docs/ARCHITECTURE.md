@@ -324,7 +324,7 @@ Always prefer existing core widgets in `lib/core/widgets/` before building custo
 - `CustomStateView` (every data screen's loading, empty, error, offline and content states; see 3.3)
 - `CustomScreenState` (centered icon, title, message and optional button for a screen with nothing else to show)
 - `CustomSkeleton` & `CustomSkeletonBox` (pulsing loading placeholders shaped like the content)
-- `CustomTextField` (form input with `prefixIcon`, `suffixIcon`, `isPassword`, `validator`, `isBorderless`)
+- `CustomTextField` (form input with `prefixIcon` (SVG path, turns primary while focused), `suffixIcon`, `isPassword`, `validator`, `isBorderless`)
 - `CustomText`
 - `CustomSvgIcon`
 - `CustomNetworkImage`

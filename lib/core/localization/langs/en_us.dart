@@ -23,16 +23,25 @@ const Map<String, String> enUS = {
   AppStrings.authOrContinueWith: 'Or Continue With',
   AppStrings.authContinueWithFacebook: 'Continue With Facebook',
   AppStrings.authContinueWithGoogle: 'Continue With Google',
+  AppStrings.authEmailHint: 'Enter Your Email',
+  AppStrings.authPasswordHint: 'Enter Your Password',
+  AppStrings.authHaveAccount: 'Already have an account?',
 
   // Welcome
   AppStrings.welcomeTitle: 'Let’s Get Started',
 
   // Login
   AppStrings.loginTitle: 'Welcome Back!',
-  AppStrings.loginEmailHint: 'Enter Your Email',
-  AppStrings.loginPasswordHint: 'Enter Your Password',
   AppStrings.loginRememberMe: 'Remember me',
   AppStrings.loginForgotPassword: 'Forgot Password?',
+
+  // Register
+  AppStrings.registerTitle: 'Create Account',
+  AppStrings.registerName: 'Name',
+  AppStrings.registerNameHint: 'Enter Your Name',
+  AppStrings.registerConfirmPasswordHint: 'Enter Your Confirm Password',
+  AppStrings.registerAgreeTerms: 'I agree to the Terms & Privacy Policy',
+  AppStrings.registerTermsRequired: 'Please accept the Terms & Privacy Policy',
 
   // Main screen tabs and header
   AppStrings.navHome: 'Home',
@@ -113,4 +122,6 @@ const Map<String, String> enUS = {
       'Password must be at least 6 characters',
   AppStrings.validationFieldRequired: '@field is required',
   AppStrings.validationFieldDefault: 'Field',
+  AppStrings.validationConfirmPasswordRequired: 'Please confirm your password',
+  AppStrings.validationPasswordMismatch: 'Passwords do not match',
 };
