@@ -4,6 +4,8 @@ import 'package:fleetly/core/utils/app_strings.dart';
 const Map<String, String> bnBD = {
   AppStrings.appName: 'Fleetly',
   AppStrings.splashTitle: 'Fleetly',
+  AppStrings.splashTagline: 'ভাড়া  •  ট্রিপ  •  লাভ — সব এক জায়গায়',
+  AppStrings.splashVersion: 'ভার্সন @version',
 
   // Onboarding
   AppStrings.onboardingSkip: 'এড়িয়ে যান',

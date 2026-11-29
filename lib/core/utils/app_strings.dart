@@ -8,6 +8,8 @@ class AppStrings {
 
   // Splash
   static const String splashTitle = 'splash_title';
+  static const String splashTagline = 'splash_tagline';
+  static const String splashVersion = 'splash_version';
 
   // Onboarding
   static const String onboardingSkip = 'onboarding_skip';

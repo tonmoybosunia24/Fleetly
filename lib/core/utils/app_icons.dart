@@ -15,6 +15,8 @@ class IconPath {
   static const String eyeOff = '${asset}eye_off.svg';
   static const String home = '${asset}home.svg';
   static const String loading = '${asset}loading.svg';
+  static const String loaderDots = '${asset}loader_dots.svg';
+  static const String logoMark = '${asset}logo_mark.svg';
   static const String lock = '${asset}lock.svg';
   static const String mail = '${asset}mail.svg';
   static const String notification = '${asset}notification.svg';

@@ -1,16 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:fleetly/core/core.dart';
 
-/// A loading indicator that continuously rotates the app's loading SVG icon. Params: [size]: icon size. Defaults to [AppDimensions.icon30]. [color]: icon tint. Defaults to the theme's primary color. [duration]: time for one full rotation. Defaults to 2 seconds.
+/// A loading indicator that continuously rotates an SVG icon. Params: [size]: icon size. Defaults to [AppDimensions.icon30]. [color]: icon tint. Defaults to the theme's primary color. [icon]: SVG path from [IconPath]. Defaults to [IconPath.loading]. [duration]: time for one full rotation. Defaults to 2 seconds.
 class CustomLoader extends StatefulWidget {
   final double? size;
   final Color? color;
+  final String icon;
   final Duration duration;
 
   const CustomLoader({
     super.key,
     this.size,
     this.color,
+    this.icon = IconPath.loading,
     this.duration = const Duration(seconds: 2),
   });
 
@@ -48,7 +50,7 @@ class _CustomLoaderState extends State<CustomLoader>
     return RotationTransition(
       turns: _controller,
       child: CustomSvgIcon(
-        assetName: IconPath.loading,
+        assetName: widget.icon,
         width: getRadius(widget.size ?? AppDimensions.icon30),
         height: getRadius(widget.size ?? AppDimensions.icon30),
         color: widget.color ?? context.appColors.primary,

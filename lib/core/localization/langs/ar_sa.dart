@@ -4,6 +4,8 @@ import 'package:fleetly/core/utils/app_strings.dart';
 const Map<String, String> arSA = {
   AppStrings.appName: 'Fleetly',
   AppStrings.splashTitle: 'Fleetly',
+  AppStrings.splashTagline: 'إيجار  •  رحلات  •  أرباح — كل شيء في مكان واحد',
+  AppStrings.splashVersion: 'الإصدار @version',
 
   // Onboarding
   AppStrings.onboardingSkip: 'تخطي',

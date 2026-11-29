@@ -1,18 +1,35 @@
 import 'package:get/get.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 import 'package:fleetly/core/core.dart';
 import 'package:fleetly/routes/app_routes.dart';
 
-/// Runs the app's startup work behind the splash screen, then opens onboarding, login or the main screen.
+/// Runs the app's startup work behind the splash screen, shows the app version, then opens onboarding, login or the main screen.
 class SplashController extends GetxController {
   final StorageService _storage = Get.find<StorageService>();
-
-  // Shortest time the splash stays visible, so it doesn't just flash when loading is instant.
   static const Duration _minSplashDuration = Duration(milliseconds: 1500);
+  final RxString appVersion = ''.obs;
+
+  @override
+  void onInit() {
+    super.onInit();
+    _loadVersion();
+  }
 
   @override
   void onReady() {
     super.onReady();
     _start();
+  }
+
+  // Reads the version name of the installed app.
+  Future<void> _loadVersion() async {
+    try {
+      final info = await PackageInfo.fromPlatform();
+      if (isClosed) return;
+      appVersion.value = info.version;
+    } catch (e, stackTrace) {
+      AppLogger.logError('Could not read the app version', e, stackTrace);
+    }
   }
 
   // Runs the startup work and the minimum display time in parallel, then navigates once both are done.
@@ -21,11 +38,7 @@ class SplashController extends GetxController {
       _resolveNextRoute(),
       Future<void>.delayed(_minSplashDuration),
     ).wait;
-
-    // The splash may have been closed while we were waiting.
     if (isClosed) return;
-
-    // offNamed removes splash from the stack so the user can't navigate back to it.
     Get.offNamed(nextRoute);
   }
 
@@ -33,7 +46,6 @@ class SplashController extends GetxController {
   Future<String> _resolveNextRoute() async {
     try {
       if (!_storage.hasOnboarded()) return AppRoutes.onboarding;
-
       return await _isLoggedIn() ? AppRoutes.main : AppRoutes.login;
     } catch (e, stackTrace) {
       AppLogger.logError('Splash startup failed', e, stackTrace);

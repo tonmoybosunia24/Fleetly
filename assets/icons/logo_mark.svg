@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="76" height="76" viewBox="0 0 76 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="steering-wheel">
+<circle id="Ring" cx="38" cy="38" r="35.537" stroke-width="4.92593" stroke="white"/>
+<circle id="Hub" cx="38" cy="38" r="8.7963" stroke-width="4.92593" stroke="white"/>
+<rect id="Spoke L" x="4.92593" y="35.537" width="23.2222" height="4.92593" rx="2.46296" fill="white"/>
+<rect id="Spoke R" x="47.8519" y="35.537" width="23.2222" height="4.92593" rx="2.46296" fill="white"/>
+<rect id="Spoke B" x="35.537" y="47.8519" width="4.92593" height="23.2222" rx="2.46296" fill="white"/>
+</g>
+</svg>
