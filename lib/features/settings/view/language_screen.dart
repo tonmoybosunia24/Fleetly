@@ -73,23 +73,9 @@ class LanguageScreen extends GetView<LanguageController> {
                       ),
                     ),
                   ),
-                  DecoratedBox(
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(
-                        getRadius(AppDimensions.radius100),
-                      ),
-                      boxShadow: const [
-                        BoxShadow(
-                          color: AppColors.primaryShadow,
-                          offset: Offset(0, 4),
-                          blurRadius: 2,
-                        ),
-                      ],
-                    ),
-                    child: CustomButton(
-                      text: AppStrings.languageSave.tr,
-                      onPressed: controller.save,
-                    ),
+                  CustomButton(
+                    text: AppStrings.languageSave.tr,
+                    onPressed: controller.save,
                   ),
                   SizedBox(height: getHeight(AppDimensions.space30)),
                 ],

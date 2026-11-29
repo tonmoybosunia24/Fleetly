@@ -12,9 +12,7 @@ class AppStrings {
   static const String splashVersion = 'splash_version';
 
   // Onboarding
-  static const String onboardingSkip = 'onboarding_skip';
   static const String onboardingNext = 'onboarding_next';
-  static const String onboardingGetStarted = 'onboarding_get_started';
   static const String onboardingTitle1 = 'onboarding_title_1';
   static const String onboardingDesc1 = 'onboarding_desc_1';
   static const String onboardingTitle2 = 'onboarding_title_2';

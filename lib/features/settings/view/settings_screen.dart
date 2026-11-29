@@ -126,25 +126,12 @@ class SettingsScreen extends GetView<SettingsController> {
                   ],
                 ),
                 SizedBox(height: getHeight(AppDimensions.space24)),
-                DecoratedBox(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(
-                      getRadius(AppDimensions.radius100),
-                    ),
-                    boxShadow: const [
-                      BoxShadow(
-                        color: AppColors.primaryShadow,
-                        offset: Offset(0, 4),
-                        blurRadius: 2,
-                      ),
-                    ],
-                  ),
-                  child: Obx(
-                    () => CustomButton(
-                      text: AppStrings.settingsLogout.tr,
-                      isLoading: controller.isLoggingOut.value,
-                      onPressed: controller.logout,
-                    ),
+                Obx(
+                  () => CustomButton(
+                    text: AppStrings.settingsLogout.tr,
+                    trailingIcon: IconPath.arrowRight,
+                    isLoading: controller.isLoggingOut.value,
+                    onPressed: controller.logout,
                   ),
                 ),
                 SizedBox(height: getHeight(AppDimensions.space24)),

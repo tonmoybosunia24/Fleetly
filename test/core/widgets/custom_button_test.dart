@@ -35,13 +35,23 @@ void main() {
     expect(taps, 1);
   });
 
-  testWidgets('shows the optional icon', (tester) async {
+  testWidgets('shows the optional icons before and after the label', (
+    tester,
+  ) async {
     await _pumpInApp(
       tester,
-      CustomButton(text: 'Save', icon: Icons.check, onPressed: () {}),
+      CustomButton(
+        text: 'Save',
+        icon: IconPath.check,
+        trailingIcon: IconPath.arrowRight,
+        onPressed: () {},
+      ),
     );
 
-    expect(find.byIcon(Icons.check), findsOneWidget);
+    final icons = tester
+        .widgetList<CustomSvgIcon>(find.byType(CustomSvgIcon))
+        .map((icon) => icon.assetName);
+    expect(icons, [IconPath.check, IconPath.arrowRight]);
   });
 
   testWidgets('shows a spinner and ignores taps while loading', (tester) async {

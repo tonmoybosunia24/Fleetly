@@ -8,18 +8,13 @@ const Map<String, String> enUS = {
   AppStrings.splashVersion: 'Version @version',
 
   // Onboarding
-  AppStrings.onboardingSkip: 'Skip',
   AppStrings.onboardingNext: 'Next',
-  AppStrings.onboardingGetStarted: 'Get Started',
-  AppStrings.onboardingTitle1: 'Welcome',
-  AppStrings.onboardingDesc1:
-      'Everything you need to get started, all in one place.',
-  AppStrings.onboardingTitle2: 'Stay Updated',
-  AppStrings.onboardingDesc2:
-      'Get timely notifications so you never miss what matters.',
-  AppStrings.onboardingTitle3: 'Make It Yours',
-  AppStrings.onboardingDesc3:
-      'Personalize the settings to fit the way you work.',
+  AppStrings.onboardingTitle1: 'Track Your Earnings',
+  AppStrings.onboardingDesc1: 'Easily record daily trips, maintenance expenses, and rental income. Get complete financial insights and keep your accounts up to date.',
+  AppStrings.onboardingTitle2: 'Manage Expenses',
+  AppStrings.onboardingDesc2: 'Log fuel costs, repair bills, and service routines. Set timely reminders to keep your vehicles in perfect condition.',
+  AppStrings.onboardingTitle3: 'Get Detailed Insights',
+  AppStrings.onboardingDesc3: 'Generate smart weekly or monthly reports with a single tap. Understand your cash flow and grow your vehicle business.',
 
   // Login
   AppStrings.loginTitle: 'Welcome Back!',

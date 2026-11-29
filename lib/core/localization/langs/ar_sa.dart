@@ -8,15 +8,13 @@ const Map<String, String> arSA = {
   AppStrings.splashVersion: 'الإصدار @version',
 
   // Onboarding
-  AppStrings.onboardingSkip: 'تخطي',
   AppStrings.onboardingNext: 'التالي',
-  AppStrings.onboardingGetStarted: 'ابدأ الآن',
-  AppStrings.onboardingTitle1: 'مرحباً بك',
-  AppStrings.onboardingDesc1: 'كل ما تحتاجه للبدء، في مكان واحد.',
-  AppStrings.onboardingTitle2: 'ابقَ على اطلاع',
-  AppStrings.onboardingDesc2: 'احصل على إشعارات فورية حتى لا يفوتك أي شيء مهم.',
-  AppStrings.onboardingTitle3: 'اجعله خاصاً بك',
-  AppStrings.onboardingDesc3: 'خصّص الإعدادات لتناسب طريقة عملك.',
+  AppStrings.onboardingTitle1: 'تتبّع أرباحك',
+  AppStrings.onboardingDesc1: 'سجّل الرحلات اليومية ومصاريف الصيانة ودخل الإيجار بسهولة. احصل على صورة مالية كاملة وحافظ على حساباتك محدّثة.',
+  AppStrings.onboardingTitle2: 'أدِر مصاريفك',
+  AppStrings.onboardingDesc2: 'سجّل تكاليف الوقود وفواتير الإصلاح ومواعيد الصيانة. اضبط تذكيرات في وقتها لتبقى مركباتك في أفضل حال.',
+  AppStrings.onboardingTitle3: 'احصل على تقارير مفصّلة',
+  AppStrings.onboardingDesc3: 'أنشئ تقارير أسبوعية أو شهرية بلمسة واحدة. افهم تدفّقك النقدي ونمِّ أعمال مركباتك.',
 
   // Login
   AppStrings.loginTitle: 'مرحباً بعودتك!',
