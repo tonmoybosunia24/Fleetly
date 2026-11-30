@@ -8,4 +8,6 @@ class IllustrationPath {
   static const String onboarding1 = '${asset}onboarding_1.svg';
   static const String onboarding2 = '${asset}onboarding_2.svg';
   static const String onboarding3 = '${asset}onboarding_3.svg';
+  // Welcome screen illustration
+  static const String welcome = '${asset}welcome.svg';
 }

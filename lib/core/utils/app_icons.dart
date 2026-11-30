@@ -15,6 +15,8 @@ class IconPath {
   static const String eyeOff = '${asset}eye_off.svg';
   static const String home = '${asset}home.svg';
   static const String loading = '${asset}loading.svg';
+  static const String loaderDots = '${asset}loader_dots.svg';
+  static const String logoMark = '${asset}logo_mark.svg';
   static const String lock = '${asset}lock.svg';
   static const String mail = '${asset}mail.svg';
   static const String notification = '${asset}notification.svg';
@@ -38,9 +40,24 @@ class IconPath {
   static const String helpCircle = '${asset}help_circle.svg';
   static const String info = '${asset}info.svg';
   static const String lockOpen = '${asset}lock_open.svg';
+  static const String deliverySent = '${asset}delivery_sent.svg';
+  static const String checkmarkCircle = '${asset}checkmark_circle.svg';
   static const String moneyAdd = '${asset}money_add.svg';
   static const String moon = '${asset}moon.svg';
   static const String sun = '${asset}sun.svg';
+  // Home icons
+  static const String arrowUp = '${asset}arrow_up.svg';
+  static const String car = '${asset}car.svg';
+  static const String clean = '${asset}clean.svg';
+  static const String documentValidation = '${asset}document_validation.svg';
+  static const String moneyBag = '${asset}money_bag.svg';
+  static const String moreSquare = '${asset}more_square.svg';
+  static const String parkingCircle = '${asset}parking_circle.svg';
+  static const String route = '${asset}route.svg';
+  static const String shieldHalf = '${asset}shield_half.svg';
+  static const String tick = '${asset}tick.svg';
+  static const String trendUp = '${asset}trend_up.svg';
+  static const String vehicles = '${asset}vehicles.svg';
   // Brand icons (multi-color, don't tint)
   static const String facebook = '${asset}facebook.svg';
   static const String google = '${asset}google.svg';

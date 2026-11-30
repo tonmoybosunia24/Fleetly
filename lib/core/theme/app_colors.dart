@@ -15,6 +15,14 @@ class AppColors {
   static const Color onPrimaryLight = Color(0xFFFFFFFF);
   static const Color onPrimaryDark = Color(0xFFFFFFFF);
 
+  // White text and shapes on primary or gradient backgrounds (splash, summary cards): 85% for secondary text, 70% for small print, 10% for decorative circles.
+  static const Color onPrimaryMuted = Color(0xD9FFFFFF);
+  static const Color onPrimarySubtle = Color(0xB3FFFFFF);
+  static const Color onPrimaryOverlay = Color(0x1AFFFFFF);
+  static const Color onPrimaryTint = Color(
+    0x4DFFFFFF,
+  ); // 30%: pills and dividers on primary
+
   // The light and dark theme's primary variant colors.
   static const Color primaryVariantLight = Color(0xFFD93B04);
   static const Color primaryVariantDark = Color(0xFFFA4A0C);
@@ -151,6 +159,14 @@ class AppColors {
     begin: Alignment.centerLeft,
     end: Alignment.centerRight,
   );
+
+  // The full-screen brand gradient of the splash screen, from the top-left to the bottom-right.
+  static const LinearGradient splashGradient = LinearGradient(
+    colors: [Color(0xFFFA4A0C), Color(0xFFFF8033)],
+    stops: [0, 0.775],
+    begin: Alignment(-0.64, -0.77),
+    end: Alignment(0.64, 0.77),
+  );
 }
 
 /// The semantic colors of a theme, available through `context.appColors` or `Theme.of(context).extension<AppColorScheme>()`. Use [AppColorScheme.light] or [AppColorScheme.dark]. Each field is one named color role of the theme; each `*Soft` field is the 10-20% tint of its accent used behind icons, badges and pills.
@@ -158,6 +174,10 @@ class AppColors {
 class AppColorScheme extends ThemeExtension<AppColorScheme> {
   final Color primary;
   final Color onPrimary;
+  final Color onPrimaryMuted;
+  final Color onPrimarySubtle;
+  final Color onPrimaryOverlay;
+  final Color onPrimaryTint;
   final Color primaryVariant;
   final Color primarySoft;
   final Color secondary;
@@ -187,11 +207,16 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
   final Color overlay;
   final Color scrim;
   final LinearGradient primaryGradient;
+  final LinearGradient splashGradient;
 
   // Creates an instance of AppColorScheme with the required semantic colors.
   const AppColorScheme({
     required this.primary,
     required this.onPrimary,
+    required this.onPrimaryMuted,
+    required this.onPrimarySubtle,
+    required this.onPrimaryOverlay,
+    required this.onPrimaryTint,
     required this.primaryVariant,
     required this.primarySoft,
     required this.secondary,
@@ -221,12 +246,17 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     required this.overlay,
     required this.scrim,
     required this.primaryGradient,
+    required this.splashGradient,
   });
 
   // The semantic color scheme configuration for the light theme.
   static const AppColorScheme light = AppColorScheme(
     primary: AppColors.primaryLight,
     onPrimary: AppColors.onPrimaryLight,
+    onPrimaryMuted: AppColors.onPrimaryMuted,
+    onPrimarySubtle: AppColors.onPrimarySubtle,
+    onPrimaryOverlay: AppColors.onPrimaryOverlay,
+    onPrimaryTint: AppColors.onPrimaryTint,
     primaryVariant: AppColors.primaryVariantLight,
     primarySoft: AppColors.primarySoftLight,
     secondary: AppColors.secondaryLight,
@@ -256,12 +286,17 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     overlay: AppColors.overlayLight,
     scrim: AppColors.scrimLight,
     primaryGradient: AppColors.primaryGradientLight,
+    splashGradient: AppColors.splashGradient,
   );
 
   // The semantic color scheme configuration for the dark theme.
   static const AppColorScheme dark = AppColorScheme(
     primary: AppColors.primaryDark,
     onPrimary: AppColors.onPrimaryDark,
+    onPrimaryMuted: AppColors.onPrimaryMuted,
+    onPrimarySubtle: AppColors.onPrimarySubtle,
+    onPrimaryOverlay: AppColors.onPrimaryOverlay,
+    onPrimaryTint: AppColors.onPrimaryTint,
     primaryVariant: AppColors.primaryVariantDark,
     primarySoft: AppColors.primarySoftDark,
     secondary: AppColors.secondaryDark,
@@ -291,6 +326,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     overlay: AppColors.overlayDark,
     scrim: AppColors.scrimDark,
     primaryGradient: AppColors.primaryGradientDark,
+    splashGradient: AppColors.splashGradient,
   );
 
   // Creates a copy of this AppColorScheme with the given fields replaced by new values.
@@ -298,6 +334,10 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
   AppColorScheme copyWith({
     Color? primary,
     Color? onPrimary,
+    Color? onPrimaryMuted,
+    Color? onPrimarySubtle,
+    Color? onPrimaryOverlay,
+    Color? onPrimaryTint,
     Color? primaryVariant,
     Color? primarySoft,
     Color? secondary,
@@ -327,10 +367,15 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     Color? overlay,
     Color? scrim,
     LinearGradient? primaryGradient,
+    LinearGradient? splashGradient,
   }) {
     return AppColorScheme(
       primary: primary ?? this.primary,
       onPrimary: onPrimary ?? this.onPrimary,
+      onPrimaryMuted: onPrimaryMuted ?? this.onPrimaryMuted,
+      onPrimarySubtle: onPrimarySubtle ?? this.onPrimarySubtle,
+      onPrimaryOverlay: onPrimaryOverlay ?? this.onPrimaryOverlay,
+      onPrimaryTint: onPrimaryTint ?? this.onPrimaryTint,
       primaryVariant: primaryVariant ?? this.primaryVariant,
       primarySoft: primarySoft ?? this.primarySoft,
       secondary: secondary ?? this.secondary,
@@ -360,6 +405,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
       overlay: overlay ?? this.overlay,
       scrim: scrim ?? this.scrim,
       primaryGradient: primaryGradient ?? this.primaryGradient,
+      splashGradient: splashGradient ?? this.splashGradient,
     );
   }
 
@@ -370,6 +416,14 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     return AppColorScheme(
       primary: Color.lerp(primary, other.primary, t)!,
       onPrimary: Color.lerp(onPrimary, other.onPrimary, t)!,
+      onPrimaryMuted: Color.lerp(onPrimaryMuted, other.onPrimaryMuted, t)!,
+      onPrimarySubtle: Color.lerp(onPrimarySubtle, other.onPrimarySubtle, t)!,
+      onPrimaryOverlay: Color.lerp(
+        onPrimaryOverlay,
+        other.onPrimaryOverlay,
+        t,
+      )!,
+      onPrimaryTint: Color.lerp(onPrimaryTint, other.onPrimaryTint, t)!,
       primaryVariant: Color.lerp(primaryVariant, other.primaryVariant, t)!,
       primarySoft: Color.lerp(primarySoft, other.primarySoft, t)!,
       secondary: Color.lerp(secondary, other.secondary, t)!,
@@ -403,6 +457,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
       overlay: Color.lerp(overlay, other.overlay, t)!,
       scrim: Color.lerp(scrim, other.scrim, t)!,
       primaryGradient: t < 0.5 ? primaryGradient : other.primaryGradient,
+      splashGradient: t < 0.5 ? splashGradient : other.splashGradient,
     );
   }
 }

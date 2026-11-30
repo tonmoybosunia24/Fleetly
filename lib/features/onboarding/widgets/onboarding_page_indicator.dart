@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:fleetly/core/core.dart';
 
-/// Dot indicator for the onboarding pages. The active dot stretches into a pill. Params: [count]: number of pages. [currentIndex]: index of the active page.
+/// Dot indicator for the onboarding pages: small border-colored dots, the active one stretched into a primary pill. Params: [count]: number of pages. [currentIndex]: index of the active page.
 class OnboardingPageIndicator extends StatelessWidget {
   final int count;
   final int currentIndex;
@@ -18,26 +18,27 @@ class OnboardingPageIndicator extends StatelessWidget {
 
     return Row(
       mainAxisSize: MainAxisSize.min,
-      children: List.generate(count, (index) {
-        final isActive = index == currentIndex;
-        return AnimatedContainer(
-          duration: const Duration(milliseconds: 300),
-          curve: Curves.easeInOut,
-          margin: EdgeInsets.symmetric(
-            horizontal: getWidth(AppDimensions.space4),
-          ),
-          width: getWidth(
-            isActive ? AppDimensions.space24 : AppDimensions.space8,
-          ),
-          height: getHeight(AppDimensions.space8),
-          decoration: BoxDecoration(
-            color: isActive ? colors.primary : colors.textHint,
-            borderRadius: BorderRadius.circular(
-              getRadius(AppDimensions.radius100),
+      children: [
+        for (var index = 0; index < count; index++) ...[
+          if (index > 0) SizedBox(width: getWidth(AppDimensions.space5)),
+          AnimatedContainer(
+            duration: const Duration(milliseconds: 300),
+            curve: Curves.easeInOut,
+            width: getRadius(
+              index == currentIndex
+                  ? AppDimensions.pageDotActiveWidth
+                  : AppDimensions.pageDotSize,
+            ),
+            height: getRadius(AppDimensions.pageDotSize),
+            decoration: BoxDecoration(
+              color: index == currentIndex ? colors.primary : colors.border,
+              borderRadius: BorderRadius.circular(
+                getRadius(AppDimensions.radius100),
+              ),
             ),
           ),
-        );
-      }),
+        ],
+      ],
     );
   }
 }

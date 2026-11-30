@@ -4,28 +4,109 @@ import 'package:fleetly/core/utils/app_strings.dart';
 const Map<String, String> arSA = {
   AppStrings.appName: 'Fleetly',
   AppStrings.splashTitle: 'Fleetly',
+  AppStrings.splashTagline: 'إيجار  •  رحلات  •  أرباح — كل شيء في مكان واحد',
+  AppStrings.splashVersion: 'الإصدار @version',
 
   // Onboarding
-  AppStrings.onboardingSkip: 'تخطي',
   AppStrings.onboardingNext: 'التالي',
-  AppStrings.onboardingGetStarted: 'ابدأ الآن',
-  AppStrings.onboardingTitle1: 'مرحباً بك',
-  AppStrings.onboardingDesc1: 'كل ما تحتاجه للبدء، في مكان واحد.',
-  AppStrings.onboardingTitle2: 'ابقَ على اطلاع',
-  AppStrings.onboardingDesc2: 'احصل على إشعارات فورية حتى لا يفوتك أي شيء مهم.',
-  AppStrings.onboardingTitle3: 'اجعله خاصاً بك',
-  AppStrings.onboardingDesc3: 'خصّص الإعدادات لتناسب طريقة عملك.',
+  AppStrings.onboardingTitle1: 'تتبّع أرباحك',
+  AppStrings.onboardingDesc1: 'سجّل الرحلات اليومية ومصاريف الصيانة ودخل الإيجار بسهولة. احصل على صورة مالية كاملة وحافظ على حساباتك محدّثة.',
+  AppStrings.onboardingTitle2: 'أدِر مصاريفك',
+  AppStrings.onboardingDesc2: 'سجّل تكاليف الوقود وفواتير الإصلاح ومواعيد الصيانة. اضبط تذكيرات في وقتها لتبقى مركباتك في أفضل حال.',
+  AppStrings.onboardingTitle3: 'احصل على تقارير مفصّلة',
+  AppStrings.onboardingDesc3: 'أنشئ تقارير أسبوعية أو شهرية بلمسة واحدة. افهم تدفّقك النقدي ونمِّ أعمال مركباتك.',
+
+  // Auth (shared by the auth screens)
+  AppStrings.authSignIn: 'تسجيل الدخول',
+  AppStrings.authSignUp: 'إنشاء حساب',
+  AppStrings.authNoAccount: 'ليس لديك حساب؟',
+  AppStrings.authOrContinueWith: 'أو المتابعة باستخدام',
+  AppStrings.authContinueWithFacebook: 'المتابعة باستخدام فيسبوك',
+  AppStrings.authContinueWithGoogle: 'المتابعة باستخدام جوجل',
+  AppStrings.authEmailHint: 'أدخل بريدك الإلكتروني',
+  AppStrings.authPasswordHint: 'أدخل كلمة المرور',
+  AppStrings.authHaveAccount: 'لديك حساب بالفعل؟',
+  AppStrings.authSubmit: 'إرسال',
+
+  // Welcome
+  AppStrings.welcomeTitle: 'لنبدأ',
 
   // Login
   AppStrings.loginTitle: 'مرحباً بعودتك!',
-  AppStrings.loginEmailHint: 'أدخل بريدك الإلكتروني',
-  AppStrings.loginPasswordHint: 'أدخل كلمة المرور',
   AppStrings.loginRememberMe: 'تذكرني',
-  AppStrings.loginSignIn: 'تسجيل الدخول',
   AppStrings.loginForgotPassword: 'نسيت كلمة المرور؟',
-  AppStrings.loginOrContinueWith: 'أو المتابعة باستخدام',
-  AppStrings.loginNoAccount: 'ليس لديك حساب؟',
-  AppStrings.loginSignUp: 'إنشاء حساب',
+
+  // Register
+  AppStrings.registerTitle: 'إنشاء حساب',
+  AppStrings.registerName: 'الاسم',
+  AppStrings.registerNameHint: 'أدخل اسمك',
+  AppStrings.registerConfirmPasswordHint: 'أعد إدخال كلمة المرور',
+  AppStrings.registerAgreeTerms: 'أوافق على الشروط وسياسة الخصوصية',
+  AppStrings.registerTermsRequired: 'يرجى الموافقة على الشروط وسياسة الخصوصية',
+
+  // Forgot password
+  AppStrings.forgotPasswordTitle: 'نسيت كلمة المرور؟',
+  AppStrings.forgotPasswordSubtitle:
+      'لا تقلق! يحدث ذلك. يرجى إدخال البريد الإلكتروني المرتبط بحسابك.',
+  AppStrings.forgotPasswordSendOtp: 'إرسال الرمز',
+  AppStrings.forgotPasswordRemember: 'تذكرت كلمة المرور؟',
+
+  // OTP verification
+  AppStrings.otpTitle: 'التحقق من الرمز',
+  AppStrings.otpSubtitle:
+      'يرجى إدخال الرمز المكوّن من @length أرقام المرسل إلى بريدك الإلكتروني',
+  AppStrings.otpCodeRequired: 'أدخل الرمز المكوّن من @length أرقام',
+  AppStrings.otpNoCode: 'لم يصلك الرمز؟',
+  AppStrings.otpResend: 'إعادة الإرسال',
+  AppStrings.otpCountdown: '@time ث',
+
+  // Change password
+  AppStrings.changePasswordTitle: 'إنشاء كلمة مرور جديدة',
+  AppStrings.changePasswordSubtitle:
+      'يجب أن تختلف كلمة المرور الجديدة عن كلمات المرور المستخدمة سابقًا.',
+  AppStrings.changePasswordNewHint: 'أدخل كلمة المرور الجديدة',
+  AppStrings.changePasswordConfirmHint: 'أكّد كلمة المرور الجديدة',
+
+  // Home
+  AppStrings.homeOverview: 'نظرة عامة',
+  AppStrings.homeAllVehicles: 'كل المركبات',
+  AppStrings.homeMonthExpenses: 'مصاريف هذا الشهر',
+  AppStrings.homeTrendMore: 'أكثر بنسبة @percent% من الشهر الماضي',
+  AppStrings.homeTrendLess: 'أقل بنسبة @percent% من الشهر الماضي',
+  AppStrings.homeFullReport: 'التقرير الكامل ‹',
+  AppStrings.homeTrips: 'الرحلات',
+  AppStrings.homeDistance: 'المسافة',
+  AppStrings.homeDistanceValue: '@value كم',
+  AppStrings.homeFuel: 'الوقود',
+  AppStrings.homeFuelValue: '@value لتر',
+  AppStrings.homeQuickActions: 'إجراءات سريعة',
+  AppStrings.homeStartTrip: 'بدء رحلة',
+  AppStrings.homeAddExpense: 'إضافة مصروف',
+  AppStrings.homeAddVehicle: 'إضافة مركبة',
+  AppStrings.homeAddDriver: 'إضافة سائق',
+  AppStrings.homeUpcomingReminders: 'التذكيرات القادمة',
+  AppStrings.homeRecentExpenses: 'المصاريف الأخيرة',
+  AppStrings.homeSeeAll: 'عرض الكل',
+  AppStrings.homeNoReminders: 'لا توجد تذكيرات حاليًا',
+  AppStrings.homeNoExpenses: 'لا توجد مصاريف بعد',
+
+  // Vehicle documents
+  AppStrings.documentFitnessCertificate: 'شهادة الصلاحية',
+  AppStrings.documentInsurance: 'التأمين',
+  AppStrings.documentTaxToken: 'رسوم الضريبة',
+  AppStrings.documentValid: 'ساري',
+  AppStrings.documentExpiresSoon: 'ينتهي قريبًا',
+  AppStrings.documentExpired: 'منتهي',
+
+  // Expenses
+  AppStrings.expenseFine: 'مخالفات',
+  AppStrings.expenseWashing: 'غسيل',
+  AppStrings.expenseParking: 'مواقف',
+  AppStrings.expenseOthers: 'أخرى',
+  AppStrings.paymentBank: 'بنك',
+  AppStrings.paymentNagad: 'ناجاد',
+  AppStrings.paymentBkash: 'بيكاش',
+  AppStrings.paymentCash: 'نقدًا',
 
   // Main screen tabs and header
   AppStrings.navHome: 'الرئيسية',
@@ -103,4 +184,6 @@ const Map<String, String> arSA = {
   AppStrings.validationPasswordTooShort: 'يجب ألا تقل كلمة المرور عن 6 أحرف',
   AppStrings.validationFieldRequired: '@field مطلوب',
   AppStrings.validationFieldDefault: 'الحقل',
+  AppStrings.validationConfirmPasswordRequired: 'يرجى تأكيد كلمة المرور',
+  AppStrings.validationPasswordMismatch: 'كلمتا المرور غير متطابقتين',
 };

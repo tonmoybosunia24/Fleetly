@@ -273,7 +273,7 @@ class AppTheme {
           borderRadius: BorderRadius.circular(AppDimensions.radius30),
           borderSide: BorderSide(
             color: colors.primary,
-            width: AppDimensions.borderWidth15,
+            width: AppDimensions.borderWidth1,
           ),
         ),
         errorBorder: OutlineInputBorder(
@@ -287,7 +287,7 @@ class AppTheme {
           borderRadius: BorderRadius.circular(AppDimensions.radius30),
           borderSide: BorderSide(
             color: colors.error,
-            width: AppDimensions.borderWidth15,
+            width: AppDimensions.borderWidth1,
           ),
         ),
       ),

@@ -73,4 +73,27 @@ void main() {
       expect(AppValidators.defaultValidator('ok', fieldName: 'Name'), isNull);
     });
   });
+
+  group('confirmPasswordValidator', () {
+    test('requires a value', () {
+      expect(
+        AppValidators.confirmPasswordValidator('', 'secret1'),
+        'Please confirm your password',
+      );
+    });
+
+    test('rejects a value that differs from the password', () {
+      expect(
+        AppValidators.confirmPasswordValidator('secret2', 'secret1'),
+        'Passwords do not match',
+      );
+    });
+
+    test('accepts the same password', () {
+      expect(
+        AppValidators.confirmPasswordValidator('secret1', 'secret1'),
+        isNull,
+      );
+    });
+  });
 }

@@ -4,31 +4,108 @@ import 'package:fleetly/core/utils/app_strings.dart';
 const Map<String, String> enUS = {
   AppStrings.appName: 'Fleetly',
   AppStrings.splashTitle: 'Fleetly',
+  AppStrings.splashTagline: 'Rent  •  Trips  •  Profit — all in one place',
+  AppStrings.splashVersion: 'Version @version',
 
   // Onboarding
-  AppStrings.onboardingSkip: 'Skip',
   AppStrings.onboardingNext: 'Next',
-  AppStrings.onboardingGetStarted: 'Get Started',
-  AppStrings.onboardingTitle1: 'Welcome',
-  AppStrings.onboardingDesc1:
-      'Everything you need to get started, all in one place.',
-  AppStrings.onboardingTitle2: 'Stay Updated',
-  AppStrings.onboardingDesc2:
-      'Get timely notifications so you never miss what matters.',
-  AppStrings.onboardingTitle3: 'Make It Yours',
-  AppStrings.onboardingDesc3:
-      'Personalize the settings to fit the way you work.',
+  AppStrings.onboardingTitle1: 'Track Your Earnings',
+  AppStrings.onboardingDesc1: 'Easily record daily trips, maintenance expenses, and rental income. Get complete financial insights and keep your accounts up to date.',
+  AppStrings.onboardingTitle2: 'Manage Expenses',
+  AppStrings.onboardingDesc2: 'Log fuel costs, repair bills, and service routines. Set timely reminders to keep your vehicles in perfect condition.',
+  AppStrings.onboardingTitle3: 'Get Detailed Insights',
+  AppStrings.onboardingDesc3: 'Generate smart weekly or monthly reports with a single tap. Understand your cash flow and grow your vehicle business.',
+
+  // Auth (shared by the auth screens)
+  AppStrings.authSignIn: 'Sign In',
+  AppStrings.authSignUp: 'Sign Up',
+  AppStrings.authNoAccount: 'Don’t have an Account?',
+  AppStrings.authOrContinueWith: 'Or Continue With',
+  AppStrings.authContinueWithFacebook: 'Continue With Facebook',
+  AppStrings.authContinueWithGoogle: 'Continue With Google',
+  AppStrings.authEmailHint: 'Enter Your Email',
+  AppStrings.authPasswordHint: 'Enter Your Password',
+  AppStrings.authHaveAccount: 'Already have an account?',
+  AppStrings.authSubmit: 'Submit',
+
+  // Welcome
+  AppStrings.welcomeTitle: 'Let’s Get Started',
 
   // Login
   AppStrings.loginTitle: 'Welcome Back!',
-  AppStrings.loginEmailHint: 'Enter Your Email',
-  AppStrings.loginPasswordHint: 'Enter Your Password',
   AppStrings.loginRememberMe: 'Remember me',
-  AppStrings.loginSignIn: 'Sign In',
   AppStrings.loginForgotPassword: 'Forgot Password?',
-  AppStrings.loginOrContinueWith: 'Or Continue With',
-  AppStrings.loginNoAccount: 'Don’t have an account?',
-  AppStrings.loginSignUp: 'Sign Up',
+
+  // Register
+  AppStrings.registerTitle: 'Create Account',
+  AppStrings.registerName: 'Name',
+  AppStrings.registerNameHint: 'Enter Your Name',
+  AppStrings.registerConfirmPasswordHint: 'Enter Your Confirm Password',
+  AppStrings.registerAgreeTerms: 'I agree to the Terms & Privacy Policy',
+  AppStrings.registerTermsRequired: 'Please accept the Terms & Privacy Policy',
+
+  // Forgot password
+  AppStrings.forgotPasswordTitle: 'Forgot Password?',
+  AppStrings.forgotPasswordSubtitle: 'Don’t worry! It happens. Please enter the email associated with your account.',
+  AppStrings.forgotPasswordSendOtp: 'Send OTP',
+  AppStrings.forgotPasswordRemember: 'Remember Password?',
+
+  // OTP verification
+  AppStrings.otpTitle: 'OTP Verification',
+  AppStrings.otpSubtitle:
+      'Please enter the @length-digit code sent to your email',
+  AppStrings.otpCodeRequired: 'Enter the @length-digit code',
+  AppStrings.otpNoCode: 'Didn’t receive the code?',
+  AppStrings.otpResend: 'Resend',
+  AppStrings.otpCountdown: '@times',
+
+  // Change password
+  AppStrings.changePasswordTitle: 'Create New Password',
+  AppStrings.changePasswordSubtitle:
+      'Your new password must be different from previously used passwords.',
+  AppStrings.changePasswordNewHint: 'Enter Your New Password',
+  AppStrings.changePasswordConfirmHint: 'Confirm Your New Password',
+
+  // Home
+  AppStrings.homeOverview: 'Overview',
+  AppStrings.homeAllVehicles: 'All Vehicles',
+  AppStrings.homeMonthExpenses: 'This Month’s Expenses',
+  AppStrings.homeTrendMore: '@percent% more than last month',
+  AppStrings.homeTrendLess: '@percent% less than last month',
+  AppStrings.homeFullReport: 'Full Report ›',
+  AppStrings.homeTrips: 'Trips',
+  AppStrings.homeDistance: 'Distance',
+  AppStrings.homeDistanceValue: '@value km',
+  AppStrings.homeFuel: 'Fuel',
+  AppStrings.homeFuelValue: '@value L',
+  AppStrings.homeQuickActions: 'Quick Actions',
+  AppStrings.homeStartTrip: 'Start Trip',
+  AppStrings.homeAddExpense: 'Add Expense',
+  AppStrings.homeAddVehicle: 'Add Vehicle',
+  AppStrings.homeAddDriver: 'Add Driver',
+  AppStrings.homeUpcomingReminders: 'Upcoming Reminders',
+  AppStrings.homeRecentExpenses: 'Recent Expenses',
+  AppStrings.homeSeeAll: 'See all',
+  AppStrings.homeNoReminders: 'No reminders right now',
+  AppStrings.homeNoExpenses: 'No expenses yet',
+
+  // Vehicle documents
+  AppStrings.documentFitnessCertificate: 'Fitness Certificate',
+  AppStrings.documentInsurance: 'Insurance',
+  AppStrings.documentTaxToken: 'Tax Token',
+  AppStrings.documentValid: 'Valid',
+  AppStrings.documentExpiresSoon: 'Expires Soon',
+  AppStrings.documentExpired: 'Expired',
+
+  // Expenses
+  AppStrings.expenseFine: 'Fines',
+  AppStrings.expenseWashing: 'Washing',
+  AppStrings.expenseParking: 'Parking',
+  AppStrings.expenseOthers: 'Others',
+  AppStrings.paymentBank: 'Bank',
+  AppStrings.paymentNagad: 'Nagad',
+  AppStrings.paymentBkash: 'bKash',
+  AppStrings.paymentCash: 'Cash',
 
   // Main screen tabs and header
   AppStrings.navHome: 'Home',
@@ -109,4 +186,6 @@ const Map<String, String> enUS = {
       'Password must be at least 6 characters',
   AppStrings.validationFieldRequired: '@field is required',
   AppStrings.validationFieldDefault: 'Field',
+  AppStrings.validationConfirmPasswordRequired: 'Please confirm your password',
+  AppStrings.validationPasswordMismatch: 'Passwords do not match',
 };

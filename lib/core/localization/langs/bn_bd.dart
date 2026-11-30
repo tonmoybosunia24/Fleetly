@@ -4,29 +4,108 @@ import 'package:fleetly/core/utils/app_strings.dart';
 const Map<String, String> bnBD = {
   AppStrings.appName: 'Fleetly',
   AppStrings.splashTitle: 'Fleetly',
+  AppStrings.splashTagline: 'ভাড়া  •  ট্রিপ  •  লাভ — সব এক জায়গায়',
+  AppStrings.splashVersion: 'ভার্সন @version',
 
   // Onboarding
-  AppStrings.onboardingSkip: 'এড়িয়ে যান',
   AppStrings.onboardingNext: 'পরবর্তী',
-  AppStrings.onboardingGetStarted: 'শুরু করুন',
-  AppStrings.onboardingTitle1: 'স্বাগতম',
-  AppStrings.onboardingDesc1: 'শুরু করার জন্য যা কিছু দরকার, সব এক জায়গায়।',
-  AppStrings.onboardingTitle2: 'আপডেট থাকুন',
-  AppStrings.onboardingDesc2:
-      'সময়মতো নোটিফিকেশন পান, যাতে গুরুত্বপূর্ণ কিছু মিস না হয়।',
-  AppStrings.onboardingTitle3: 'নিজের মতো সাজান',
-  AppStrings.onboardingDesc3: 'আপনার কাজের ধরন অনুযায়ী সেটিংস সাজিয়ে নিন।',
+  AppStrings.onboardingTitle1: 'আয়ের হিসাব রাখুন',
+  AppStrings.onboardingDesc1: 'প্রতিদিনের ট্রিপ, রক্ষণাবেক্ষণের খরচ আর ভাড়ার আয় সহজে লিখে রাখুন। পুরো আর্থিক হিসাব দেখুন আর খাতা সবসময় হালনাগাদ রাখুন।',
+  AppStrings.onboardingTitle2: 'খরচ সামলান',
+  AppStrings.onboardingDesc2: 'জ্বালানি, মেরামতের বিল আর সার্ভিসের রুটিন লিখে রাখুন। সময়মতো রিমাইন্ডার দিয়ে গাড়িগুলো সবসময় ভালো অবস্থায় রাখুন।',
+  AppStrings.onboardingTitle3: 'বিস্তারিত রিপোর্ট পান',
+  AppStrings.onboardingDesc3: 'এক ট্যাপে সাপ্তাহিক বা মাসিক রিপোর্ট তৈরি করুন। টাকার আসা-যাওয়া বুঝুন আর গাড়ির ব্যবসা বাড়ান।',
+
+  // Auth (shared by the auth screens)
+  AppStrings.authSignIn: 'সাইন ইন',
+  AppStrings.authSignUp: 'সাইন আপ',
+  AppStrings.authNoAccount: 'অ্যাকাউন্ট নেই?',
+  AppStrings.authOrContinueWith: 'অথবা এভাবে চালিয়ে যান',
+  AppStrings.authContinueWithFacebook: 'Facebook দিয়ে চালিয়ে যান',
+  AppStrings.authContinueWithGoogle: 'Google দিয়ে চালিয়ে যান',
+  AppStrings.authEmailHint: 'আপনার ইমেইল লিখুন',
+  AppStrings.authPasswordHint: 'আপনার পাসওয়ার্ড লিখুন',
+  AppStrings.authHaveAccount: 'আগে থেকেই অ্যাকাউন্ট আছে?',
+  AppStrings.authSubmit: 'জমা দিন',
+
+  // Welcome
+  AppStrings.welcomeTitle: 'চলুন শুরু করি',
 
   // Login
   AppStrings.loginTitle: 'আবার স্বাগতম!',
-  AppStrings.loginEmailHint: 'আপনার ইমেইল লিখুন',
-  AppStrings.loginPasswordHint: 'আপনার পাসওয়ার্ড লিখুন',
   AppStrings.loginRememberMe: 'মনে রাখুন',
-  AppStrings.loginSignIn: 'সাইন ইন',
   AppStrings.loginForgotPassword: 'পাসওয়ার্ড ভুলে গেছেন?',
-  AppStrings.loginOrContinueWith: 'অথবা এভাবে চালিয়ে যান',
-  AppStrings.loginNoAccount: 'অ্যাকাউন্ট নেই?',
-  AppStrings.loginSignUp: 'সাইন আপ',
+
+  // Register
+  AppStrings.registerTitle: 'অ্যাকাউন্ট তৈরি করুন',
+  AppStrings.registerName: 'নাম',
+  AppStrings.registerNameHint: 'আপনার নাম লিখুন',
+  AppStrings.registerConfirmPasswordHint: 'পাসওয়ার্ডটি আবার লিখুন',
+  AppStrings.registerAgreeTerms: 'আমি শর্তাবলি ও গোপনীয়তা নীতিতে সম্মত',
+  AppStrings.registerTermsRequired: 'শর্তাবলি ও গোপনীয়তা নীতিতে সম্মতি দিন',
+
+  // Forgot password
+  AppStrings.forgotPasswordTitle: 'পাসওয়ার্ড ভুলে গেছেন?',
+  AppStrings.forgotPasswordSubtitle:
+      'চিন্তা করবেন না! এমন হতেই পারে। আপনার অ্যাকাউন্টের ইমেইলটি লিখুন।',
+  AppStrings.forgotPasswordSendOtp: 'OTP পাঠান',
+  AppStrings.forgotPasswordRemember: 'পাসওয়ার্ড মনে পড়েছে?',
+
+  // OTP verification
+  AppStrings.otpTitle: 'OTP যাচাই',
+  AppStrings.otpSubtitle: 'আপনার ইমেইলে পাঠানো @length সংখ্যার কোডটি লিখুন',
+  AppStrings.otpCodeRequired: '@length সংখ্যার কোডটি লিখুন',
+  AppStrings.otpNoCode: 'কোড পাননি?',
+  AppStrings.otpResend: 'আবার পাঠান',
+  AppStrings.otpCountdown: '@time সে.',
+
+  // Change password
+  AppStrings.changePasswordTitle: 'নতুন পাসওয়ার্ড তৈরি করুন',
+  AppStrings.changePasswordSubtitle:
+      'নতুন পাসওয়ার্ডটি আগের পাসওয়ার্ডগুলো থেকে আলাদা হতে হবে।',
+  AppStrings.changePasswordNewHint: 'নতুন পাসওয়ার্ড লিখুন',
+  AppStrings.changePasswordConfirmHint: 'নতুন পাসওয়ার্ডটি আবার লিখুন',
+
+  // Home
+  AppStrings.homeOverview: 'সারসংক্ষেপ',
+  AppStrings.homeAllVehicles: 'সব গাড়ি',
+  AppStrings.homeMonthExpenses: 'এই মাসের খরচ',
+  AppStrings.homeTrendMore: 'গত মাসের চেয়ে @percent% বেশি',
+  AppStrings.homeTrendLess: 'গত মাসের চেয়ে @percent% কম',
+  AppStrings.homeFullReport: 'পুরো রিপোর্ট ›',
+  AppStrings.homeTrips: 'ট্রিপ',
+  AppStrings.homeDistance: 'দূরত্ব',
+  AppStrings.homeDistanceValue: '@value কিমি',
+  AppStrings.homeFuel: 'জ্বালানি',
+  AppStrings.homeFuelValue: '@value লি.',
+  AppStrings.homeQuickActions: 'দ্রুত কাজ',
+  AppStrings.homeStartTrip: 'ট্রিপ শুরু',
+  AppStrings.homeAddExpense: 'খরচ যোগ',
+  AppStrings.homeAddVehicle: 'গাড়ি যোগ',
+  AppStrings.homeAddDriver: 'ড্রাইভার যোগ',
+  AppStrings.homeUpcomingReminders: 'আসন্ন রিমাইন্ডার',
+  AppStrings.homeRecentExpenses: 'সাম্প্রতিক খরচ',
+  AppStrings.homeSeeAll: 'সব দেখুন',
+  AppStrings.homeNoReminders: 'এখন কোনো রিমাইন্ডার নেই',
+  AppStrings.homeNoExpenses: 'এখনো কোনো খরচ নেই',
+
+  // Vehicle documents
+  AppStrings.documentFitnessCertificate: 'ফিটনেস সার্টিফিকেট',
+  AppStrings.documentInsurance: 'ইন্স্যুরেন্স',
+  AppStrings.documentTaxToken: 'ট্যাক্স টোকেন',
+  AppStrings.documentValid: 'বৈধ',
+  AppStrings.documentExpiresSoon: 'শীঘ্রই শেষ',
+  AppStrings.documentExpired: 'মেয়াদ শেষ',
+
+  // Expenses
+  AppStrings.expenseFine: 'জরিমানা',
+  AppStrings.expenseWashing: 'ধোয়া',
+  AppStrings.expenseParking: 'পার্কিং',
+  AppStrings.expenseOthers: 'অন্যান্য',
+  AppStrings.paymentBank: 'ব্যাংক',
+  AppStrings.paymentNagad: 'নগদ',
+  AppStrings.paymentBkash: 'বিকাশ',
+  AppStrings.paymentCash: 'ক্যাশ',
 
   // Main screen tabs and header
   AppStrings.navHome: 'হোম',
@@ -104,4 +183,6 @@ const Map<String, String> bnBD = {
   AppStrings.validationPasswordTooShort: 'পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে',
   AppStrings.validationFieldRequired: '@field পূরণ করতে হবে',
   AppStrings.validationFieldDefault: 'ঘরটি',
+  AppStrings.validationConfirmPasswordRequired: 'পাসওয়ার্ডটি আবার লিখুন',
+  AppStrings.validationPasswordMismatch: 'পাসওয়ার্ড মিলছে না',
 };

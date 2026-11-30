@@ -5,14 +5,13 @@ import 'package:fleetly/features/onboarding/controller/onboarding_controller.dar
 import 'package:fleetly/features/onboarding/widgets/onboarding_page_content.dart';
 import 'package:fleetly/features/onboarding/widgets/onboarding_page_indicator.dart';
 
-/// The OnboardingScreen shows a swipeable set of intro pages with a skip action, a page indicator and a next / get started button.
+/// The onboarding screen: three swipeable intro pages (illustration, title, description), a page indicator and a Next button that finishes onboarding on the last page.
 class OnboardingScreen extends GetView<OnboardingController> {
   const OnboardingScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     final colors = context.appColors;
-    final textTheme = context.textTheme;
 
     return Scaffold(
       backgroundColor: colors.background,
@@ -20,62 +19,39 @@ class OnboardingScreen extends GetView<OnboardingController> {
         child: Center(
           child: ConstrainedBox(
             constraints: BoxConstraints(maxWidth: maxContentWidth),
-            child: Padding(
-              padding: EdgeInsets.symmetric(horizontal: horizontalPadding),
-              child: Column(
-                children: [
-                  // Skip (hidden on the last page, space kept so layout doesn't jump)
-                  Align(
-                    alignment: AlignmentDirectional.centerEnd,
-                    child: Obx(
-                      () => Visibility(
-                        visible: !controller.isLastPage,
-                        maintainSize: true,
-                        maintainAnimation: true,
-                        maintainState: true,
-                        child: TextButton(
-                          onPressed: controller.skip,
-                          child: CustomText(
-                            text: AppStrings.onboardingSkip.tr,
-                            style: textTheme.titleSmall,
-                          ),
-                        ),
-                      ),
-                    ),
+            child: Column(
+              children: [
+                Expanded(
+                  child: PageView.builder(
+                    controller: controller.pageController,
+                    itemCount: controller.items.length,
+                    onPageChanged: controller.onPageChanged,
+                    itemBuilder: (_, index) =>
+                        OnboardingPageContent(item: controller.items[index]),
                   ),
+                ),
+                SizedBox(height: getHeight(AppDimensions.space18)),
 
-                  // Pages
-                  Expanded(
-                    child: PageView.builder(
-                      controller: controller.pageController,
-                      itemCount: controller.items.length,
-                      onPageChanged: controller.onPageChanged,
-                      itemBuilder: (_, index) =>
-                          OnboardingPageContent(item: controller.items[index]),
-                    ),
+                // Indicator
+                Obx(
+                  () => OnboardingPageIndicator(
+                    count: controller.items.length,
+                    currentIndex: controller.currentPage.value,
                   ),
+                ),
+                SizedBox(height: getHeight(AppDimensions.space20)),
 
-                  // Indicator
-                  Obx(
-                    () => OnboardingPageIndicator(
-                      count: controller.items.length,
-                      currentIndex: controller.currentPage.value,
-                    ),
+                // Next
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: horizontalPadding),
+                  child: CustomButton(
+                    text: AppStrings.onboardingNext.tr,
+                    trailingIcon: IconPath.arrowRight,
+                    onPressed: controller.next,
                   ),
-                  SizedBox(height: getHeight(AppDimensions.space32)),
-
-                  // Next / Get Started
-                  Obx(
-                    () => CustomButton(
-                      text: controller.isLastPage
-                          ? AppStrings.onboardingGetStarted.tr
-                          : AppStrings.onboardingNext.tr,
-                      onPressed: controller.next,
-                    ),
-                  ),
-                  SizedBox(height: getHeight(AppDimensions.space24)),
-                ],
-              ),
+                ),
+                SizedBox(height: getHeight(AppDimensions.space24)),
+              ],
             ),
           ),
         ),

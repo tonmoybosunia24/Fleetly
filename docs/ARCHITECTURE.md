@@ -256,6 +256,7 @@ onInit ─▶ fetchData()                         switch (controller.state):
   - Text: `textPrimary` (`#090A1C`), `textSecondary` (`#616161`), `textMuted` (`#7E7D7D`), `textHint` (`#9E9E9E`)
   - Status & Accents: `success` (green), `warning` (yellow), `error` (red), `info` (blue), `indigo`, each with a `*Soft` tint (`successSoft`, …) for the background behind its icon, badge or pill
   - Overlays: `overlay`, `scrim` (black at 45% in light mode)
+  - On primary and gradient backgrounds: `onPrimary` (white), `onPrimaryMuted` (85%, secondary text), `onPrimarySubtle` (70%, small print), `onPrimaryOverlay` (10%, decorative shapes); `splashGradient` for the splash screen
 - Shadow constants (allowed raw in widgets): `primaryShadow` (primary buttons), `fabShadow` (floating buttons), `cardShadow` (white cards), `avatarShadow` (avatar ring, social buttons), `badgeShadow` (status badge on a photo), `bottomNavShadow`.
 - If a new color token is needed, add Light and Dark variants to `AppColors` and wire them into `AppColorScheme` (`light`, `dark`, `copyWith`, and `lerp`).
 
@@ -323,7 +324,7 @@ Always prefer existing core widgets in `lib/core/widgets/` before building custo
 - `CustomStateView` (every data screen's loading, empty, error, offline and content states; see 3.3)
 - `CustomScreenState` (centered icon, title, message and optional button for a screen with nothing else to show)
 - `CustomSkeleton` & `CustomSkeletonBox` (pulsing loading placeholders shaped like the content)
-- `CustomTextField` (form input with `prefixIcon`, `suffixIcon`, `isPassword`, `validator`, `isBorderless`)
+- `CustomTextField` (form input with `prefixIcon` (SVG path, turns primary while focused), `suffixIcon`, `isPassword`, `validator`, `isBorderless`)
 - `CustomText`
 - `CustomSvgIcon`
 - `CustomNetworkImage`

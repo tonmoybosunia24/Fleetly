@@ -1,0 +1,13 @@
+<svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g>
+<path d="M2.29167 11L4.125 11.9167" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M19.7083 11.4583L17.875 11.9167" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M7.33333 16.0417L7.55853 15.4786C7.89343 14.6415 8.06087 14.2228 8.41006 13.9864C8.75924 13.75 9.21012 13.75 10.1118 13.75H11.8882C12.7899 13.75 13.2408 13.75 13.59 13.9864C13.9391 14.2228 14.1066 14.6415 14.4414 15.4786L14.6667 16.0417" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M1.83333 15.5833V18.2252C1.83333 18.5723 2.05402 18.8897 2.40339 19.045C2.63008 19.1458 2.8466 19.25 3.10803 19.25H4.68363C4.94507 19.25 5.16159 19.1458 5.38828 19.045C5.73765 18.8897 5.95833 18.5723 5.95833 18.2252V16.5" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M16.0417 16.5V18.2252C16.0417 18.5723 16.2624 18.8897 16.6117 19.045C16.8384 19.1458 17.0549 19.25 17.3164 19.25H18.8919C19.1534 19.25 19.3699 19.1458 19.5966 19.045C19.9459 18.8897 20.1667 18.5723 20.1667 18.2252V15.5833" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M18.3333 7.79167L19.25 7.33333" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M3.66667 7.79167L2.75 7.33333" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.125 8.25L5.12261 5.25717C5.52596 4.04713 5.72763 3.44211 6.20776 3.09606C6.68788 2.75 7.32562 2.75 8.60112 2.75H13.3989C14.6744 2.75 15.3121 2.75 15.7922 3.09606C16.2724 3.44211 16.4741 4.04713 16.8774 5.25717L17.875 8.25" stroke-width="1.375" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M4.125 8.25H17.875C18.7524 9.17904 20.1667 10.4728 20.1667 11.9163V15.0977C20.1667 15.6206 19.8188 16.0607 19.3571 16.1219L16.5 16.5H5.5L2.6429 16.1219C2.18125 16.0607 1.83333 15.6206 1.83333 15.0977V11.9163C1.83333 10.4728 3.24756 9.17904 4.125 8.25Z" stroke-width="1.375" stroke-linejoin="round" stroke="currentColor"/>
+</g>
+</svg>

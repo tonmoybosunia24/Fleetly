@@ -4,22 +4,22 @@ class AppDimensions {
   AppDimensions._();
 
   // Standard padding and margin values used across the UI.
-  static const double padding2 = 2.0; // avatar ring inset
-  static const double padding3 = 3.0; // badge and pill vertical padding
+  static const double padding2 = 2.0;
+  static const double padding3 = 3.0;
   static const double padding4 = 4.0;
   static const double padding6 = 6.0;
-  static const double padding7 =
-      7.0; // status badge and count chip horizontal padding
+  static const double padding7 = 7.0;
   static const double padding8 = 8.0;
   static const double padding10 = 10.0;
   static const double padding12 = 12.0;
   static const double padding14 = 14.0;
+  static const double padding15 = 15.0;
   static const double padding16 = 16.0;
   static const double padding18 = 18.0;
   static const double padding20 = 20.0;
   static const double padding24 = 24.0;
-  static const double padding28 = 28.0; // upload box vertical padding
-  static const double padding30 = 30.0; // bottom nav and sheet bottom padding
+  static const double padding28 = 28.0;
+  static const double padding30 = 30.0;
   static const double padding32 = 32.0;
   static const double padding40 = 40.0;
   static const double padding48 = 48.0;
@@ -53,6 +53,10 @@ class AppDimensions {
   static const double font30 = 30.0;
   static const double font33 = 33.0;
   static const double font40 = 40.0;
+  static const double font46 = 46.0;
+
+  // Letter spacing for large light titles (-2% of 46).
+  static const double letterSpacingDisplay = -0.92;
 
   // Standard icon sizes for buttons, inputs, and navigation items.
   static const double icon12 = 12.0;
@@ -65,21 +69,18 @@ class AppDimensions {
   static const double icon30 = 30.0;
   static const double icon32 = 32.0;
   static const double icon40 = 40.0;
+  static const double icon44 = 44.0;
 
   // Fixed dimensions for common UI components (buttons, inputs, avatars, nav bar).
   static const double buttonHeight = 50.0;
   static const double inputHeight = 52.0;
   static const double iconButtonSize = 50.0;
   static const double iconContainerSize = 40.0;
-  static const double notificationDotSize =
-      7.0; // unread dot on the bell button
-  static const double iconContainerSmall =
-      36.0; // tinted icon circle in dense rows
-  static const double iconChipSize =
-      22.0; // tiny solid icon circle beside a label
-  static const double quickActionSize =
-      58.0; // round quick action button on home
-  static const double statusDotSize = 6.0; // dot inside a status badge
+  static const double notificationDotSize = 7.0;
+  static const double iconContainerSmall = 36.0;
+  static const double iconChipSize = 22.0;
+  static const double quickActionSize = 58.0;
+  static const double statusDotSize = 6.0;
   static const double sheetHandleWidth = 40.0;
   static const double sheetHandleHeight = 4.0;
   static const double toggleWidth = 52.0;
@@ -98,7 +99,38 @@ class AppDimensions {
   static const double feedMaxWidth = 500.0;
   static const double logoSizeLarge = 200.0;
   static const double logoSizeMedium = 120.0;
+  static const double logoMarkSize = 76.0;
   static const double bottomNavBarHeight = 81.0;
+
+  // Decorative circles on the splash screen: a small one near the top end, a large one off the bottom start.
+  static const double splashCircleSmall = 90.0;
+  static const double splashCircleSmallTop = 150.0;
+  static const double splashCircleSmallEnd = 22.0;
+  static const double splashCircleLarge = 320.0;
+  static const double splashCircleLargeStart = -130.0;
+  static const double splashCircleLargeBottom = 37.0;
+
+  // Onboarding artwork: a design-size canvas (scaled as a whole to fit the screen) with the illustration and its bubbles placed inside.
+  static const double onboardingArtWidth = 412.0;
+  static const double onboardingArtHeight = 500.0;
+  static const double onboardingIllustrationWidth = 363.0;
+  static const double onboardingIllustrationHeight = 228.0;
+
+  // Welcome screen illustration (square).
+  static const double welcomeIllustrationSize = 300.0;
+
+  // One round digit box of the OTP code input.
+  static const double otpBoxSize = 50.0;
+
+  // Home: the vehicle filter menu, the dot between meta texts, and the room left under the list for the floating button.
+  static const double vehicleMenuWidth = 220.0;
+  static const double vehicleMenuPhotoSize = 28.0;
+  static const double metaDotSize = 3.0;
+  static const double fabClearance = 24.0;
+
+  // Page indicator dots: small round dots, the active one stretched into a pill.
+  static const double pageDotSize = 6.0;
+  static const double pageDotActiveWidth = 17.0;
 
   // Standard border stroke widths for outlines, dividers, and focused inputs.
   static const double borderWidth05 = 0.5;
