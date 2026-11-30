@@ -45,15 +45,28 @@ class IconPath {
   static const String moneyAdd = '${asset}money_add.svg';
   static const String moon = '${asset}moon.svg';
   static const String sun = '${asset}sun.svg';
-  // Home icons
+  // Home & Reminders icons
+  static const String add = '${asset}add.svg';
+  static const String arrowDown = '${asset}arrow_down.svg';
   static const String arrowUp = '${asset}arrow_up.svg';
+  static const String bookOpen = '${asset}book_open.svg';
+  static const String calendar = '${asset}calendar.svg';
   static const String car = '${asset}car.svg';
+  static const String carFront = '${asset}car_front.svg';
   static const String clean = '${asset}clean.svg';
+  static const String cloudUpload = '${asset}cloud_upload.svg';
   static const String documentValidation = '${asset}document_validation.svg';
+  static const String file = '${asset}file.svg';
+  static const String idCard = '${asset}id_card.svg';
+  static const String invoice = '${asset}invoice.svg';
   static const String moneyBag = '${asset}money_bag.svg';
   static const String moreSquare = '${asset}more_square.svg';
+  static const String navigation = '${asset}navigation.svg';
   static const String parkingCircle = '${asset}parking_circle.svg';
+  static const String receiptText = '${asset}receipt_text.svg';
   static const String route = '${asset}route.svg';
+  static const String routeOutline = '${asset}route_outline.svg';
+  static const String securityCheck = '${asset}security_check.svg';
   static const String shieldHalf = '${asset}shield_half.svg';
   static const String tick = '${asset}tick.svg';
   static const String trendUp = '${asset}trend_up.svg';

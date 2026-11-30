@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide ContextExtensionss;
 import 'package:fleetly/core/core.dart';
 
-/// A reusable app bar with a start-aligned title, a soft bottom line and round action buttons. The back arrow only appears when there is a route to go back to, so root screens and main tabs don't show it. Params: [title]: the already translated title. [avatar]: photo shown in a gradient ring before the title, for a profile-style bar. [subtitle]: the already translated small text under the title, shown only with [avatar]. [actions]: widgets on the end side, usually [CustomAppBarAction]. [onBack]: replaces the default back behavior. [showBackButton]: set to false to hide the back arrow. Defaults to true.
+/// A reusable app bar with a title, an optional soft bottom line and back/action buttons. The back arrow only appears when there is a route to go back to, so root screens and main tabs don't show it. Params: [title]: the already translated title. [avatar]: photo shown in a gradient ring before the title, for a profile-style bar. [subtitle]: the already translated small text under the title, shown only with [avatar]. [actions]: widgets on the end side, usually [CustomAppBarAction]. [onBack]: replaces the default back behavior. [showBackButton]: set to false to hide the back arrow. Defaults to true. [centerTitle]: centers the title instead of aligning it to the start. Defaults to false. [plainBackButton]: draws the bare back arrow with no circular background or border. Defaults to false. [showBottomBorder]: draws a thin divider line below the bar. Defaults to true.
 class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
   final String? title;
   final Widget? avatar;
@@ -12,6 +12,9 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
   final List<Widget>? actions;
   final VoidCallback? onBack;
   final bool showBackButton;
+  final bool centerTitle;
+  final bool plainBackButton;
+  final bool showBottomBorder;
 
   const CustomAppBar({
     super.key,
@@ -21,6 +24,9 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
     this.actions,
     this.onBack,
     this.showBackButton = true,
+    this.centerTitle = false,
+    this.plainBackButton = false,
+    this.showBottomBorder = true,
   });
 
   // Size of the avatar and the round buttons. Capped because the bar's height doesn't scale with the screen.
@@ -41,16 +47,20 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
       automaticallyImplyLeading: false,
       backgroundColor: colors.background,
       toolbarHeight: AppDimensions.appBarHeight,
-      centerTitle: false,
-      shape: Border(
-        bottom: BorderSide(
-          color: colors.border.withValues(alpha: 0.5),
-          width: AppDimensions.borderWidth1,
-        ),
-      ),
+      centerTitle: centerTitle,
+      shape: showBottomBorder
+          ? Border(
+              bottom: BorderSide(
+                color: colors.border.withValues(alpha: 0.5),
+                width: AppDimensions.borderWidth1,
+              ),
+            )
+          : null,
       leadingWidth: canGoBack
           ? getWidth(AppDimensions.padding20) +
-                getRadius(AppDimensions.appBarActionSize)
+                (plainBackButton
+                    ? getRadius(AppDimensions.icon32)
+                    : getRadius(AppDimensions.appBarActionSize))
           : null,
       leading: canGoBack
           ? Padding(
@@ -58,20 +68,44 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
                 start: getWidth(AppDimensions.padding20),
               ),
               child: Center(
-                child: CustomAppBarAction(
-                  icon: IconPath.backArrow,
-                  tooltip: MaterialLocalizations.of(context).backButtonTooltip,
-                  flipInRtl: true,
-                  onTap: onBack ?? () => Get.back<void>(),
-                ),
+                child: plainBackButton
+                    ? IconButton(
+                        tooltip: MaterialLocalizations.of(context)
+                            .backButtonTooltip,
+                        onPressed: onBack ?? () => Get.back<void>(),
+                        padding: EdgeInsets.zero,
+                        constraints: const BoxConstraints(),
+                        style: IconButton.styleFrom(
+                          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                        ),
+                        icon: Transform.flip(
+                          flipX:
+                              Directionality.of(context) == TextDirection.rtl,
+                          child: CustomSvgIcon(
+                            assetName: IconPath.backArrow,
+                            width: getRadius(AppDimensions.icon32),
+                            height: getRadius(AppDimensions.icon32),
+                            color: colors.textSecondary,
+                          ),
+                        ),
+                      )
+                    : CustomAppBarAction(
+                        icon: IconPath.backArrow,
+                        tooltip: MaterialLocalizations.of(context)
+                            .backButtonTooltip,
+                        flipInRtl: true,
+                        onTap: onBack ?? () => Get.back<void>(),
+                      ),
               ),
             )
           : null,
-      titleSpacing: getWidth(
-        canGoBack || avatar != null
-            ? AppDimensions.padding12
-            : AppDimensions.padding20,
-      ),
+      titleSpacing: centerTitle
+          ? 0
+          : getWidth(
+              canGoBack || avatar != null
+                  ? AppDimensions.padding12
+                  : AppDimensions.padding20,
+            ),
       title: avatar != null
           ? Row(
               children: [
@@ -109,6 +143,7 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
           : CustomText(
               text: title!,
               style: context.textTheme.titleMedium,
+              fontSize: centerTitle ? AppDimensions.font18 : null,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
             ),

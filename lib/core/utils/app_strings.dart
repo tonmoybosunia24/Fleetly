@@ -102,6 +102,45 @@ class AppStrings {
   static const String documentExpiresSoon = 'document_expires_soon';
   static const String documentExpired = 'document_expired';
 
+  // Reminders
+  static const String remindersTitle = 'reminders_title';
+  static const String remindersFilterAll = 'reminders_filter_all';
+  static const String remindersFilterOverdue = 'reminders_filter_overdue';
+  static const String remindersFilterDueSoon = 'reminders_filter_due_soon';
+  static const String remindersFilterUpcoming = 'reminders_filter_upcoming';
+  static const String remindersStatusActive = 'reminders_status_active';
+  static const String remindersStatusExpiringSoon =
+      'reminders_status_expiring_soon';
+  static const String remindersAdd = 'reminders_add';
+  static const String remindersEmptyTitle = 'reminders_empty_title';
+  static const String remindersEmptyMessage = 'reminders_empty_message';
+  static const String remindersEmptyFilter = 'reminders_empty_filter';
+  static const String remindersLoading = 'reminders_loading';
+  static const String reminderAit = 'reminder_ait';
+  static const String reminderRoutePermit = 'reminder_route_permit';
+  static const String reminderDrivingLicense = 'reminder_driving_license';
+  static const String reminderRegistrationRenewal =
+      'reminder_registration_renewal';
+  static const String remindersAddSubtitle = 'reminders_add_subtitle';
+  static const String reminderVehicleLabel = 'reminder_vehicle_label';
+  static const String reminderVehicleHint = 'reminder_vehicle_hint';
+  static const String reminderDocumentTypeLabel =
+      'reminder_document_type_label';
+  static const String reminderTypeFitnessShort = 'reminder_type_fitness_short';
+  static const String reminderDocumentNameLabel =
+      'reminder_document_name_label';
+  static const String reminderDocumentNameHint = 'reminder_document_name_hint';
+  static const String reminderExpiryDateLabel = 'reminder_expiry_date_label';
+  static const String reminderExpiryDateHint = 'reminder_expiry_date_hint';
+  static const String reminderRemindMe = 'reminder_remind_me';
+  static const String reminderDaysBefore = 'reminder_days_before';
+  static const String reminderUploadTitle = 'reminder_upload_title';
+  static const String reminderUploadSubtitle = 'reminder_upload_subtitle';
+  static const String reminderSave = 'reminder_save';
+  static const String reminderVehicleRequired = 'reminder_vehicle_required';
+  static const String reminderDateRequired = 'reminder_date_required';
+  static const String reminderSaved = 'reminder_saved';
+
   // Expenses
   static const String expenseFine = 'expense_fine';
   static const String expenseWashing = 'expense_washing';

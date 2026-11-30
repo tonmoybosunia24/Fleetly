@@ -206,6 +206,37 @@ void main() {
     );
   });
 
+  test('one class per feature view/widget file (except skeletons and core widgets)', () {
+    final violations = <String>[];
+    final featureUiFile = RegExp(
+      r'^lib/features/\w+/(view|widgets)/([^/]+)\.dart$',
+    );
+    final classDeclaration = RegExp(
+      r'^(abstract |sealed |base |final |interface |mixin )*class\b',
+      multiLine: true,
+    );
+
+    for (final file in dartFiles) {
+      final path = normalizePath(file);
+      final match = featureUiFile.firstMatch(path);
+      if (match == null) continue;
+      if (match.group(2)!.endsWith('_skeleton')) continue;
+
+      final code = stripComments(file.readAsStringSync());
+      final classCount = classDeclaration.allMatches(code).length;
+      if (classCount > 1) {
+        violations.add('$path ($classCount classes)');
+      }
+    }
+
+    expect(
+      violations,
+      isEmpty,
+      reason:
+          'Extract each feature sub-widget into its own <feature>_<name>.dart file (only *_skeleton.dart and core/widgets/ may keep helper classes in the same file): ${violations.join(', ')}',
+    );
+  });
+
   test('doc comments follow the one-line /// rule', () {
     final violations = <String>[];
     final declaration = RegExp(

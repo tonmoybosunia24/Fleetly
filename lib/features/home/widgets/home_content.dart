@@ -9,6 +9,7 @@ import 'package:fleetly/features/home/widgets/home_reminder_tile.dart';
 import 'package:fleetly/features/home/widgets/home_section_header.dart';
 import 'package:fleetly/features/home/widgets/home_summary_card.dart';
 import 'package:fleetly/features/home/widgets/home_vehicle_filter.dart';
+import 'package:fleetly/routes/app_routes.dart';
 
 /// The loaded home tab: the overview with the vehicle filter and summary card, quick actions, upcoming reminders and recent expenses, with pull-to-refresh. Buttons that open screens not built yet do nothing for now.
 class HomeContent extends GetView<HomeController> {
@@ -84,7 +85,7 @@ class HomeContent extends GetView<HomeController> {
             // Upcoming reminders
             HomeSectionHeader(
               title: AppStrings.homeUpcomingReminders.tr,
-              onSeeAll: () {},
+              onSeeAll: () => Get.toNamed(AppRoutes.reminders),
             ),
             SizedBox(height: getHeight(AppDimensions.space16)),
             HomeListCard(

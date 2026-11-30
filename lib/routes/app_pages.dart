@@ -15,6 +15,8 @@ import 'package:fleetly/features/main/binding/main_binding.dart';
 import 'package:fleetly/features/main/view/main_screen.dart';
 import 'package:fleetly/features/onboarding/binding/onboarding_binding.dart';
 import 'package:fleetly/features/onboarding/view/onboarding_screen.dart';
+import 'package:fleetly/features/reminders/binding/reminders_binding.dart';
+import 'package:fleetly/features/reminders/view/reminders_screen.dart';
 import 'package:fleetly/features/settings/binding/language_binding.dart';
 import 'package:fleetly/features/settings/view/language_screen.dart';
 import 'package:fleetly/features/splash/binding/splash_binding.dart';
@@ -90,6 +92,13 @@ class AppPages {
       name: AppRoutes.language,
       page: () => const LanguageScreen(),
       binding: LanguageBinding(),
+    ),
+
+    // Reminders list
+    GetPage(
+      name: AppRoutes.reminders,
+      page: () => const RemindersScreen(),
+      binding: RemindersBinding(),
     ),
   ];
 }
