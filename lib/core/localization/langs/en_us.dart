@@ -97,6 +97,25 @@ const Map<String, String> enUS = {
   AppStrings.documentExpiresSoon: 'Expires Soon',
   AppStrings.documentExpired: 'Expired',
 
+  // Reminders
+  AppStrings.remindersTitle: 'Reminders',
+  AppStrings.remindersFilterAll: 'All',
+  AppStrings.remindersFilterOverdue: 'Overdue',
+  AppStrings.remindersFilterDueSoon: 'Due Soon',
+  AppStrings.remindersFilterUpcoming: 'Upcoming',
+  AppStrings.remindersStatusActive: 'Active',
+  AppStrings.remindersStatusExpiringSoon: 'Expiring Soon',
+  AppStrings.remindersAdd: 'Add A Reminder',
+  AppStrings.remindersEmptyTitle: 'No reminders yet',
+  AppStrings.remindersEmptyMessage:
+      'Add vehicle or driver renewal reminders to stay ahead of expiry dates.',
+  AppStrings.remindersEmptyFilter: 'No reminders match this filter',
+  AppStrings.remindersLoading: 'Loading reminders',
+  AppStrings.reminderAit: 'AIT (Advance Income Tax)',
+  AppStrings.reminderRoutePermit: 'Route Permit',
+  AppStrings.reminderDrivingLicense: 'Driving License',
+  AppStrings.reminderRegistrationRenewal: 'Registration Renewal',
+
   // Expenses
   AppStrings.expenseFine: 'Fines',
   AppStrings.expenseWashing: 'Washing',

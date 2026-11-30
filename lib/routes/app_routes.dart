@@ -10,4 +10,5 @@ class AppRoutes {
   static const String changePassword = '/change-password';
   static const String language = '/language';
   static const String main = '/main';
+  static const String reminders = '/reminders';
 }

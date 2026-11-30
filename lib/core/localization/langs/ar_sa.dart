@@ -98,6 +98,25 @@ const Map<String, String> arSA = {
   AppStrings.documentExpiresSoon: 'ينتهي قريبًا',
   AppStrings.documentExpired: 'منتهي',
 
+  // Reminders
+  AppStrings.remindersTitle: 'التذكيرات',
+  AppStrings.remindersFilterAll: 'الكل',
+  AppStrings.remindersFilterOverdue: 'متأخرة',
+  AppStrings.remindersFilterDueSoon: 'تستحق قريبًا',
+  AppStrings.remindersFilterUpcoming: 'القادمة',
+  AppStrings.remindersStatusActive: 'نشط',
+  AppStrings.remindersStatusExpiringSoon: 'ينتهي قريبًا',
+  AppStrings.remindersAdd: 'إضافة تذكير',
+  AppStrings.remindersEmptyTitle: 'لا توجد تذكيرات بعد',
+  AppStrings.remindersEmptyMessage:
+      'أضف تذكيرات تجديد للمركبات أو السائقين لمتابعة تواريخ الانتهاء.',
+  AppStrings.remindersEmptyFilter: 'لا توجد تذكيرات تطابق هذا الفلتر',
+  AppStrings.remindersLoading: 'جارٍ تحميل التذكيرات',
+  AppStrings.reminderAit: 'ضريبة الدخل المقدمة (AIT)',
+  AppStrings.reminderRoutePermit: 'تصريح المسار',
+  AppStrings.reminderDrivingLicense: 'رخصة القيادة',
+  AppStrings.reminderRegistrationRenewal: 'تجديد التسجيل',
+
   // Expenses
   AppStrings.expenseFine: 'مخالفات',
   AppStrings.expenseWashing: 'غسيل',

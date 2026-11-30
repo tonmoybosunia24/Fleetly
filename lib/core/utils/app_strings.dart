@@ -102,6 +102,26 @@ class AppStrings {
   static const String documentExpiresSoon = 'document_expires_soon';
   static const String documentExpired = 'document_expired';
 
+  // Reminders
+  static const String remindersTitle = 'reminders_title';
+  static const String remindersFilterAll = 'reminders_filter_all';
+  static const String remindersFilterOverdue = 'reminders_filter_overdue';
+  static const String remindersFilterDueSoon = 'reminders_filter_due_soon';
+  static const String remindersFilterUpcoming = 'reminders_filter_upcoming';
+  static const String remindersStatusActive = 'reminders_status_active';
+  static const String remindersStatusExpiringSoon =
+      'reminders_status_expiring_soon';
+  static const String remindersAdd = 'reminders_add';
+  static const String remindersEmptyTitle = 'reminders_empty_title';
+  static const String remindersEmptyMessage = 'reminders_empty_message';
+  static const String remindersEmptyFilter = 'reminders_empty_filter';
+  static const String remindersLoading = 'reminders_loading';
+  static const String reminderAit = 'reminder_ait';
+  static const String reminderRoutePermit = 'reminder_route_permit';
+  static const String reminderDrivingLicense = 'reminder_driving_license';
+  static const String reminderRegistrationRenewal =
+      'reminder_registration_renewal';
+
   // Expenses
   static const String expenseFine = 'expense_fine';
   static const String expenseWashing = 'expense_washing';

@@ -190,11 +190,11 @@ lib/
 ```
 
 `main` is the shell: the header and the five tabs (Home, Garage, Rentals,
-Reports, Settings). `home`, `garage`, `rentals` and `reports` exist as
-placeholder tabs; `drivers`, `trips`, `expenses`, `customers` and `reminders`
-are still to come. `splash`, `onboarding`, `auth` and `settings` (profile,
-theme, language and logout) already exist and are being restyled to the
-design.
+Reports, Settings). `home` and `reminders` are built with mock data; `garage`,
+`rentals` and `reports` exist as placeholder tabs; `drivers`, `trips`,
+`expenses`, `customers`, `notifications` and `add reminder` are still to come.
+`splash`, `onboarding`, `auth` and `settings` (profile, theme, language and
+logout) already exist and are being restyled to the design.
 
 The full rules (layering, naming, widget placement, data screens) are in
 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). [`AGENTS.md`](AGENTS.md) holds
@@ -218,7 +218,7 @@ so screens never hardcode them.
 | `textPrimary` | `#090A1C` | Titles and main text |
 | `textMuted` | `#7E7D7D` | Meta rows, subtitles |
 | `textHint` | `#9E9E9E` | Placeholders |
-| `success` / `warning` / `error` / `info` / `indigo` | `#34C759` / `#FFCC00` / `#FF383C` / `#0088FF` / `#6155F5` | Status badges, reminder and category icons |
+| `success` / `warning` / `error` / `info` / `indigo` / `teal` | `#34C759` / `#FFCC00` / `#FF383C` / `#0088FF` / `#6155F5` / `#14B8A6` | Status badges, reminder and category icons |
 
 Each status color has a soft tint (`successSoft`, `errorSoft`, …) for the
 background behind its icon or badge. `primaryGradient` (`#FA4A0D` →
@@ -276,7 +276,8 @@ flutter test
 | Localization | Every language has every key, with no empty values |
 | Network | Response parsing, error mapping, token refresh, logout rules, timeouts, offline handling, upload retry |
 | Screen states | Loading, content, empty, error and offline; late and closed replies ignored |
-| Utils & widgets | Validators, `AppError`, `CustomButton` |
+| Features & models | `VehicleDocument` status, `Reminder` status/filtering and `RemindersController` |
+| Utils & widgets | Validators, `AppFormatters`, `AppError`, `CustomButton` |
 
 ---
 
@@ -310,6 +311,7 @@ local builds, create `android/key.properties` (git-ignored).
 | HTTP and connectivity | [`http`](https://pub.dev/packages/http), [`connectivity_plus`](https://pub.dev/packages/connectivity_plus) |
 | SVG icons | [`flutter_svg`](https://pub.dev/packages/flutter_svg) |
 | Font | [`google_fonts`](https://pub.dev/packages/google_fonts) (Poppins) |
+| Formatting | [`intl`](https://pub.dev/packages/intl) via `AppFormatters` |
 | Logging | [`logger`](https://pub.dev/packages/logger) via `AppLogger` |
 
 ---
@@ -323,9 +325,10 @@ local builds, create `android/key.properties` (git-ignored).
 
 **Next**
 - [x] App shell: header and the Home, Garage, Rentals, Reports and Settings tabs
+- [x] Home dashboard and reminders list (overdue, due soon, upcoming filters)
+- [ ] Add reminder, notifications and history
 - [ ] Garage: vehicle list, details, add / edit / delete, documents
 - [ ] Drivers: list, details, add / edit
-- [ ] Home & reminders, notifications, history
 - [ ] Trips and expenses
 - [ ] Rentals, customers, return vehicle, availability calendar
 - [ ] Reports, payments and export

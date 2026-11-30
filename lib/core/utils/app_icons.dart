@@ -45,14 +45,19 @@ class IconPath {
   static const String moneyAdd = '${asset}money_add.svg';
   static const String moon = '${asset}moon.svg';
   static const String sun = '${asset}sun.svg';
-  // Home icons
+  // Home & Reminders icons
+  static const String add = '${asset}add.svg';
   static const String arrowUp = '${asset}arrow_up.svg';
+  static const String bookOpen = '${asset}book_open.svg';
   static const String car = '${asset}car.svg';
   static const String clean = '${asset}clean.svg';
   static const String documentValidation = '${asset}document_validation.svg';
+  static const String idCard = '${asset}id_card.svg';
   static const String moneyBag = '${asset}money_bag.svg';
   static const String moreSquare = '${asset}more_square.svg';
+  static const String navigation = '${asset}navigation.svg';
   static const String parkingCircle = '${asset}parking_circle.svg';
+  static const String receiptText = '${asset}receipt_text.svg';
   static const String route = '${asset}route.svg';
   static const String shieldHalf = '${asset}shield_half.svg';
   static const String tick = '${asset}tick.svg';

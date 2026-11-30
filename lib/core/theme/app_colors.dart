@@ -103,6 +103,10 @@ class AppColors {
   static const Color indigoLight = Color(0xFF6155F5);
   static const Color indigoDark = Color(0xFF6D7CFF);
 
+  // The light and dark theme's teal accent colors (registration renewal and similar items).
+  static const Color tealLight = Color(0xFF14B8A6);
+  static const Color tealDark = Color(0xFF2DD4BF);
+
   // The soft backgrounds behind a colored icon, badge or pill: the accent at 20% (primary at 10%).
   static const Color primarySoftLight = Color(0x1AFA4A0C);
   static const Color primarySoftDark = Color(0x26FF6D3A);
@@ -116,6 +120,8 @@ class AppColors {
   static const Color infoSoftDark = Color(0x330091FF);
   static const Color indigoSoftLight = Color(0x336155F5);
   static const Color indigoSoftDark = Color(0x336D7CFF);
+  static const Color tealSoftLight = Color(0x3314B8A6);
+  static const Color tealSoftDark = Color(0x332DD4BF);
 
   // The light and dark theme's overlay colors.
   static const Color overlayLight = Color(0x1AFA4A0C); // primary 10%
@@ -204,6 +210,8 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
   final Color infoSoft;
   final Color indigo;
   final Color indigoSoft;
+  final Color teal;
+  final Color tealSoft;
   final Color overlay;
   final Color scrim;
   final LinearGradient primaryGradient;
@@ -243,6 +251,8 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     required this.infoSoft,
     required this.indigo,
     required this.indigoSoft,
+    required this.teal,
+    required this.tealSoft,
     required this.overlay,
     required this.scrim,
     required this.primaryGradient,
@@ -283,6 +293,8 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     infoSoft: AppColors.infoSoftLight,
     indigo: AppColors.indigoLight,
     indigoSoft: AppColors.indigoSoftLight,
+    teal: AppColors.tealLight,
+    tealSoft: AppColors.tealSoftLight,
     overlay: AppColors.overlayLight,
     scrim: AppColors.scrimLight,
     primaryGradient: AppColors.primaryGradientLight,
@@ -323,6 +335,8 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     infoSoft: AppColors.infoSoftDark,
     indigo: AppColors.indigoDark,
     indigoSoft: AppColors.indigoSoftDark,
+    teal: AppColors.tealDark,
+    tealSoft: AppColors.tealSoftDark,
     overlay: AppColors.overlayDark,
     scrim: AppColors.scrimDark,
     primaryGradient: AppColors.primaryGradientDark,
@@ -364,6 +378,8 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     Color? infoSoft,
     Color? indigo,
     Color? indigoSoft,
+    Color? teal,
+    Color? tealSoft,
     Color? overlay,
     Color? scrim,
     LinearGradient? primaryGradient,
@@ -402,6 +418,8 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
       infoSoft: infoSoft ?? this.infoSoft,
       indigo: indigo ?? this.indigo,
       indigoSoft: indigoSoft ?? this.indigoSoft,
+      teal: teal ?? this.teal,
+      tealSoft: tealSoft ?? this.tealSoft,
       overlay: overlay ?? this.overlay,
       scrim: scrim ?? this.scrim,
       primaryGradient: primaryGradient ?? this.primaryGradient,
@@ -454,6 +472,8 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
       infoSoft: Color.lerp(infoSoft, other.infoSoft, t)!,
       indigo: Color.lerp(indigo, other.indigo, t)!,
       indigoSoft: Color.lerp(indigoSoft, other.indigoSoft, t)!,
+      teal: Color.lerp(teal, other.teal, t)!,
+      tealSoft: Color.lerp(tealSoft, other.tealSoft, t)!,
       overlay: Color.lerp(overlay, other.overlay, t)!,
       scrim: Color.lerp(scrim, other.scrim, t)!,
       primaryGradient: t < 0.5 ? primaryGradient : other.primaryGradient,
