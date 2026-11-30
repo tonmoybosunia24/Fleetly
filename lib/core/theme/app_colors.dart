@@ -19,6 +19,9 @@ class AppColors {
   static const Color onPrimaryMuted = Color(0xD9FFFFFF);
   static const Color onPrimarySubtle = Color(0xB3FFFFFF);
   static const Color onPrimaryOverlay = Color(0x1AFFFFFF);
+  static const Color onPrimaryTint = Color(
+    0x4DFFFFFF,
+  ); // 30%: pills and dividers on primary
 
   // The light and dark theme's primary variant colors.
   static const Color primaryVariantLight = Color(0xFFD93B04);
@@ -174,6 +177,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
   final Color onPrimaryMuted;
   final Color onPrimarySubtle;
   final Color onPrimaryOverlay;
+  final Color onPrimaryTint;
   final Color primaryVariant;
   final Color primarySoft;
   final Color secondary;
@@ -212,6 +216,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     required this.onPrimaryMuted,
     required this.onPrimarySubtle,
     required this.onPrimaryOverlay,
+    required this.onPrimaryTint,
     required this.primaryVariant,
     required this.primarySoft,
     required this.secondary,
@@ -251,6 +256,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     onPrimaryMuted: AppColors.onPrimaryMuted,
     onPrimarySubtle: AppColors.onPrimarySubtle,
     onPrimaryOverlay: AppColors.onPrimaryOverlay,
+    onPrimaryTint: AppColors.onPrimaryTint,
     primaryVariant: AppColors.primaryVariantLight,
     primarySoft: AppColors.primarySoftLight,
     secondary: AppColors.secondaryLight,
@@ -290,6 +296,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     onPrimaryMuted: AppColors.onPrimaryMuted,
     onPrimarySubtle: AppColors.onPrimarySubtle,
     onPrimaryOverlay: AppColors.onPrimaryOverlay,
+    onPrimaryTint: AppColors.onPrimaryTint,
     primaryVariant: AppColors.primaryVariantDark,
     primarySoft: AppColors.primarySoftDark,
     secondary: AppColors.secondaryDark,
@@ -330,6 +337,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
     Color? onPrimaryMuted,
     Color? onPrimarySubtle,
     Color? onPrimaryOverlay,
+    Color? onPrimaryTint,
     Color? primaryVariant,
     Color? primarySoft,
     Color? secondary,
@@ -367,6 +375,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
       onPrimaryMuted: onPrimaryMuted ?? this.onPrimaryMuted,
       onPrimarySubtle: onPrimarySubtle ?? this.onPrimarySubtle,
       onPrimaryOverlay: onPrimaryOverlay ?? this.onPrimaryOverlay,
+      onPrimaryTint: onPrimaryTint ?? this.onPrimaryTint,
       primaryVariant: primaryVariant ?? this.primaryVariant,
       primarySoft: primarySoft ?? this.primarySoft,
       secondary: secondary ?? this.secondary,
@@ -414,6 +423,7 @@ class AppColorScheme extends ThemeExtension<AppColorScheme> {
         other.onPrimaryOverlay,
         t,
       )!,
+      onPrimaryTint: Color.lerp(onPrimaryTint, other.onPrimaryTint, t)!,
       primaryVariant: Color.lerp(primaryVariant, other.primaryVariant, t)!,
       primarySoft: Color.lerp(primarySoft, other.primarySoft, t)!,
       secondary: Color.lerp(secondary, other.secondary, t)!,

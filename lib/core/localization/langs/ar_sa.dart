@@ -67,6 +67,47 @@ const Map<String, String> arSA = {
   AppStrings.changePasswordNewHint: 'أدخل كلمة المرور الجديدة',
   AppStrings.changePasswordConfirmHint: 'أكّد كلمة المرور الجديدة',
 
+  // Home
+  AppStrings.homeOverview: 'نظرة عامة',
+  AppStrings.homeAllVehicles: 'كل المركبات',
+  AppStrings.homeMonthExpenses: 'مصاريف هذا الشهر',
+  AppStrings.homeTrendMore: 'أكثر بنسبة @percent% من الشهر الماضي',
+  AppStrings.homeTrendLess: 'أقل بنسبة @percent% من الشهر الماضي',
+  AppStrings.homeFullReport: 'التقرير الكامل ‹',
+  AppStrings.homeTrips: 'الرحلات',
+  AppStrings.homeDistance: 'المسافة',
+  AppStrings.homeDistanceValue: '@value كم',
+  AppStrings.homeFuel: 'الوقود',
+  AppStrings.homeFuelValue: '@value لتر',
+  AppStrings.homeQuickActions: 'إجراءات سريعة',
+  AppStrings.homeStartTrip: 'بدء رحلة',
+  AppStrings.homeAddExpense: 'إضافة مصروف',
+  AppStrings.homeAddVehicle: 'إضافة مركبة',
+  AppStrings.homeAddDriver: 'إضافة سائق',
+  AppStrings.homeUpcomingReminders: 'التذكيرات القادمة',
+  AppStrings.homeRecentExpenses: 'المصاريف الأخيرة',
+  AppStrings.homeSeeAll: 'عرض الكل',
+  AppStrings.homeNoReminders: 'لا توجد تذكيرات حاليًا',
+  AppStrings.homeNoExpenses: 'لا توجد مصاريف بعد',
+
+  // Vehicle documents
+  AppStrings.documentFitnessCertificate: 'شهادة الصلاحية',
+  AppStrings.documentInsurance: 'التأمين',
+  AppStrings.documentTaxToken: 'رسوم الضريبة',
+  AppStrings.documentValid: 'ساري',
+  AppStrings.documentExpiresSoon: 'ينتهي قريبًا',
+  AppStrings.documentExpired: 'منتهي',
+
+  // Expenses
+  AppStrings.expenseFine: 'مخالفات',
+  AppStrings.expenseWashing: 'غسيل',
+  AppStrings.expenseParking: 'مواقف',
+  AppStrings.expenseOthers: 'أخرى',
+  AppStrings.paymentBank: 'بنك',
+  AppStrings.paymentNagad: 'ناجاد',
+  AppStrings.paymentBkash: 'بيكاش',
+  AppStrings.paymentCash: 'نقدًا',
+
   // Main screen tabs and header
   AppStrings.navHome: 'الرئيسية',
   AppStrings.navGarage: 'المرآب',

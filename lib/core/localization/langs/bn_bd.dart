@@ -66,6 +66,47 @@ const Map<String, String> bnBD = {
   AppStrings.changePasswordNewHint: 'নতুন পাসওয়ার্ড লিখুন',
   AppStrings.changePasswordConfirmHint: 'নতুন পাসওয়ার্ডটি আবার লিখুন',
 
+  // Home
+  AppStrings.homeOverview: 'সারসংক্ষেপ',
+  AppStrings.homeAllVehicles: 'সব গাড়ি',
+  AppStrings.homeMonthExpenses: 'এই মাসের খরচ',
+  AppStrings.homeTrendMore: 'গত মাসের চেয়ে @percent% বেশি',
+  AppStrings.homeTrendLess: 'গত মাসের চেয়ে @percent% কম',
+  AppStrings.homeFullReport: 'পুরো রিপোর্ট ›',
+  AppStrings.homeTrips: 'ট্রিপ',
+  AppStrings.homeDistance: 'দূরত্ব',
+  AppStrings.homeDistanceValue: '@value কিমি',
+  AppStrings.homeFuel: 'জ্বালানি',
+  AppStrings.homeFuelValue: '@value লি.',
+  AppStrings.homeQuickActions: 'দ্রুত কাজ',
+  AppStrings.homeStartTrip: 'ট্রিপ শুরু',
+  AppStrings.homeAddExpense: 'খরচ যোগ',
+  AppStrings.homeAddVehicle: 'গাড়ি যোগ',
+  AppStrings.homeAddDriver: 'ড্রাইভার যোগ',
+  AppStrings.homeUpcomingReminders: 'আসন্ন রিমাইন্ডার',
+  AppStrings.homeRecentExpenses: 'সাম্প্রতিক খরচ',
+  AppStrings.homeSeeAll: 'সব দেখুন',
+  AppStrings.homeNoReminders: 'এখন কোনো রিমাইন্ডার নেই',
+  AppStrings.homeNoExpenses: 'এখনো কোনো খরচ নেই',
+
+  // Vehicle documents
+  AppStrings.documentFitnessCertificate: 'ফিটনেস সার্টিফিকেট',
+  AppStrings.documentInsurance: 'ইন্স্যুরেন্স',
+  AppStrings.documentTaxToken: 'ট্যাক্স টোকেন',
+  AppStrings.documentValid: 'বৈধ',
+  AppStrings.documentExpiresSoon: 'শীঘ্রই শেষ',
+  AppStrings.documentExpired: 'মেয়াদ শেষ',
+
+  // Expenses
+  AppStrings.expenseFine: 'জরিমানা',
+  AppStrings.expenseWashing: 'ধোয়া',
+  AppStrings.expenseParking: 'পার্কিং',
+  AppStrings.expenseOthers: 'অন্যান্য',
+  AppStrings.paymentBank: 'ব্যাংক',
+  AppStrings.paymentNagad: 'নগদ',
+  AppStrings.paymentBkash: 'বিকাশ',
+  AppStrings.paymentCash: 'ক্যাশ',
+
   // Main screen tabs and header
   AppStrings.navHome: 'হোম',
   AppStrings.navGarage: 'গ্যারেজ',

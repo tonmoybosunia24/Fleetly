@@ -66,6 +66,47 @@ const Map<String, String> enUS = {
   AppStrings.changePasswordNewHint: 'Enter Your New Password',
   AppStrings.changePasswordConfirmHint: 'Confirm Your New Password',
 
+  // Home
+  AppStrings.homeOverview: 'Overview',
+  AppStrings.homeAllVehicles: 'All Vehicles',
+  AppStrings.homeMonthExpenses: 'This Month’s Expenses',
+  AppStrings.homeTrendMore: '@percent% more than last month',
+  AppStrings.homeTrendLess: '@percent% less than last month',
+  AppStrings.homeFullReport: 'Full Report ›',
+  AppStrings.homeTrips: 'Trips',
+  AppStrings.homeDistance: 'Distance',
+  AppStrings.homeDistanceValue: '@value km',
+  AppStrings.homeFuel: 'Fuel',
+  AppStrings.homeFuelValue: '@value L',
+  AppStrings.homeQuickActions: 'Quick Actions',
+  AppStrings.homeStartTrip: 'Start Trip',
+  AppStrings.homeAddExpense: 'Add Expense',
+  AppStrings.homeAddVehicle: 'Add Vehicle',
+  AppStrings.homeAddDriver: 'Add Driver',
+  AppStrings.homeUpcomingReminders: 'Upcoming Reminders',
+  AppStrings.homeRecentExpenses: 'Recent Expenses',
+  AppStrings.homeSeeAll: 'See all',
+  AppStrings.homeNoReminders: 'No reminders right now',
+  AppStrings.homeNoExpenses: 'No expenses yet',
+
+  // Vehicle documents
+  AppStrings.documentFitnessCertificate: 'Fitness Certificate',
+  AppStrings.documentInsurance: 'Insurance',
+  AppStrings.documentTaxToken: 'Tax Token',
+  AppStrings.documentValid: 'Valid',
+  AppStrings.documentExpiresSoon: 'Expires Soon',
+  AppStrings.documentExpired: 'Expired',
+
+  // Expenses
+  AppStrings.expenseFine: 'Fines',
+  AppStrings.expenseWashing: 'Washing',
+  AppStrings.expenseParking: 'Parking',
+  AppStrings.expenseOthers: 'Others',
+  AppStrings.paymentBank: 'Bank',
+  AppStrings.paymentNagad: 'Nagad',
+  AppStrings.paymentBkash: 'bKash',
+  AppStrings.paymentCash: 'Cash',
+
   // Main screen tabs and header
   AppStrings.navHome: 'Home',
   AppStrings.navGarage: 'Garage',

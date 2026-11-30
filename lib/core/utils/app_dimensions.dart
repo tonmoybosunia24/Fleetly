@@ -122,6 +122,12 @@ class AppDimensions {
   // One round digit box of the OTP code input.
   static const double otpBoxSize = 50.0;
 
+  // Home: the vehicle filter menu, the dot between meta texts, and the room left under the list for the floating button.
+  static const double vehicleMenuWidth = 220.0;
+  static const double vehicleMenuPhotoSize = 28.0;
+  static const double metaDotSize = 3.0;
+  static const double fabClearance = 24.0;
+
   // Page indicator dots: small round dots, the active one stretched into a pill.
   static const double pageDotSize = 6.0;
   static const double pageDotActiveWidth = 17.0;

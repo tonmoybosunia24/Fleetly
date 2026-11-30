@@ -25,6 +25,7 @@ dependencies:
   connectivity_plus: ^7.3.2
   flutter_svg: ^2.3.2
   package_info_plus: ^10.2.2
+  intl: any # Number and date formatting per language (the version Flutter pins for flutter_localizations)
 
 # Packages used only for development, testing, and linting
 dev_dependencies:

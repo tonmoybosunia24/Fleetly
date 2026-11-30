@@ -70,6 +70,48 @@ class AppStrings {
   static const String changePasswordConfirmHint =
       'change_password_confirm_hint';
 
+  // Home
+  static const String homeOverview = 'home_overview';
+  static const String homeAllVehicles = 'home_all_vehicles';
+  static const String homeMonthExpenses = 'home_month_expenses';
+  static const String homeTrendMore = 'home_trend_more';
+  static const String homeTrendLess = 'home_trend_less';
+  static const String homeFullReport = 'home_full_report';
+  static const String homeTrips = 'home_trips';
+  static const String homeDistance = 'home_distance';
+  static const String homeDistanceValue = 'home_distance_value';
+  static const String homeFuel = 'home_fuel';
+  static const String homeFuelValue = 'home_fuel_value';
+  static const String homeQuickActions = 'home_quick_actions';
+  static const String homeStartTrip = 'home_start_trip';
+  static const String homeAddExpense = 'home_add_expense';
+  static const String homeAddVehicle = 'home_add_vehicle';
+  static const String homeAddDriver = 'home_add_driver';
+  static const String homeUpcomingReminders = 'home_upcoming_reminders';
+  static const String homeRecentExpenses = 'home_recent_expenses';
+  static const String homeSeeAll = 'home_see_all';
+  static const String homeNoReminders = 'home_no_reminders';
+  static const String homeNoExpenses = 'home_no_expenses';
+
+  // Vehicle documents
+  static const String documentFitnessCertificate =
+      'document_fitness_certificate';
+  static const String documentInsurance = 'document_insurance';
+  static const String documentTaxToken = 'document_tax_token';
+  static const String documentValid = 'document_valid';
+  static const String documentExpiresSoon = 'document_expires_soon';
+  static const String documentExpired = 'document_expired';
+
+  // Expenses
+  static const String expenseFine = 'expense_fine';
+  static const String expenseWashing = 'expense_washing';
+  static const String expenseParking = 'expense_parking';
+  static const String expenseOthers = 'expense_others';
+  static const String paymentBank = 'payment_bank';
+  static const String paymentNagad = 'payment_nagad';
+  static const String paymentBkash = 'payment_bkash';
+  static const String paymentCash = 'payment_cash';
+
   // Main screen tabs and header
   static const String navHome = 'nav_home';
   static const String navGarage = 'nav_garage';
