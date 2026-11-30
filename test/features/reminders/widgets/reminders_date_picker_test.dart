@@ -15,9 +15,8 @@ Future<void> _pumpHost(
     ScreenUtilInit(
       designSize: const Size(412, 917),
       builder: (context, _) => MaterialApp(
-        theme: ThemeData.light(useMaterial3: true).copyWith(
-          extensions: [AppColorScheme.light],
-        ),
+        theme: ThemeData.light(useMaterial3: true)
+            .copyWith(extensions: [AppColorScheme.light]),
         builder: (context, page) {
           AppSizeClass.init(context);
           return page!;
@@ -45,29 +44,30 @@ Future<void> _pumpHost(
 
 /// Verifies that [RemindersDatePicker] renders the themed third-party calendar and returns dates cleanly.
 void main() {
-  testWidgets('opens CalendarDatePicker2 dialog and returns picked date on OK', (
-    tester,
-  ) async {
-    DateTime? result;
-    final initial = DateTime(2026, 6, 15);
-    await _pumpHost(
-      tester,
-      initialDate: initial,
-      onResult: (value) => result = value,
-    );
+  testWidgets(
+    'opens CalendarDatePicker2 dialog and returns picked date on OK',
+    (tester) async {
+      DateTime? result;
+      final initial = DateTime(2026, 6, 15);
+      await _pumpHost(
+        tester,
+        initialDate: initial,
+        onResult: (value) => result = value,
+      );
 
-    await tester.tap(find.text('Open'));
-    await tester.pumpAndSettle();
+      await tester.tap(find.text('Open'));
+      await tester.pumpAndSettle();
 
-    expect(find.byType(CalendarDatePicker2WithActionButtons), findsOneWidget);
+      expect(find.byType(CalendarDatePicker2WithActionButtons), findsOneWidget);
 
-    await tester.tap(find.text('20'));
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('OK'));
-    await tester.pumpAndSettle();
+      await tester.tap(find.text('20'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('OK'));
+      await tester.pumpAndSettle();
 
-    expect(result, DateTime(2026, 6, 20));
-  });
+      expect(result, DateTime(2026, 6, 20));
+    },
+  );
 
   testWidgets('returns null when Cancel is tapped', (tester) async {
     DateTime? result = DateTime(2026, 6, 15);

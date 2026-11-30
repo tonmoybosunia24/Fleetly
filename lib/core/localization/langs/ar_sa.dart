@@ -116,7 +116,8 @@ const Map<String, String> arSA = {
   AppStrings.reminderRoutePermit: 'تصريح المسار',
   AppStrings.reminderDrivingLicense: 'رخصة القيادة',
   AppStrings.reminderRegistrationRenewal: 'تجديد التسجيل',
-  AppStrings.remindersAddSubtitle: 'اختر مركبة واحصل على تذكير في الوقت المناسب',
+  AppStrings.remindersAddSubtitle:
+      'اختر مركبة واحصل على تذكير في الوقت المناسب',
   AppStrings.reminderVehicleLabel: 'المركبة',
   AppStrings.reminderVehicleHint: 'اختر المركبة',
   AppStrings.reminderDocumentTypeLabel: 'نوع المستند',

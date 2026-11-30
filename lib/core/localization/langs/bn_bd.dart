@@ -107,8 +107,7 @@ const Map<String, String> bnBD = {
   AppStrings.remindersStatusExpiringSoon: 'শীঘ্রই শেষ',
   AppStrings.remindersAdd: 'রিমাইন্ডার যোগ করুন',
   AppStrings.remindersEmptyTitle: 'এখনো কোনো রিমাইন্ডার নেই',
-  AppStrings.remindersEmptyMessage:
-      'মেয়াদ শেষ হওয়ার আগেই সতর্ক থাকতে গাড়ি বা ড্রাইভারের রিমাইন্ডার যোগ করুন।',
+  AppStrings.remindersEmptyMessage: 'মেয়াদ শেষ হওয়ার আগেই সতর্ক থাকতে গাড়ি বা ড্রাইভারের রিমাইন্ডার যোগ করুন।',
   AppStrings.remindersEmptyFilter: 'এই ফিল্টারে কোনো রিমাইন্ডার নেই',
   AppStrings.remindersLoading: 'রিমাইন্ডার লোড হচ্ছে',
   AppStrings.reminderAit: 'এআইটি (অগ্রিম আয়কর)',

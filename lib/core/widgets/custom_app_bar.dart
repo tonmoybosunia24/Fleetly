@@ -70,9 +70,8 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
               child: Center(
                 child: plainBackButton
                     ? IconButton(
-                        tooltip: MaterialLocalizations.of(
-                          context,
-                        ).backButtonTooltip,
+                        tooltip: MaterialLocalizations.of(context)
+                            .backButtonTooltip,
                         onPressed: onBack ?? () => Get.back<void>(),
                         padding: EdgeInsets.zero,
                         constraints: const BoxConstraints(),
@@ -92,9 +91,8 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
                       )
                     : CustomAppBarAction(
                         icon: IconPath.backArrow,
-                        tooltip: MaterialLocalizations.of(
-                          context,
-                        ).backButtonTooltip,
+                        tooltip: MaterialLocalizations.of(context)
+                            .backButtonTooltip,
                         flipInRtl: true,
                         onTap: onBack ?? () => Get.back<void>(),
                       ),
