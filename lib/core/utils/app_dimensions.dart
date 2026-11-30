@@ -88,6 +88,8 @@ class AppDimensions {
   static const double toggleKnobSize = 20.0;
   static const double chipHeight = 40.0;
   static const double floatingCardMaxWidth = 320.0;
+  static const double calendarDialogWidth = 356.0;
+  static const double calendarDialogHeight = 420.0;
   static const double appBarHeight = 64.0;
   static const double appBarActionSize = 50.0;
   static const double switchWidth = 36.0;

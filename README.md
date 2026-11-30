@@ -190,11 +190,12 @@ lib/
 ```
 
 `main` is the shell: the header and the five tabs (Home, Garage, Rentals,
-Reports, Settings). `home` and `reminders` are built with mock data; `garage`,
-`rentals` and `reports` exist as placeholder tabs; `drivers`, `trips`,
-`expenses`, `customers`, `notifications` and `add reminder` are still to come.
-`splash`, `onboarding`, `auth` and `settings` (profile, theme, language and
-logout) already exist and are being restyled to the design.
+Reports, Settings). `home` and `reminders` (including the add-reminder and
+vehicle-picker sheets) are built with mock data; `garage`, `rentals` and
+`reports` exist as placeholder tabs; `drivers`, `trips`, `expenses`, `customers`
+and `notifications` are still to come. `splash`, `onboarding`, `auth` and
+`settings` (profile, theme, language and logout) already exist and are being
+restyled to the design.
 
 The full rules (layering, naming, widget placement, data screens) are in
 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). [`AGENTS.md`](AGENTS.md) holds
@@ -325,8 +326,8 @@ local builds, create `android/key.properties` (git-ignored).
 
 **Next**
 - [x] App shell: header and the Home, Garage, Rentals, Reports and Settings tabs
-- [x] Home dashboard and reminders list (overdue, due soon, upcoming filters)
-- [ ] Add reminder, notifications and history
+- [x] Home dashboard, reminders list and add-reminder bottom sheets
+- [ ] Notifications and history
 - [ ] Garage: vehicle list, details, add / edit / delete, documents
 - [ ] Drivers: list, details, add / edit
 - [ ] Trips and expenses

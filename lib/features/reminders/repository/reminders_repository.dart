@@ -1,10 +1,33 @@
+import 'package:fleetly/core/core.dart';
 import 'package:fleetly/core/network/response_data.dart';
+import 'package:fleetly/features/garage/model/garage_vehicle.dart';
 import 'package:fleetly/features/reminders/model/reminders_reminder.dart';
 
-/// Loads the user's reminders. Returns mock data until the backend exists; then take a `NetworkCaller? networkCaller` like the other repositories and call the reminders endpoint.
+/// Loads and saves the user's reminders. Returns mock data until the backend exists; then take a `NetworkCaller? networkCaller` like the other repositories and call the reminders endpoints.
 class RemindersRepository {
   // Pretends to wait for the server, so the loading skeleton is visible.
   static const Duration _mockDelay = Duration(milliseconds: 700);
+
+  static const List<Vehicle> _vehicles = [
+    Vehicle(
+      id: 'v1',
+      name: 'BMW 7 Series (2018)',
+      photo: ImagePath.vehicleBmw,
+      plateNumber: 'DHK-METRO-KA-11-2233',
+    ),
+    Vehicle(
+      id: 'v2',
+      name: 'Toyota Corolla (2022)',
+      photo: ImagePath.vehicleToyota,
+      plateNumber: 'DHK-METRO-GA-15-7890',
+    ),
+    Vehicle(
+      id: 'v3',
+      name: 'Audi R8 (2021)',
+      photo: ImagePath.vehicleToyota,
+      plateNumber: 'DHK-METRO-CHA-19-4521',
+    ),
+  ];
 
   // Loads all reminders for the user's vehicles and drivers.
   Future<ResponseData<List<Reminder>>> getReminders() async {
@@ -58,5 +81,34 @@ class RemindersRepository {
     ];
 
     return ResponseData.success(statusCode: 200, data: items);
+  }
+
+  // Loads vehicles that can be attached to a new reminder.
+  Future<ResponseData<List<Vehicle>>> getVehicles() async {
+    return ResponseData.success(statusCode: 200, data: _vehicles);
+  }
+
+  // Saves a new reminder and returns it.
+  Future<ResponseData<Reminder>> addReminder({
+    required Vehicle vehicle,
+    required ReminderType type,
+    required DateTime expiryDate,
+    String? documentName,
+    bool remindBeforeExpiry = true,
+  }) async {
+    final trimmedName = documentName?.trim();
+    return ResponseData.success(
+      statusCode: 201,
+      data: Reminder(
+        id: DateTime.now().microsecondsSinceEpoch.toString(),
+        type: type,
+        targetName: vehicle.name,
+        expiryDate: expiryDate,
+        documentName: (trimmedName == null || trimmedName.isEmpty)
+            ? null
+            : trimmedName,
+        remindBeforeExpiry: remindBeforeExpiry,
+      ),
+    );
   }
 }

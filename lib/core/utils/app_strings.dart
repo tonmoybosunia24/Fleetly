@@ -121,6 +121,25 @@ class AppStrings {
   static const String reminderDrivingLicense = 'reminder_driving_license';
   static const String reminderRegistrationRenewal =
       'reminder_registration_renewal';
+  static const String remindersAddSubtitle = 'reminders_add_subtitle';
+  static const String reminderVehicleLabel = 'reminder_vehicle_label';
+  static const String reminderVehicleHint = 'reminder_vehicle_hint';
+  static const String reminderDocumentTypeLabel =
+      'reminder_document_type_label';
+  static const String reminderTypeFitnessShort = 'reminder_type_fitness_short';
+  static const String reminderDocumentNameLabel =
+      'reminder_document_name_label';
+  static const String reminderDocumentNameHint = 'reminder_document_name_hint';
+  static const String reminderExpiryDateLabel = 'reminder_expiry_date_label';
+  static const String reminderExpiryDateHint = 'reminder_expiry_date_hint';
+  static const String reminderRemindMe = 'reminder_remind_me';
+  static const String reminderDaysBefore = 'reminder_days_before';
+  static const String reminderUploadTitle = 'reminder_upload_title';
+  static const String reminderUploadSubtitle = 'reminder_upload_subtitle';
+  static const String reminderSave = 'reminder_save';
+  static const String reminderVehicleRequired = 'reminder_vehicle_required';
+  static const String reminderDateRequired = 'reminder_date_required';
+  static const String reminderSaved = 'reminder_saved';
 
   // Expenses
   static const String expenseFine = 'expense_fine';

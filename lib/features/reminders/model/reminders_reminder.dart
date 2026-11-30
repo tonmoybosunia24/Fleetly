@@ -15,7 +15,7 @@ enum ReminderStatus { overdue, dueSoon, upcoming }
 /// Which reminders to show in the list: all groups or a single status group.
 enum ReminderFilter { all, overdue, dueSoon, upcoming }
 
-/// One renewal or expiry reminder for a vehicle or driver. Params: [id]: unique id. [type]: which document or renewal it tracks. [targetName]: vehicle or driver name shown below the title. [expiryDate]: the due or expiry date.
+/// One renewal or expiry reminder for a vehicle or driver. Params: [id]: unique id. [type]: which document or renewal it tracks. [targetName]: vehicle or driver name shown below the title. [expiryDate]: the due or expiry date. [documentName]: optional custom label such as an insurer or policy name. [remindBeforeExpiry]: whether to notify 7 days before expiry. Defaults to true.
 class Reminder {
   // How many days before expiry a reminder counts as "due soon".
   static const int dueSoonDays = 30;
@@ -24,12 +24,16 @@ class Reminder {
   final ReminderType type;
   final String targetName;
   final DateTime expiryDate;
+  final String? documentName;
+  final bool remindBeforeExpiry;
 
   const Reminder({
     required this.id,
     required this.type,
     required this.targetName,
     required this.expiryDate,
+    this.documentName,
+    this.remindBeforeExpiry = true,
   });
 
   // The status on [now] (today by default).
@@ -54,5 +58,7 @@ class Reminder {
     expiryDate:
         DateTime.tryParse(json['expiry_date'] as String? ?? '') ??
         DateTime.now(),
+    documentName: json['document_name'] as String?,
+    remindBeforeExpiry: json['remind_before_expiry'] as bool? ?? true,
   );
 }
