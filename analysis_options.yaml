@@ -10,6 +10,11 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
+  # Flutter 3.47 deprecated package:flutter/material.dart in favor of material_ui,
+  # but GetX (get ^4.7.3) still depends on flutter/material.dart ThemeData/ThemeMode.
+  # Remove this once GetX migrates to material_ui.
+  errors:
+    deprecated_member_use: ignore
   exclude:
     - build/**
     - android/**
